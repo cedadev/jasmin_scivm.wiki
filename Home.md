@@ -1,12 +1,8 @@
-# JASMIN Analysis Platform
-
-TODO: PageOutline
-
 The JASMIN Analysis Platform is a Linux base system containing many of the tools used by Atmospheric and Earth Observation scientists use to analyse data.  CEDA maintains a set of RPMs compatible with Red hat Enterprise Linux 6 and CentOS 6.4 which radically reduces the overhead in installing these analysis tools.  The JASMIN Analysis Platform is installed on all shared-analysis VMs within the [JASMIN infrastructure](http://www.jasmin.ac.uk/) and can be installed on dedicated VMs on request.
 
 Please visit http://www.jasmin.ac.uk/ for details of how to get access to the JASMIN infrastructure.
 
-![JAP Sketch](jasmin_platform_sketch.png) TODO: width=800px
+<img alt="JAP Sketch" src="https://github.com/github/jasmin_scivm/blob/master/doc/images/jasmin_platform_sketch.png" width="800px"/>
 
 ## Getting Started
 
@@ -37,4 +33,6 @@ You can also install the RPMs onto an existing system.  RPMs are available for R
 
 ## Requesting VM Features
 
-TODO: Using issues
+Please submit bug reports and feature requests as [Github Issues](https://github.com/cedadev/jasmin_scivm/issues).
+
+**TODO:** link to different issue types once migrated.

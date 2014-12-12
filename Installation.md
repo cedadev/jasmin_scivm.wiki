@@ -1,17 +1,13 @@
-# Installation
-
-<hr/>
-
 ## Virtual Machine
 
 This method is compatible with Windows, OS X and Linux.  You will download a Virtual Machine image and run it within the [VirtualBox](http://virtualbox.org) application.  The VM image is built to include all JASMIN Platform RPMs, general development tools and the Xorg desktop environment.
 
- 1. Download and install [http://virtualbox.org].  Some linux distributions enable you to install it via their package manager.
+ 1. Download and install [VirtualBox](http://virtualbox.org).  Some linux distributions enable you to install it via their package manager.
  1. Download the latest JASMIN Analysis Platform VM image from the [CEDA Distribution Site](http://dist.ceda.ac.uk/yumrepo/VMS)
  1. Start VirtualBox and select the `File->Import Appliance` menu item.
  1. Follow the instructions for importing the VM image
  1. Configure your virtual hardware using the VirtualBox GUI.  For instance you may want to increase the available RAM or configure shared directories.
- 1. Start your VM from the !VirtualBox GUI
+ 1. Start your VM from the VirtualBox GUI
 
 The resulting virtual machine has a user `vagrant` with password `vagrant`.  The `root` user has the same password.  You can start Xorg with the command `startx`.
 
@@ -29,7 +25,7 @@ To install the JASMIN Analysis Platform RPMs you will need a 64-bit Red Hat Ente
     ```
     $ rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm
     ```
- 2. Configure the CEDA repository.  See the [http://dist.ceda.ac.uk/yumrepo/RPMS CEDA Yum Repository] for the latest configuration RPM.
+ 2. Configure the CEDA repository.  See the [CEDA Yum Repository](http://dist.ceda.ac.uk/yumrepo/RPMS) for the latest configuration RPM.
     ```
     $ rpm -Uvh http://dist.ceda.ac.uk/yumrepo/RPMS/ceda-yumrepo-0.1-1.ceda.el6.noarch.rpm
     ```
@@ -81,7 +77,7 @@ To install the JASMIN Analysis Platform RPMs you will need a 64-bit Red Hat Ente
     yum install jasmin-sci-vm
     ```
 
-7. Further information with netcdf and libarmadillo issues on CentOS 6.5 is documented on this [Trac ticket 670](http://proj.badc.rl.ac.uk/cedaservices/ticket/670.
+7. Further information with netcdf and libarmadillo issues on CentOS 6.5 is documented on this [Trac ticket 670](http://proj.badc.rl.ac.uk/cedaservices/ticket/670).
 
  
 If you don't wish to install all JASMIN Analysis Platform components you install packages manually using yum.  To see what packages are available try:

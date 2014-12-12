@@ -1,5 +1,3 @@
-## JASMIN SciVM Supported Packages
-
 Each JASMIN Science VM includes the standard development tools which
 are part of the Redhat "Development Tools" group.  These include the
 standard compilers (gcc, g++, gfortran) and version control systems
@@ -8,7 +6,7 @@ general and science tools which we support in terms of managing
 upgrades and bug fixes.
 
 If a tool isn't in this list you can request their inclusion by
-submitting a feature request at [[JASMIN+AnalysisPlatform+Tickets]]
+submitting a feature request at [[Tickets]]
 
 <!--
 __start_of_automated_list__

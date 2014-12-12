@@ -1,13 +1,13 @@
 **This is an experimental page, which in due course will be used to list forthcoming software updates to the JASMIN Analysis Platform.  It is not yet in use.**
 
-# Release notes for versions of the JAP software stack with installation dates on JASMIN hosts
+## Release notes for versions of the JAP software stack with installation dates on JASMIN hosts
 
 <!--
 __start_of_automated_list__
 Do not edit the above line. Also, any manual edits after this comment and before the "end" comment below will be overwritten.
 -->
 
-## Version 1.1-23 (install date 2014-09-23)
+### Version 1.1-23 (install date 2014-09-23)
 
 Release notes for JAP 1.1-23.  As previously, all python packages are
 for use with python 2.7.
@@ -37,7 +37,7 @@ link to these libraries.
 The 'nose' package for performing unit tests in python 2.7 is upgraded
 to version 1.3.4.
 
-## Version 1.1-22 (install date 2014-07-11)
+### Version 1.1-22 (install date 2014-07-11)
 
 
 Release notes for JAP 1.1-22.  (These include changes introduced in 1.1-21,
