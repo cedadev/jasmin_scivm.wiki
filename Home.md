@@ -2,7 +2,7 @@ The JASMIN Analysis Platform is a Linux base system containing many of the tools
 
 Please visit http://www.jasmin.ac.uk/ for details of how to get access to the JASMIN infrastructure.
 
-<img alt="JAP Sketch" src="https://github.com/jasmin_scivm/blob/master/doc/images/jasmin_platform_sketch.png" width="800px"/>
+<img alt="JAP Sketch" src="https://github.com/cedadev/jasmin_scivm/blob/master/doc/images/jasmin_platform_sketch.png" width="800px"/>
 
 ## Getting Started
 
