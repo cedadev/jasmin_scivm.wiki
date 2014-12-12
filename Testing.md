@@ -3,7 +3,7 @@
 
 To verify that each build maintains compatibility with the needs of our users we maintain a test suite which is run on a clean build before it is deployed.  The test suite is available using the git version control system and over the web:
 
-<img alt="JAP Integration framework" src="http://github.com/cedadev/jasmin_scivm/blob/master/doc/images/jasmin-scivm-doodle.png" width="600px"/>
+<img alt="JAP Integration framework" src="https://github.com/cedadev/jasmin_scivm/blob/master/doc/images/jasmin-scivm-doodle.png" width="600px"/>
 
 ### Basic infrastructure for creating the jasmin-scivm analysis environment
 
