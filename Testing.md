@@ -8,8 +8,8 @@ To verify that each build maintains compatibility with the needs of our users we
 ### Basic infrastructure for creating the jasmin-scivm analysis environment
 
  - Browse Source
- - Checkout read-only: ``$ git clone https://github.com/cedadev/jasmin_scivm.git``
- - Checkout writable (requires ssh key registration): {{{$ git clone git@proj.badc.rl.ac.uk/git/jasmin_scivm.git}}}
+ - Checkout read-only: `$ git clone https://github.com/cedadev/jasmin_scivm.git`
+ - Checkout writable (requires ssh key registration): `$ git clone git@proj.badc.rl.ac.uk/git/jasmin_scivm.git`
  - [Jenkins build environment](http://jasmin-sci1-dev.ceda.ac.uk:8080) (only available within RAL)
 
 For users external to CEDA who want to contribute tests to the system we suggest you clone the test suite to a public git host (e.g. [GitHub](http://github.com) and ask us to pull the changes.
