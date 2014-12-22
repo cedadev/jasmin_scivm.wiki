@@ -1,5 +1,5 @@
 Each JASMIN Science VM includes the standard development tools which
-are part of the Redhat "Development Tools" group. These include the
+are part of the Redhat "Development Tools" group.  These include the
 standard compilers (gcc, g++, gfortran) and version control systems
 (subversion, git).  In addition each VM includes the following set of
 general and science tools which we support in terms of managing
