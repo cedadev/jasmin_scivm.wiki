@@ -62,7 +62,7 @@ To install the JASMIN Analysis Platform RPMs you will need a 64-bit Red Hat Ente
     http://proj.badc.rl.ac.uk/cedaservices/attachment/ticket/670/armadillo-3.800.2-1.el6.src.rpm
     http://proj.badc.rl.ac.uk/cedaservices/attachment/ticket/670/armadillo-3.800.2-1.el6.x86_64.rpm
     rpm --install the above
-    or by using 
+    by using 
     yum localinstall armadillo-3.800.2-1.el6.x86_64.rpm
     ```
 
