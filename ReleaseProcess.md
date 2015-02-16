@@ -6,6 +6,7 @@
 
 * http://proj.badc.rl.ac.uk/cedaservices/wiki/JASMIN/AnalysisPlatform: The wiki
 page managing requests for enhancements, upgrades and bug fixes to JAP
+[TODO: replace]
 * jasmin_scivm.git (http://github.com/cedadev/jasmin_scivm.git): A git
 repository which contains:
   * All spec files used to build CEDA RPMs
