@@ -7,23 +7,24 @@ http://proj.badc.rl.ac.uk/cedaservices/wiki/JASMIN/AnalysisPlatform: The wiki
 page managing requests for enhancements, upgrades and bug fixes to JAP
 * jasmin_scivm.git (http://github.com/cedadev/jasmin_scivm.git): A git
 repository which contains:
-* All spec files used to build CEDA RPMs
-* Tools for deploying the RPMs and building support wiki pages.
-* A test suite which verifies certain tools are installed correctly
-* builder.jc.rl.ac.uk: where RPMs are built from the jasmin_scivm.git
+  * All spec files used to build CEDA RPMs
+  * Tools for deploying the RPMs and building support wiki pages.
+  * A test suite which verifies certain tools are installed correctly
+  * builder.jc.rl.ac.uk: where RPMs are built from the jasmin_scivm.git
 repository.  A cron job runs on this host to update the JAP wiki with a list
 of all RPMs and their versions.
-* jasmin-*-vm.rpm: The meta-rpms which trigger the installation of all JAP RPMs
-* yumit.jc.rl.ac.uk: The internal RPM repository from which JASMIN VMs install
+  * jasmin-*-vm.rpm: The meta-rpms which trigger the installation of all JAP
+  RPMs
+  * yumit.jc.rl.ac.uk: The internal RPM repository from which JASMIN VMs install
 RPMs
-* dist.ceda.ac.uk: The external RPM repository from which external systems can
+  * dist.ceda.ac.uk: The external RPM repository from which external systems can
 use JAP RPMs.  A cron job runs on this host to sync any RPMs that are
 dependencies of a jasmin-*-vm.rpm meta-rpm from yumit to this repository.
-* jasmin-sci1-dev.ceda.ac.uk: Where RPMs are evaluated prior to installing
+  * jasmin-sci1-dev.ceda.ac.uk: Where RPMs are evaluated prior to installing
 across JASMIN.  This host runs the Jenkins service below.
-* http://jasmin-sci1-dev.ceda.ac.uk:8080: an instance of jenkins which executes
-the test suite packaged in the jasmin_scivm repository.
-* jasmin-sci1-test.ceda.ac.uk: A publicly accessible scivm where the upcoming
+  * http://jasmin-sci1-dev.ceda.ac.uk:8080: an instance of jenkins which
+  executes the test suite packaged in the jasmin_scivm repository.
+  * jasmin-sci1-test.ceda.ac.uk: A publicly accessible scivm where the upcoming
 release of JAP is installed prior to roll-out across JASMIN.  Users can login
 to jasmin-sci1-test to use new JAP features or test whether the next release is
 compatible with their software.
