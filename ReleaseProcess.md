@@ -3,7 +3,8 @@
 ## JAP Release process
 
 ### Components
-http://proj.badc.rl.ac.uk/cedaservices/wiki/JASMIN/AnalysisPlatform: The wiki
+
+* http://proj.badc.rl.ac.uk/cedaservices/wiki/JASMIN/AnalysisPlatform: The wiki
 page managing requests for enhancements, upgrades and bug fixes to JAP
 * jasmin_scivm.git (http://github.com/cedadev/jasmin_scivm.git): A git
 repository which contains:
