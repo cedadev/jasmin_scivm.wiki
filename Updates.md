@@ -5,6 +5,10 @@ __start_of_automated_list__
 Do not edit the above line. Also, any manual edits after this comment and before the "end" comment below will be overwritten.
 -->
 
+## Version 1.1-26 (install date 2015-06-01)
+
+testing...
+
 ## Version 1.1-25 (install date 2015-02-04)
 
 Release notes for JAP 1.1-25.
