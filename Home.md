@@ -10,15 +10,6 @@ You can install the RPMs onto an existing system.  RPMs are available for Red ha
 
 <table align="center">
 <tr>
-  <td>
-    <a class="flashbutton" 
-       href="/cedaservices/wiki/JASMIN/AnalysisPlatform/Installation#Virtual%20Machine">Download VM</a>
-  </td>
-  <td style="padding-top: 20px; padding-bottom: 20px; padding-right: 20px">
-    Try out the JASMIN Analysis Platform on your desktop or laptop
-  </td>
-</tr>
-<tr>
   <td style="padding-top: 20px; padding-bottom: 20px; padding-right: 20px">
     <a class="flashbutton"
        href="/cedaservices/wiki/JASMIN/AnalysisPlatform/Installation#RPMs">Install as RPMs</a>
