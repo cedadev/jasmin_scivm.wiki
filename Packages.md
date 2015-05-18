@@ -14,6 +14,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 -->
 
 | **Package** | Version | Release | Build date | Summary |
+| ------- | ------- | ------- | ---------- | ------- |
 | [ImageMagick](http://www.imagemagick.org/) | 6.5.4.7 | 7.el6_5 | Thu Jan 30 15:36:32 2014 | An X application for displaying and manipulating images |
 | [R](http://www.r-project.org) | 2.10.0 | 2.el6 | Thu Oct 18 10:45:17 2012 | A language for data analysis and graphics |
 | [R-core](http://www.r-project.org) | 2.10.0 | 2.el6 | Thu Oct 18 10:45:17 2012 | The minimal R components necessary for a functional runtime |
