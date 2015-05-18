@@ -1,6 +1,6 @@
 _**Page under maintenance 18/5/2015. Current version out of date. Please check again soon.**_
 
-## Release notes for versions of the JAP software stack with installation dates on JASMIN hosts
+# Release notes for versions of the JAP software stack with installation dates on JASMIN hosts
 
 <!--
 __start_of_automated_list__
