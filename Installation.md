@@ -1,23 +1,4 @@
-## Virtual Machine
-
-This method is compatible with Windows, OS X and Linux.  You will download a Virtual Machine image and run it within the [VirtualBox](http://virtualbox.org) application.  The VM image is built to include all JASMIN Platform RPMs, general development tools and the Xorg desktop environment.
-
- 1. Download and install [VirtualBox](http://virtualbox.org).  Some linux distributions enable you to install it via their package manager.
- 1. Download the latest JASMIN Analysis Platform VM image from the [CEDA Distribution Site](http://dist.ceda.ac.uk/yumrepo/VMS)
- 1. Start VirtualBox and select the `File->Import Appliance` menu item.
- 1. Follow the instructions for importing the VM image
- 1. Configure your virtual hardware using the VirtualBox GUI.  For instance you may want to increase the available RAM or configure shared directories.
- 1. Start your VM from the VirtualBox GUI
-
-The resulting virtual machine has a user `vagrant` with password `vagrant`.  The `root` user has the same password.  You can start Xorg with the command `startx`.
-
-
-<hr/>
-
-
-## RPMs
-
-To install the JASMIN Analysis Platform RPMs you will need a 64-bit Red Hat Enterprise Linux 6.4 or compatible Red Hat Linux distribution.  The platform is tested regularly on RHEL 6.4 and sometimes on CentOS 6.4.  The RPMs build on those provided by the Fedora Extra Packages for Enterprise Linux (EPEL) project.
+To install the JASMIN Analysis Platform RPMs you will need a 64-bit Red Hat Enterprise Linux 6.4 or compatible Red Hat Linux distribution.  The platform is tested regularly on RHEL 6.4 and sometimes on CentOS 6.x.  The RPMs build on those provided by the Fedora Extra Packages for Enterprise Linux (EPEL) project.
 
 ### 64-bit Red Hat Enterprise Linux 6.4
 
@@ -34,7 +15,7 @@ To install the JASMIN Analysis Platform RPMs you will need a 64-bit Red Hat Ente
     $ yum install jasmin-sci-vm
     ```
 
-### 64-bit Centos 6.5
+ '''64-bit Centos 6.x'''
 
  1. Configure repositories
     ```
@@ -58,12 +39,13 @@ To install the JASMIN Analysis Platform RPMs you will need a 64-bit Red Hat Ente
 
 4. Armadillo problem
     ```
-    Download and install armadillo-3.800.2-1.el6.src.rpm
-    http://proj.badc.rl.ac.uk/cedaservices/attachment/ticket/670/armadillo-3.800.2-1.el6.src.rpm
-    http://proj.badc.rl.ac.uk/cedaservices/attachment/ticket/670/armadillo-3.800.2-1.el6.x86_64.rpm
-    rpm --install the above
-    by using 
-    yum localinstall armadillo-3.800.2-1.el6.x86_64.rpm
+    Install armadillo-3.800.2-1.el6.src.rpm
+    http://proj.badc.rl.ac.uk/cedaservices/raw-attachment/ticket/670/armadillo-3.800.2-1.el6.x86_64.rpm
+
+    "yum install" the above
+    (or "yum localinstall" downloaded copy) 
+
+    (Corresponding source if wanted is at http://proj.badc.rl.ac.uk/cedaservices/raw-attachment/ticket/670/armadillo-3.800.2-1.el6.src.rpm)
     ```
 
 
