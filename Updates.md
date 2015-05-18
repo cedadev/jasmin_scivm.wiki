@@ -1,4 +1,4 @@
-**This is an experimental page, which in due course will be used to list forthcoming software updates to the JASMIN Analysis Platform.  It is not yet in use.**
+_**Page under maintenance 18/5/2015. Current version out of date. Please check again soon.**_
 
 ## Release notes for versions of the JAP software stack with installation dates on JASMIN hosts
 
