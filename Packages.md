@@ -8,6 +8,7 @@ upgrades and bug fixes.
 If a tool is not in this list you can request their inclusion by
 submitting a feature request _[page under maintenance 18/5/2015 - link to be provided soon]_.
 
+<br clear="all">
 <!--
 __start_of_automated_list__
 Do not edit the above line. Also, any manual edits after this comment and before the "end" comment below will be overwritten.
