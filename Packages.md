@@ -6,7 +6,7 @@ general and science tools which we support in terms of managing
 upgrades and bug fixes.
 
 If a tool is not in this list you can request their inclusion by
-submitting a feature request at [[Tickets]].
+submitting a feature request _[page under maintenance 18/5/2015 - link to be provided soon]_.
 
 <!--
 __start_of_automated_list__
