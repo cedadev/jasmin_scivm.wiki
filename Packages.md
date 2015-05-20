@@ -13,14 +13,6 @@ __start_of_automated_list__
 Do not edit the above line. Also, any manual edits after this comment and before the "end" comment below will be overwritten.
 -->
 
-* **[ImageMagick](http://www.imagemagick.org/)** - An X application for displaying and manipulating images. _Version_ 6.5.4.7-7.el6_5, _build date_ Thu Jan 30 15:36:32 2014.
-
-* **[R](http://www.r-project.org)** - A language for data analysis and graphics. _Version_ 2.10.0-2.el6, _build date_ Thu Oct 18 10:45:17 2012.
-
-* **[R-core](http://www.r-project.org)** - The minimal R components necessary for a functional runtime. _Version_ 2.10.0-2.el6, _build date_ Thu Oct 18 10:45:17 2012.
-
-* **[R-devel](http://www.r-project.org)** - Files for development of R packages. _Version_ 2.10.0-2.el6, _build date_ Thu Oct 18 10:45:17 2012.
-
 * **[arpack](http://forge.scilab.org/index.php/p/arpack-ng/)** - Fortran 77 subroutines for solving large scale eigenvalue problems. _Version_ 3.1.3-1.el6, _build date_ Thu Sep  5 20:20:26 2013.
 
 * **[atlas](http://math-atlas.sourceforge.net/)** - Automatically Tuned Linear Algebra Software. _Version_ 3.8.4-2.el6, _build date_ Thu Feb  9 13:46:18 2012.
@@ -117,6 +109,8 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[hdfeos2](http://hdfeos.org/software)** - HDF-EOS2 libraries. _Version_ 18.1.00-1.ceda.el6, _build date_ Tue Jan 27 03:17:39 2015.
 
+* **[ImageMagick](http://www.imagemagick.org/)** - An X application for displaying and manipulating images. _Version_ 6.5.4.7-7.el6_5, _build date_ Thu Jan 30 15:36:32 2014.
+
 * **jasmin-common-vm** - Adds common configuration for JASMIN science VM and for Lotus VM. _Version_ 1.1-25.ceda, _build date_ Tue Jan 27 07:23:14 2015.
 
 * **jasmin-sci-vm** - Adds configuration for JASMIN science VM. _Version_ 1.1-25.ceda, _build date_ Tue Jan 27 07:23:14 2015.
@@ -179,27 +173,13 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[octave-octcdf](http://octave.sourceforge.net/octcdf/)** - A NetCDF interface for octave. _Version_ 1.1.5-1.ceda.el6, _build date_ Thu Dec 20 15:18:03 2012.
 
-* **[perl-XML-Parser](http://search.cpan.org/dist/XML-Parser/)** - Perl module for parsing XML files. _Version_ 2.36-7.el6, _build date_ Mon Apr 19 09:19:19 2010.
-
 * **[perl-core](http://www.perl.org/)** - Base perl metapackage. _Version_ 5.10.1-136.el6_6.1, _build date_ Thu Nov  6 13:09:40 2014.
 
 * **[perl-devel](http://www.perl.org/)** - Header files for use in perl development. _Version_ 5.10.1-136.el6_6.1, _build date_ Thu Nov  6 13:09:40 2014.
 
+* **[perl-XML-Parser](http://search.cpan.org/dist/XML-Parser/)** - Perl module for parsing XML files. _Version_ 2.36-7.el6, _build date_ Mon Apr 19 09:19:19 2010.
+
 * **[python27](http://www.python.org/)** - An interpreted, interactive, object-oriented programming language. _Version_ 2.7.3-3.ceda.el6, _build date_ Fri Feb 21 13:13:33 2014.
-
-* **[python27-Cython](http://www.cython.org)** - The Cython compiler for writing C extensions for the Python language.. _Version_ 0.17.3-1.ceda.el6, _build date_ Tue Dec 18 11:59:09 2012.
-
-* **[python27-Jug](http://luispedro.org/software/jug)** - A Task Based Parallelization Framework. _Version_ 0.9.6-1.ceda.el6, _build date_ Wed Feb  5 16:44:33 2014.
-
-* **[python27-MarkupSafe](http://github.com/mitsuhiko/markupsafe)** - Implements a XML/HTML/XHTML Markup safe string for Python. _Version_ 0.18-1.ceda.el6, _build date_ Thu Feb 13 15:22:05 2014.
-
-* **[python27-PIL](http://www.pythonware.com/products/pil)** - Python Imaging Library. _Version_ 1.1.7-2.ceda.el6, _build date_ Mon Apr 28 11:37:08 2014.
-
-* **[python27-Pydap](http://pydap.org/)** - Pure Python Opendap/DODS client and server.. _Version_ 3.1.RC1-2.ceda.el6, _build date_ Tue Dec 18 12:04:41 2012.
-
-* **[python27-Pygments](http://pygments.org/)** - Pygments is a syntax highlighting package written in Python.. _Version_ 1.5-3.ceda.el6, _build date_ Thu Feb  6 12:11:30 2014.
-
-* **[python27-Shapely](https://github.com/Toblerity/Shapely)** - Geometric objects, predicates, and operations. _Version_ 1.2.16-2.ceda.el6, _build date_ Wed Jan 23 12:17:39 2013.
 
 * **[python27-backports-ssl_match_hostname](http://bitbucket.org/brandon/backports.ssl_match_hostname)** - The ssl.match_hostname() function from Python 3.4. _Version_ 3.4.0.2-1.ceda.el6, _build date_ Mon Apr 28 10:58:24 2014.
 
@@ -219,6 +199,8 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[python27-cmor](http://www2-pcmdi.llnl.gov/cmor/)** - a library to produce CMOR-compliant netCDF files (for Python 2.7). _Version_ 2.8.2-2.ceda.el6, _build date_ Thu Jan 24 13:27:45 2013.
 
+* **[python27-Cython](http://www.cython.org)** - The Cython compiler for writing C extensions for the Python language.. _Version_ 0.17.3-1.ceda.el6, _build date_ Tue Dec 18 11:59:09 2012.
+
 * **[python27-ipython](http://ipython.org)** - IPython: Productive Interactive Computing. _Version_ 2.0.0-1.ceda, _build date_ Mon Apr 28 11:04:13 2014.
 
 * **[python27-iris](http://scitools.github.com/iris)** - A powerful, easy to use, and community-driven Python library for analysing and visualising meteorological and oceanographic data sets. _Version_ 1.7.3-1.ceda.el6, _build date_ Tue Jan 27 02:28:13 2015.
@@ -226,6 +208,10 @@ Do not edit the above line. Also, any manual edits after this comment and before
 * **[python27-jasmin_cis](http://proj.badc.rl.ac.uk/cedaservices/wiki/JASMIN/CommunityIntercomparisonSuite)** - JASMIN Community Inter-comparison Suite. _Version_ 0.7-1.ceda.el6, _build date_ Tue Jun 24 16:34:01 2014.
 
 * **[python27-jinja2](http://jinja.pocoo.org/)** - A small but fast and easy to use stand-alone template engine written in pure python.. _Version_ 2.7.2-1.ceda.el6, _build date_ Thu Feb 13 15:24:15 2014.
+
+* **[python27-Jug](http://luispedro.org/software/jug)** - A Task Based Parallelization Framework. _Version_ 0.9.6-1.ceda.el6, _build date_ Wed Feb  5 16:44:33 2014.
+
+* **[python27-MarkupSafe](http://github.com/mitsuhiko/markupsafe)** - Implements a XML/HTML/XHTML Markup safe string for Python. _Version_ 0.18-1.ceda.el6, _build date_ Thu Feb 13 15:22:05 2014.
 
 * **[python27-matplotlib](http://matplotlib.sourceforge.net)** - Python plotting package. _Version_ 1.2.0-1.ceda.el6, _build date_ Thu Dec 20 13:42:38 2012.
 
@@ -243,7 +229,13 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[python27-pandas](http://pandas.pydata.org)** - Powerful data structures for data analysis, time series,and statistics. _Version_ 0.12.0-1.ceda.el6, _build date_ Fri Aug 30 15:04:56 2013.
 
+* **[python27-PIL](http://www.pythonware.com/products/pil)** - Python Imaging Library. _Version_ 1.1.7-2.ceda.el6, _build date_ Mon Apr 28 11:37:08 2014.
+
 * **[python27-pycairo](http://cairographics.org/pycairo)** - Python bindings for the cairo library. _Version_ 1.8.6-1.ceda.el6, _build date_ Fri Jun 27 10:27:56 2014.
+
+* **[python27-Pydap](http://pydap.org/)** - Pure Python Opendap/DODS client and server.. _Version_ 3.1.RC1-2.ceda.el6, _build date_ Tue Dec 18 12:04:41 2012.
+
+* **[python27-Pygments](http://pygments.org/)** - Pygments is a syntax highlighting package written in Python.. _Version_ 1.5-3.ceda.el6, _build date_ Thu Feb  6 12:11:30 2014.
 
 * **[python27-pygobject2](http://www.pygtk.org/)** - Python bindings for GObject. _Version_ 2.20.0-1.ceda.el6, _build date_ Fri Jun 27 14:35:07 2014.
 
@@ -269,6 +261,8 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[python27-shapefile](http://code.google.com/p/pyshp/)** - reads and writes ESRI Shapefiles in pure Python. _Version_ 1.1.4-1.ceda.el6, _build date_ Wed Dec 19 16:01:11 2012.
 
+* **[python27-Shapely](https://github.com/Toblerity/Shapely)** - Geometric objects, predicates, and operations. _Version_ 1.2.16-2.ceda.el6, _build date_ Wed Jan 23 12:17:39 2013.
+
 * **[python27-six](http://pypi.python.org/pypi/six/)** - Python 2 and 3 compatibility utilities. _Version_ 1.5.2-1.ceda.el6, _build date_ Wed Feb  5 16:43:02 2014.
 
 * **[python27-tornado](http://www.tornadoweb.org/)** - Tornado is an open source version of the scalable, non-blocking web server and and tools that power FriendFeed. _Version_ 3.2-1.ceda.el6, _build date_ Mon Apr 28 10:33:06 2014.
@@ -276,6 +270,12 @@ Do not edit the above line. Also, any manual edits after this comment and before
 * **[python27-virtualenv](http://www.virtualenv.org)** - Virtual Python Environment builder. _Version_ 1.10.1-2.ceda.el6, _build date_ Thu Feb  6 10:14:37 2014.
 
 * **[python27-windspharm](http://ajdawson.github.com/windspharm/)** - vector wind analysis in spherical coordinates. _Version_ 1.3.1-1.ceda.el6, _build date_ Tue Sep  9 13:29:24 2014.
+
+* **[R](http://www.r-project.org)** - A language for data analysis and graphics. _Version_ 2.10.0-2.el6, _build date_ Thu Oct 18 10:45:17 2012.
+
+* **[R-core](http://www.r-project.org)** - The minimal R components necessary for a functional runtime. _Version_ 2.10.0-2.el6, _build date_ Thu Oct 18 10:45:17 2012.
+
+* **[R-devel](http://www.r-project.org)** - Files for development of R packages. _Version_ 2.10.0-2.el6, _build date_ Thu Oct 18 10:45:17 2012.
 
 * **[subversion](http://subversion.apache.org/)** - A Modern Concurrent Version Control System. _Version_ 1.6.11-12.el6_6, _build date_ Wed Feb  4 13:11:42 2015.
 
