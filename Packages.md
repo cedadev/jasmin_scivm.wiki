@@ -25,7 +25,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[blas](http://www.netlib.org/lapack/)** - The Basic Linear Algebra Subprograms library. _Version_ 3.2.1-4.el6, _build date_ Wed Feb 17 07:57:52 2010.
 
-* **[cdo](https://code.zmaw.de/projects/cdo/wiki)** - Climate Data Operators is a set of operators for working on climate and NWP model data.. _Version_ 1.5.6.1-3.ceda.el6, _build date_ Tue Jan 22 19:40:21 2013.
+* **[cdo](https://code.zmaw.de/projects/cdo/wiki)** - Climate Data Operators is a set of operators for working on climate and NWP model data.. _Version_ 1.6.9-1.ceda.el6, _build date_ Fri May 22 18:59:37 2015.
 
 * **[cmor-devel](http://www2-pcmdi.llnl.gov/cmor/)** - Development libraries for CMOR. _Version_ 2.8.2-2.ceda.el6, _build date_ Thu Jan 24 13:27:45 2013.
 
