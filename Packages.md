@@ -75,7 +75,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[gitk](http://git-scm.com/)** - Git revision tree visualiser. _Version_ 1.7.1-3.el6_4.1, _build date_ Tue Feb 26 10:51:23 2013.
 
-* **[glibc-static](http://sources.redhat.com/glibc/)** - C library static libraries for -static linking.. _Version_ 2.12-1.149.el6_6.7, _build date_ Tue Apr  7 18:28:34 2015.
+* **[glibc-static](http://sources.redhat.com/glibc/)** - C library static libraries for -static linking.. _Version_ 2.12-1.149.el6_6.9, _build date_ Wed May 20 21:56:28 2015.
 
 * **[gnuplot](http://www.gnuplot.info/)** - A program for plotting mathematical expressions and data. _Version_ 4.2.6-2.el6, _build date_ Mon Feb 22 11:26:13 2010.
 
