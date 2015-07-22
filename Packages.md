@@ -33,7 +33,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[dvipng](http://savannah.nongnu.org/projects/dvipng/)** - Converts DVI files to PNG/GIF format. _Version_ 1.11-3.2.el6, _build date_ Tue Apr 27 13:37:48 2010.
 
-* **[emacs](http://www.gnu.org/software/emacs/)** - GNU Emacs text editor. _Version_ 23.1-25.el6, _build date_ Tue May  7 13:19:23 2013.
+* **[emacs](http://www.gnu.org/software/emacs/)** - GNU Emacs text editor. _Version_ 23.1-28.el6, _build date_ Thu Nov 27 10:30:46 2014.
 
 * **[emacs-gnuplot](http://www.gnuplot.info/)** - Emacs bindings for the gnuplot main application. _Version_ 4.2.6-2.el6, _build date_ Mon Feb 22 11:26:13 2010.
 
@@ -47,7 +47,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[firefox](http://www.mozilla.org/projects/firefox/)** - Mozilla Firefox Web browser. _Version_ 38.1.0-1.el6_6, _build date_ Fri Jun 26 21:25:48 2015.
 
-* **[gcc-gfortran](http://gcc.gnu.org)** - Fortran support. _Version_ 4.4.7-11.el6, _build date_ Mon Sep  1 15:00:52 2014.
+* **[gcc-gfortran](http://gcc.gnu.org)** - Fortran support. _Version_ 4.4.7-16.el6, _build date_ Mon Jun  1 13:24:51 2015.
 
 * **[gdal](http://www.gdal.org)** - GIS file format library. _Version_ 1.9.2-1.ceda.el6, _build date_ Fri Apr 26 12:36:52 2013.
 
@@ -75,7 +75,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[gitk](http://git-scm.com/)** - Git revision tree visualiser. _Version_ 1.7.1-3.el6_4.1, _build date_ Tue Feb 26 10:51:23 2013.
 
-* **[glibc-static](http://sources.redhat.com/glibc/)** - C library static libraries for -static linking.. _Version_ 2.12-1.149.el6_6.9, _build date_ Wed May 20 21:56:28 2015.
+* **[glibc-static](http://sources.redhat.com/glibc/)** - C library static libraries for -static linking.. _Version_ 2.12-1.166.el6_7.1, _build date_ Thu Jul 16 22:15:10 2015.
 
 * **[gnuplot](http://www.gnuplot.info/)** - A program for plotting mathematical expressions and data. _Version_ 4.2.6-2.el6, _build date_ Mon Feb 22 11:26:13 2010.
 
@@ -109,13 +109,13 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[hdfeos2](http://hdfeos.org/software)** - HDF-EOS2 libraries. _Version_ 18.1.00-1.ceda.el6, _build date_ Tue Jan 27 03:17:39 2015.
 
-* **[ImageMagick](http://www.imagemagick.org/)** - An X application for displaying and manipulating images. _Version_ 6.5.4.7-7.el6_5, _build date_ Thu Jan 30 15:36:32 2014.
+* **[ImageMagick](http://www.imagemagick.org/)** - An X application for displaying and manipulating images. _Version_ 6.7.2.7-2.el6, _build date_ Fri Feb 27 08:22:28 2015.
 
 * **jasmin-common-vm** - Adds common configuration for JASMIN science VM and for Lotus VM. _Version_ 1.1-25.ceda, _build date_ Tue Jan 27 07:23:14 2015.
 
 * **jasmin-sci-vm** - Adds configuration for JASMIN science VM. _Version_ 1.1-25.ceda, _build date_ Tue Jan 27 07:23:14 2015.
 
-* **[ksh](http://www.kornshell.com/)** - The Original ATT Korn Shell. _Version_ 20120801-21.el6_6.3, _build date_ Mon Apr  6 21:02:02 2015.
+* **[ksh](http://www.kornshell.com/)** - The Original ATT Korn Shell. _Version_ 20120801-28.el6, _build date_ Fri Apr  3 13:37:58 2015.
 
 * **[lapack](http://www.netlib.org/lapack/)** - Numerical linear algebra package libraries. _Version_ 3.2.1-4.el6, _build date_ Wed Feb 17 07:57:52 2010.
 
@@ -173,9 +173,9 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[octave-octcdf](http://octave.sourceforge.net/octcdf/)** - A NetCDF interface for octave. _Version_ 1.1.5-1.ceda.el6, _build date_ Thu Dec 20 15:18:03 2012.
 
-* **[perl-core](http://www.perl.org/)** - Base perl metapackage. _Version_ 5.10.1-136.el6_6.1, _build date_ Thu Nov  6 13:09:40 2014.
+* **[perl-core](http://www.perl.org/)** - Base perl metapackage. _Version_ 5.10.1-141.el6, _build date_ Fri Mar 13 12:00:59 2015.
 
-* **[perl-devel](http://www.perl.org/)** - Header files for use in perl development. _Version_ 5.10.1-136.el6_6.1, _build date_ Thu Nov  6 13:09:40 2014.
+* **[perl-devel](http://www.perl.org/)** - Header files for use in perl development. _Version_ 5.10.1-141.el6, _build date_ Fri Mar 13 12:00:59 2015.
 
 * **[perl-XML-Parser](http://search.cpan.org/dist/XML-Parser/)** - Perl module for parsing XML files. _Version_ 2.36-7.el6, _build date_ Mon Apr 19 09:19:19 2010.
 
@@ -277,7 +277,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[R-devel](http://www.r-project.org)** - Files for development of R packages. _Version_ 2.10.0-2.el6, _build date_ Thu Oct 18 10:45:17 2012.
 
-* **[subversion](http://subversion.apache.org/)** - A Modern Concurrent Version Control System. _Version_ 1.6.11-12.el6_6, _build date_ Wed Feb  4 13:11:42 2015.
+* **[subversion](http://subversion.apache.org/)** - A Modern Concurrent Version Control System. _Version_ 1.6.11-14.el6, _build date_ Wed Mar  4 11:30:53 2015.
 
 * **[tcl](http://tcl.sourceforge.net/)** - Tool Command Language, pronounced tickle. _Version_ 8.5.7-6.el6, _build date_ Wed Jun  9 13:58:01 2010.
 
@@ -303,7 +303,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[uuid-devel](http://www.ossp.org/pkg/lib/uuid/)** - Development support for Universally Unique Identifier library. _Version_ 1.6.1-10.el6, _build date_ Mon Feb  1 16:41:19 2010.
 
-* **[vim-enhanced](http://www.vim.org/)** - A version of the VIM editor which includes recent enhancements. _Version_ 7.2.411-1.8.el6, _build date_ Fri Feb 17 15:24:22 2012.
+* **[vim-enhanced](http://www.vim.org/)** - A version of the VIM editor which includes recent enhancements. _Version_ 7.4.629-5.el6, _build date_ Tue Mar 31 16:14:20 2015.
 
 * **[xconv](http://badc.nerc.ac.uk/help/software/xconv/)** - a tool for viewing and converting climate data in various formats. _Version_ 1.92dev-1.ceda.el6, _build date_ Wed Feb  5 16:51:54 2014.
 
