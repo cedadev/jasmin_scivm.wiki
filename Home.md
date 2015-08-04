@@ -6,9 +6,11 @@ Please visit http://www.jasmin.ac.uk/ for details of how to get access to the JA
 
 For information about recent changes to the JASMIN Analysis Platform and releases on JASMIN please see the [Updates page](https://github.com/cedadev/jasmin_scivm/wiki/updates).
 
-<img alt="JAP Sketch" src="https://github.com/cedadev/jasmin_scivm/blob/master/doc/images/jasmin_platform_sketch.png" width="800px"/>
+## Running the JAP yourself
 
-## Getting Started
+The following image shows how you can install, try and deploy the JAP yourself:
+
+<img alt="JAP Sketch" src="https://github.com/cedadev/jasmin_scivm/blob/master/doc/images/jasmin_platform_sketch.png" width="800px"/>
 
 You can install the RPMs onto an existing system.  RPMs are available for Red hat Enterprise Linux 6 or a binary-compatible alternative such as CentOS 6.x.
 
