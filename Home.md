@@ -6,7 +6,7 @@ Please visit http://www.jasmin.ac.uk/ for details of how to get access to the JA
 
 For information about recent changes to the JASMIN Analysis Platform and releases on JASMIN please see the [Updates page](https://github.com/cedadev/jasmin_scivm/wiki/updates).
 
-## Running the JAP yourself
+## Run the JAP yourself
 
 The following image shows how you can install, try and deploy the JAP yourself:
 
@@ -18,7 +18,7 @@ You can install the RPMs onto an existing system.  RPMs are available for Red ha
 <tr>
   <td style="padding-top: 20px; padding-bottom: 20px; padding-right: 20px">
     <a class="flashbutton"
-       href="/cedaservices/wiki/JASMIN/AnalysisPlatform/Installation#RPMs">Install as RPMs</a>
+       href="https://github.com/cedadev/jasmin_scivm/wiki/Installation">Install as RPMs</a>
   </td>
   <td>
     Install JASMIN Analysis Platform RPMs on RHEL/CentOS Linux
