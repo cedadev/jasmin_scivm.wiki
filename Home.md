@@ -4,7 +4,7 @@ Please visit http://www.jasmin.ac.uk/ for details of how to get access to the JA
 
 ## Recent System Updates
 
-For information about recent changes to the JASMIN Analysis Platform and releases on JASMIN please see the [Updates page].
+For information about recent changes to the JASMIN Analysis Platform and releases on JASMIN please see the [Updates page](https://github.com/cedadev/jasmin_scivm/wiki/updates).
 
 <img alt="JAP Sketch" src="https://github.com/cedadev/jasmin_scivm/blob/master/doc/images/jasmin_platform_sketch.png" width="800px"/>
 
