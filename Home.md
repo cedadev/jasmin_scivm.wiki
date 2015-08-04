@@ -6,7 +6,7 @@ Please visit http://www.jasmin.ac.uk/ for details of how to get access to the JA
 
 For information about recent changes to the JASMIN Analysis Platform and releases on JASMIN please see the [Updates page](https://github.com/cedadev/jasmin_scivm/wiki/updates).
 
-## Run the JAP yourself
+## Install it yourself
 
 The following image shows how you can install, try and deploy the JAP yourself:
 
