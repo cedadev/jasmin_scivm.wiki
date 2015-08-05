@@ -1,6 +1,6 @@
 The JASMIN Analysis Platform is a Linux based system containing many of the tools used by Atmospheric and Earth Observation scientists to analyse data. [CEDA](http://www.ceda.ac.uk) maintains a set of RPMs compatible with Red hat Enterprise Linux 6 and CentOS 6.4 which radically reduces the overhead in installing these analysis tools.  The JASMIN Analysis Platform is installed on all shared-analysis VMs within the [JASMIN infrastructure](http://www.jasmin.ac.uk/) and the LOTUS cluster. It can be installed on dedicated VMs within JASMIN/CEMS on request.
 
-If you are a linux user or system administrator you can make use of the JASMIN Analysis Platform by following the installation instructions on this wiki.
+If you are a linux user or system administrator you can make use of the JASMIN Analysis Platform by following the [installation instructions](Install) on this wiki.
 
 Please visit http://www.jasmin.ac.uk/ for details of how to get access to the JASMIN infrastructure.
 
