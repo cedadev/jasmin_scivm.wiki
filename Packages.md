@@ -115,7 +115,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **jasmin-sci-vm** - Adds configuration for JASMIN science VM. _Version_ 1.1-25.ceda, _build date_ Tue Jan 27 07:23:14 2015.
 
-* **[ksh](http://www.kornshell.com/)** - The Original ATT Korn Shell. _Version_ 20120801-28.el6, _build date_ Fri Apr  3 13:37:58 2015.
+* **[ksh](http://www.kornshell.com/)** - The Original ATT Korn Shell. _Version_ 20120801-28.el6.1, _build date_ Wed Jul  8 17:35:46 2015.
 
 * **[lapack](http://www.netlib.org/lapack/)** - Numerical linear algebra package libraries. _Version_ 3.2.1-4.el6, _build date_ Wed Feb 17 07:57:52 2010.
 
