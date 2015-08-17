@@ -277,7 +277,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[R-devel](http://www.r-project.org)** - Files for development of R packages. _Version_ 2.10.0-2.el6, _build date_ Thu Oct 18 10:45:17 2012.
 
-* **[subversion](http://subversion.apache.org/)** - A Modern Concurrent Version Control System. _Version_ 1.6.11-14.el6, _build date_ Wed Mar  4 11:30:53 2015.
+* **[subversion](http://subversion.apache.org/)** - A Modern Concurrent Version Control System. _Version_ 1.6.11-15.el6_7, _build date_ Tue Aug  4 14:23:21 2015.
 
 * **[tcl](http://tcl.sourceforge.net/)** - Tool Command Language, pronounced tickle. _Version_ 8.5.7-6.el6, _build date_ Wed Jun  9 13:58:01 2010.
 
