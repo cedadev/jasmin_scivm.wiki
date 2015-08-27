@@ -45,7 +45,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[fftw-devel](http://www.fftw.org/)** - Headers, libraries and docs for the FFTW library. _Version_ 3.2.1-3.1.el6, _build date_ Sat Dec  5 00:34:21 2009.
 
-* **[firefox](http://www.mozilla.org/projects/firefox/)** - Mozilla Firefox Web browser. _Version_ 38.2.0-4.el6_7, _build date_ Fri Aug  7 10:30:29 2015.
+* **[firefox](http://www.mozilla.org/projects/firefox/)** - Mozilla Firefox Web browser. _Version_ 38.2.1-1.el6_7, _build date_ Wed Aug 26 16:33:23 2015.
 
 * **[gcc-gfortran](http://gcc.gnu.org)** - Fortran support. _Version_ 4.4.7-16.el6, _build date_ Mon Jun  1 13:24:51 2015.
 
