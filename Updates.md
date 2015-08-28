@@ -5,6 +5,82 @@ __start_of_automated_list__
 Do not edit the above line. Also, any manual edits after this comment and before the "end" comment below will be overwritten.
 -->
 
+## Version 1.1-26 (install date 2015-09-10)
+
+
+Python libraries (all with Python 2.7):
+
+* cf-python (for reading, writing and processing CF data) is upgraded
+  to version 1.0.3
+   
+* iris (Met Office analysis and visualisation library) is upgraded to
+  1.8.1
+   
+* cartopy (Met Office library of cartographic tools) is upgraded to
+  0.11.0 (although not the current version)
+   
+*  matplotlib plotting package is upgraded to 1.4.3
+   
+*  basemap (map plotting package using matplotlib) is upgraded to
+   1.0.7
+   
+*  The jasmin_cis (Community Intercomparison Suite) is upgraded to
+   1.0.0
+   
+*  biggus (virtual large arrays module) is upgraded to 0.11
+   
+*  setuptools (used for building other packages) is upgraded to 18.2
+   
+
+Other tools (which in some cases also include python components):
+
+*  CDO (Climate Data Operators) upgraded to 1.6.9
+   
+*  the CF compliance checker is ugraded to 2.0.6
+   
+*  the HDF-EOS2 library is upgraded to 18.1.00 and Fortran support is
+   added
+   
+*  netcdf support is added to the R programming language
+   
+*  GNU Octave (high level language for numerical computations) is
+   upgraded to v4.0.0
+      note: to use the netCDF plugin you now need to set the path, with:
+           addpath("/usr/share/octave/packages/octcdf-1.1.8")
+      we will remove this requirement in a later release if possible
+   
+*  the GEOS geometry engine is upgraded to 3.5.0
+   
+*  GRASS (Geographic Resources Analysis Support System) is installed
+   
+*  GDAL (Geospatial Data Abstraction Library) is upgraded to 2.0.0 (no
+   GRASS plugin yet - to come in next update) note that Ruby bindings
+   are obsoleted
+   
+*  diffuse is added - a graphical tool for merging and comparing text
+   files
+   
+*  llvm (Low Level Virtual Machine optimisation tool) is added,
+   including development libraries
+   
+*  tmux (terminal multiplexer) is added
+   
+*  valgrind (Tool for finding memory management bugs in programs) is
+   added
+   
+*  pdftk (PDF toolkit) is added
+   
+*  the Image::ExifTool perl module (for manipulating image metadata)
+   is added
+   
+*  JasPer development libraries added
+
+
+Note to installers on external machines (not relevant to users on JASMIN):
+'exclude' line in /etc/yum.repos.d/epel-tier1.repo is no longer required 
+and should be removed
+
+
 ## Version 1.1-25 (install date 2015-02-04)
 
 Release notes for JAP 1.1-25.
