@@ -23,21 +23,12 @@ To install the JASMIN Analysis Platform RPMs you will need a 64-bit Red Hat Ente
     rpm -Uvh http://dist.ceda.ac.uk/yumrepo/RPMS/ceda-yumrepo-0.1-1.ceda.el6.noarch.rpm
     ```
 
-2. Work around for grib_api issue
-    ```
-    Edit /etc/yum.repos.d/epel.repo
-    Add line
-    exclude=grib_api*
-    to end of the epel section
-    ```
-
-
-3. Install blas
+2. Install blas
     ```
     yum install blas
     ```
 
-4. Armadillo problem
+3. Armadillo problem
     ```
     Install armadillo-3.800.2-1.el6.src.rpm
     http://proj.badc.rl.ac.uk/cedaservices/raw-attachment/ticket/670/armadillo-3.800.2-1.el6.x86_64.rpm
@@ -49,19 +40,19 @@ To install the JASMIN Analysis Platform RPMs you will need a 64-bit Red Hat Ente
     ```
 
 
-5. Remove nose and setuptools as these create a conflict with the 2.7 version
+4. Remove nose and setuptools as these create a conflict with the 2.7 version
     ```
     yum remove python-nose
     yum remove python-setuptools
     ```
 
 
-6. Install the JAP
+5. Install the JAP
     ```
     yum install jasmin-sci-vm
     ```
 
-7. Further information with netcdf and libarmadillo issues on CentOS 6.5 is documented on this [Trac ticket 670](http://proj.badc.rl.ac.uk/cedaservices/ticket/670).
+6. Further information with netcdf and libarmadillo issues on CentOS 6.5 is documented on this [Trac ticket 670](http://proj.badc.rl.ac.uk/cedaservices/ticket/670).
 
  
 If you don't wish to install all JASMIN Analysis Platform components you install packages manually using yum.  To see what packages are available try:
