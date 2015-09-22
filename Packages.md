@@ -47,7 +47,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[fftw-devel](http://www.fftw.org/)** - Headers, libraries and docs for the FFTW library. _Version_ 3.2.1-3.1.el6, _build date_ Sat Dec  5 00:34:21 2009.
 
-* **[firefox](http://www.mozilla.org/projects/firefox/)** - Mozilla Firefox Web browser. _Version_ 38.2.1-1.el6_7, _build date_ Wed Aug 26 16:33:23 2015.
+* **[firefox](http://www.mozilla.org/projects/firefox/)** - Mozilla Firefox Web browser. _Version_ 38.3.0-2.el6_7, _build date_ Thu Sep 17 10:52:54 2015.
 
 * **[gcc-gfortran](http://gcc.gnu.org)** - Fortran support. _Version_ 4.4.7-16.el6, _build date_ Mon Jun  1 13:24:51 2015.
 
@@ -77,7 +77,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[gitk](http://git-scm.com/)** - Git revision tree visualiser. _Version_ 1.7.1-3.el6_4.1, _build date_ Tue Feb 26 10:51:23 2013.
 
-* **[glibc-static](http://sources.redhat.com/glibc/)** - C library static libraries for -static linking.. _Version_ 2.12-1.166.el6_7.1, _build date_ Thu Jul 16 22:15:10 2015.
+* **[glibc-static](http://sources.redhat.com/glibc/)** - C library static libraries for -static linking.. _Version_ 2.12-1.166.el6_7.3, _build date_ Wed Aug 26 12:24:55 2015.
 
 * **[gnuplot](http://www.gnuplot.info/)** - A program for plotting mathematical expressions and data. _Version_ 4.2.6-2.el6, _build date_ Mon Feb 22 11:26:13 2010.
 
@@ -125,7 +125,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[jasper-devel](http://www.ece.uvic.ca/~mdadams/jasper/)** - Header files, libraries and developer documentation. _Version_ 1.900.1-16.el6_6.3, _build date_ Mon Jan 19 17:08:30 2015.
 
-* **[ksh](http://www.kornshell.com/)** - The Original ATT Korn Shell. _Version_ 20120801-28.el6.1, _build date_ Wed Jul  8 17:35:46 2015.
+* **[ksh](http://www.kornshell.com/)** - The Original ATT Korn Shell. _Version_ 20120801-28.el6_7.3, _build date_ Wed Aug 19 15:20:05 2015.
 
 * **[lapack](http://www.netlib.org/lapack/)** - Numerical linear algebra package libraries. _Version_ 3.2.1-4.el6, _build date_ Wed Feb 17 07:57:52 2010.
 
