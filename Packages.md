@@ -187,9 +187,9 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[pdftk](http://www.pdftk.com)** - PDFtk, The PDF Toolkit. _Version_ 2.02-1.el6, _build date_ Mon Jan 20 23:14:31 2014.
 
-* **[perl-core](http://www.perl.org/)** - Base perl metapackage. _Version_ 5.10.1-141.el6, _build date_ Fri Mar 13 12:00:59 2015.
+* **[perl-core](http://www.perl.org/)** - Base perl metapackage. _Version_ 5.10.1-141.el6_7.1, _build date_ Thu Oct  1 14:11:00 2015.
 
-* **[perl-devel](http://www.perl.org/)** - Header files for use in perl development. _Version_ 5.10.1-141.el6, _build date_ Fri Mar 13 12:00:59 2015.
+* **[perl-devel](http://www.perl.org/)** - Header files for use in perl development. _Version_ 5.10.1-141.el6_7.1, _build date_ Thu Oct  1 14:11:00 2015.
 
 * **[perl-Image-ExifTool](http://www.cpan.org)** - Image-ExifTool - Read and write meta information. _Version_ 9.98-1.ceda.el6, _build date_ Mon Jul 13 13:04:01 2015.
 
