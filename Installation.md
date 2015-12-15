@@ -2,7 +2,7 @@ To install the JASMIN Analysis Platform RPMs you will need a 64-bit Red Hat Ente
 
 ### 64-bit Red Hat Enterprise Linux 6.4
 
- 1. Configure the EPEL 6 repository.  Use the RPM below or see the [http://fedoraproject.org/wiki/EPEL EPEL Home Page] for available mirrors.
+ 1. Configure the EPEL 6 repository.  Use the RPM below or see the [EPEL Home Page](http://fedoraproject.org/wiki/EPEL) for available mirrors.
     ```
     $ rpm -Uvh https://dl.fedoraproject.org/pub/epel/epel-release-latest-6.noarch.rpm
     ```
@@ -37,9 +37,7 @@ To install the JASMIN Analysis Platform RPMs you will need a 64-bit Red Hat Ente
     ```
     yum install http://proj.badc.rl.ac.uk/cedaservices/raw-attachment/ticket/670/armadillo-3.800.2-1.el6.x86_64.rpm
     ```
-    (or `yum localinstall` a downloaded copy) 
-
-    (Corresponding source if wanted is at [http://proj.badc.rl.ac.uk/cedaservices/raw-attachment/ticket/670/armadillo-3.800.2-1.el6.src.rpm])
+    (or `yum localinstall` a downloaded copy. Corresponding source if wanted is at http://proj.badc.rl.ac.uk/cedaservices/raw-attachment/ticket/670/armadillo-3.800.2-1.el6.src.rpm )
 
 4. Remove `nose` and `setuptools` as these create a conflict with the 2.7 version
     ```
