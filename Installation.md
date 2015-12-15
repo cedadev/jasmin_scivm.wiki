@@ -32,18 +32,16 @@ To install the JASMIN Analysis Platform RPMs you will need a 64-bit Red Hat Ente
     ```
 
 3. Armadillo problem
+
+    Install special `armadillo-3.800.2-1.el6.src.rpm`
     ```
-    Install armadillo-3.800.2-1.el6.src.rpm
-    http://proj.badc.rl.ac.uk/cedaservices/raw-attachment/ticket/670/armadillo-3.800.2-1.el6.x86_64.rpm
-
-    "yum install" the above
-    (or "yum localinstall" downloaded copy) 
-
-    (Corresponding source if wanted is at http://proj.badc.rl.ac.uk/cedaservices/raw-attachment/ticket/670/armadillo-3.800.2-1.el6.src.rpm)
+    yum install http://proj.badc.rl.ac.uk/cedaservices/raw-attachment/ticket/670/armadillo-3.800.2-1.el6.x86_64.rpm
     ```
+    (or `yum localinstall` a downloaded copy) 
 
+    (Corresponding source if wanted is at [http://proj.badc.rl.ac.uk/cedaservices/raw-attachment/ticket/670/armadillo-3.800.2-1.el6.src.rpm])
 
-4. Remove nose and setuptools as these create a conflict with the 2.7 version
+4. Remove `nose` and `setuptools` as these create a conflict with the 2.7 version
     ```
     yum remove python-nose
     yum remove python-setuptools
