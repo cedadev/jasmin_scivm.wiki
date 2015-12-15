@@ -4,8 +4,9 @@ To install the JASMIN Analysis Platform RPMs you will need a 64-bit Red Hat Ente
 
  1. Configure the EPEL 6 repository.  Use the RPM below or see the [http://fedoraproject.org/wiki/EPEL EPEL Home Page] for available mirrors.
     ```
-    $ rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm
+    $ rpm -Uvh https://dl.fedoraproject.org/pub/epel/epel-release-latest-6.noarch.rpm
     ```
+
  2. Configure the CEDA repository.  See the [CEDA Yum Repository](http://dist.ceda.ac.uk/yumrepo/RPMS) for the latest configuration RPM.
     ```
     $ rpm -Uvh http://dist.ceda.ac.uk/yumrepo/RPMS/ceda-yumrepo-0.1-1.ceda.el6.noarch.rpm
@@ -15,12 +16,14 @@ To install the JASMIN Analysis Platform RPMs you will need a 64-bit Red Hat Ente
     $ yum install jasmin-sci-vm
     ```
 
- '''64-bit Centos 6.x'''
+### 64-bit Centos 6.x
 
  1. Configure repositories
+    
+    Install EPEL and CEDA repositories by running (`epel-release` is included in the CentOS Extras repository, which is enabled by default)
     ```
-    rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm
-    rpm -Uvh http://dist.ceda.ac.uk/yumrepo/RPMS/ceda-yumrepo-0.1-1.ceda.el6.noarch.rpm
+    $ yum install epel-release 
+    $ rpm -Uvh http://dist.ceda.ac.uk/yumrepo/RPMS/ceda-yumrepo-0.1-1.ceda.el6.noarch.rpm
     ```
 
 2. Install blas
