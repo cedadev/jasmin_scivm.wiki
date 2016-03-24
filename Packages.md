@@ -73,9 +73,9 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[geos-devel](http://trac.osgeo.org/geos/)** - Development libraries for GEOS. _Version_ 3.5.0-1.ceda.el6, _build date_ Sun Aug 23 21:10:19 2015.
 
-* **[git](http://git-scm.com/)** - Fast Version Control System. _Version_ 1.7.1-3.el6_4.1, _build date_ Tue Feb 26 10:50:05 2013.
+* **[git](http://git-scm.com/)** - Fast Version Control System. _Version_ 1.7.1-4.el6_7.1, _build date_ Sat Mar 19 02:35:04 2016.
 
-* **[gitk](http://git-scm.com/)** - Git revision tree visualiser. _Version_ 1.7.1-3.el6_4.1, _build date_ Tue Feb 26 10:51:23 2013.
+* **[gitk](http://git-scm.com/)** - Git revision tree visualiser. _Version_ 1.7.1-4.el6_7.1, _build date_ Sat Mar 19 02:35:57 2016.
 
 * **[glibc-static](http://sources.redhat.com/glibc/)** - C library static libraries for -static linking.. _Version_ 2.12-1.166.el6_7.7, _build date_ Fri Jan 29 04:18:07 2016.
 
