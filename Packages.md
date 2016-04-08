@@ -153,6 +153,8 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[libcdms](http://proj.badc.rl.ac.uk/ndg/wiki/CdatLite)** - libcdms library from CDAT. _Version_ 6.0rc2-6.ceda.el6, _build date_ Thu Apr  7 19:32:01 2016.
 
+* **libcrayutil** - a Cray-compatibility utility library for building UM-related utilities. _Version_ 20121128-2.ceda.el6, _build date_ Wed Jan  2 10:09:10 2013.
+
 * **libdrs** - Data Retrieval and Storage System library. _Version_ 20130102-3.ceda.el6, _build date_ Thu Apr  7 19:42:19 2016.
 
 * **[libRmath](http://www.r-project.org)** - Standalone math library from the R project. _Version_ 2.10.0-2.el6, _build date_ Thu Oct 18 10:45:17 2012.
