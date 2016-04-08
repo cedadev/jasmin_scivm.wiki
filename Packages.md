@@ -25,9 +25,9 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[blas](http://www.netlib.org/lapack/)** - The Basic Linear Algebra Subprograms library. _Version_ 3.2.1-4.el6, _build date_ Wed Feb 17 07:57:52 2010.
 
-* **[cdo](https://code.zmaw.de/projects/cdo/wiki)** - Climate Data Operators is a set of operators for working on climate and NWP model data.. _Version_ 1.6.9-1.ceda.el6, _build date_ Fri May 22 18:59:37 2015.
+* **[cdo](https://code.zmaw.de/projects/cdo/wiki)** - Climate Data Operators is a set of operators for working on climate and NWP model data.. _Version_ 1.7.1-1.ceda.el6, _build date_ Thu Apr  7 20:19:45 2016.
 
-* **[cmor-devel](http://www2-pcmdi.llnl.gov/cmor/)** - Development libraries for CMOR. _Version_ 2.8.2-2.ceda.el6, _build date_ Thu Jan 24 13:27:45 2013.
+* **[cmor-libs](http://www2-pcmdi.llnl.gov/cmor/)** - Development libraries for CMOR. _Version_ 2.9.2-3.ceda.el6, _build date_ Thu Apr  7 23:14:08 2016.
 
 * **[ddd](http://www.gnu.org/software/ddd/)** - GUI for several command-line debuggers. _Version_ 3.3.12-6.el6, _build date_ Thu Jan 30 17:06:33 2014.
 
@@ -37,9 +37,21 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[emacs](http://www.gnu.org/software/emacs/)** - GNU Emacs text editor. _Version_ 23.1-28.el6, _build date_ Thu Nov 27 10:30:46 2014.
 
+* **[emacs-common-ess](http://ESS.R-project.org/)** - Emacs Speaks Statistics add-on package for Emacs. _Version_ 15.03.1-1.ceda.el6, _build date_ Sun Mar  6 20:27:00 2016.
+
+* **[emacs-ess](http://ESS.R-project.org/)** - Compiled elisp files to run Emacs Speaks Statistics under GNU Emacs. _Version_ 15.03.1-1.ceda.el6, _build date_ Sun Mar  6 20:27:00 2016.
+
+* **[emacs-ess-el](http://ESS.R-project.org/)** - Elisp source files for Emacs Speaks Statistics under GNU Emacs. _Version_ 15.03.1-1.ceda.el6, _build date_ Sun Mar  6 20:27:00 2016.
+
 * **[emacs-gnuplot](http://www.gnuplot.info/)** - Emacs bindings for the gnuplot main application. _Version_ 4.2.6-2.el6, _build date_ Mon Feb 22 11:26:13 2010.
 
 * **[emos](http://www.ecmwf.int/products/data/software/download/interpolation.html)** - EMOSLIB interpolation software from ECMWF. _Version_ 000382-1.ceda.el6, _build date_ Thu Jan  3 07:40:36 2013.
+
+* **[esmf](https://www.earthsystemcog.org/projects/esmf/)** - Software for building and coupling weather, climate, and related models. _Version_ 7.0.0b57-1.ceda.el6, _build date_ Thu Apr  7 17:38:53 2016.
+
+* **[esmf-doc](https://www.earthsystemcog.org/projects/esmf/)** - HTML documentation for ESMF. _Version_ 7.0.0b57-1.ceda.el6, _build date_ Thu Apr  7 17:38:53 2016.
+
+* **[esmf-python27](https://www.earthsystemcog.org/projects/esmf/)** - Python 2.7 bindings for ESMF. _Version_ 7.0.0b57-1.ceda.el6, _build date_ Thu Apr  7 17:38:53 2016.
 
 * **[ferret](http://www.ferret.noaa.gov/Ferret/)** - An Analysis Tool for Gridded and Non-Gridded Data. _Version_ 6.93-1.ceda.el6, _build date_ Tue Jan 27 05:53:35 2015.
 
@@ -51,27 +63,27 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[gcc-gfortran](http://gcc.gnu.org)** - Fortran support. _Version_ 4.4.7-16.el6, _build date_ Mon Jun  1 13:24:51 2015.
 
-* **[gdal](http://www.gdal.org)** - GIS file format library. _Version_ 2.0.0-1.ceda.el6, _build date_ Mon Aug 24 00:26:46 2015.
+* **[gdal](http://www.gdal.org)** - GIS file format library. _Version_ 2.0.0-5.ceda.el6, _build date_ Thu Apr  7 23:34:36 2016.
 
-* **[gdal-devel](http://www.gdal.org)** - Development files for the GDAL file format library. _Version_ 2.0.0-1.ceda.el6, _build date_ Mon Aug 24 00:26:46 2015.
+* **[gdal-devel](http://www.gdal.org)** - Development files for the GDAL file format library. _Version_ 2.0.0-5.ceda.el6, _build date_ Thu Apr  7 23:34:36 2016.
 
-* **[gdal-doc](http://www.gdal.org)** - Documentation for GDAL. _Version_ 2.0.0-1.ceda.el6, _build date_ Mon Aug 24 00:26:46 2015.
+* **[gdal-doc](http://www.gdal.org)** - Documentation for GDAL. _Version_ 2.0.0-5.ceda.el6, _build date_ Thu Apr  7 23:34:36 2016.
 
-* **[gdal-java](http://www.gdal.org)** - Java modules for the GDAL file format library. _Version_ 2.0.0-1.ceda.el6, _build date_ Mon Aug 24 00:26:46 2015.
+* **[gdal-java](http://www.gdal.org)** - Java modules for the GDAL file format library. _Version_ 2.0.0-5.ceda.el6, _build date_ Thu Apr  7 23:34:36 2016.
 
-* **[gdal-javadoc](http://www.gdal.org)** - Javadocs for gdal. _Version_ 2.0.0-1.ceda.el6, _build date_ Mon Aug 24 00:26:46 2015.
+* **[gdal-javadoc](http://www.gdal.org)** - Javadocs for gdal. _Version_ 2.0.0-5.ceda.el6, _build date_ Thu Apr  7 23:34:36 2016.
 
-* **[gdal-libs](http://www.gdal.org)** - GDAL file format library. _Version_ 2.0.0-1.ceda.el6, _build date_ Mon Aug 24 00:26:46 2015.
+* **[gdal-libs](http://www.gdal.org)** - GDAL file format library. _Version_ 2.0.0-5.ceda.el6, _build date_ Thu Apr  7 23:34:36 2016.
 
-* **[gdal-perl](http://www.gdal.org)** - Perl modules for the GDAL file format library. _Version_ 2.0.0-1.ceda.el6, _build date_ Mon Aug 24 00:26:46 2015.
+* **[gdal-perl](http://www.gdal.org)** - Perl modules for the GDAL file format library. _Version_ 2.0.0-5.ceda.el6, _build date_ Thu Apr  7 23:34:36 2016.
 
-* **[gdal-python27](http://www.gdal.org)** - Python 2.7 modules for the GDAL file format library. _Version_ 2.0.0-1.ceda.el6, _build date_ Mon Aug 24 00:26:46 2015.
+* **[gdal-python27](http://www.gdal.org)** - Python 2.7 modules for the GDAL file format library. _Version_ 2.0.0-5.ceda.el6, _build date_ Thu Apr  7 23:34:36 2016.
 
 * **[geany](http://www.geany.org/)** - A fast and lightweight IDE using GTK2. _Version_ 1.24.1-1.el6, _build date_ Mon Apr 28 20:41:17 2014.
 
-* **[geos](http://trac.osgeo.org/geos/)** - Geometry Engine, Open Source. _Version_ 3.5.0-1.ceda.el6, _build date_ Sun Aug 23 21:10:19 2015.
+* **[geos](http://trac.osgeo.org/geos/)** - Geometry Engine, Open Source. _Version_ 3.5.0-2.ceda.el6, _build date_ Thu Apr  7 23:02:47 2016.
 
-* **[geos-devel](http://trac.osgeo.org/geos/)** - Development libraries for GEOS. _Version_ 3.5.0-1.ceda.el6, _build date_ Sun Aug 23 21:10:19 2015.
+* **[geos-devel](http://trac.osgeo.org/geos/)** - Development libraries for GEOS. _Version_ 3.5.0-2.ceda.el6, _build date_ Thu Apr  7 23:02:47 2016.
 
 * **[git](http://git-scm.com/)** - Fast Version Control System. _Version_ 1.7.1-4.el6_7.1, _build date_ Sat Mar 19 02:35:04 2016.
 
@@ -83,27 +95,31 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[gpsbabel](http://www.gpsbabel.org)** - A tool to convert between various formats used by GPS devices. _Version_ 1.4.4-1.ceda.el6, _build date_ Fri Apr 26 12:14:14 2013.
 
+* **[GraphicsMagick-c++](http://www.graphicsmagick.org/)** - GraphicsMagick Magick++ library (C++ bindings). _Version_ 1.3.20-3.el6, _build date_ Thu Aug 28 14:12:21 2014.
+
 * **[graphviz](http://www.graphviz.org/)** - Graph Visualization Tools. _Version_ 2.36.0-1.ceda.el6, _build date_ Thu Feb 20 16:47:52 2014.
 
 * **[graphviz-python27](http://www.graphviz.org/)** - Python 2.7 extension for graphviz. _Version_ 2.36.0-1.ceda.el6, _build date_ Thu Feb 20 16:47:52 2014.
 
-* **[grass](http://grass.osgeo.org)** - GRASS - Geographic Resources Analysis Support System. _Version_ 6.4.4-1.ceda.el6, _build date_ Mon Aug 24 16:47:05 2015.
+* **[grass](http://grass.osgeo.org)** - GRASS - Geographic Resources Analysis Support System. _Version_ 6.4.4-3.ceda.el6, _build date_ Thu Apr  7 23:08:21 2016.
 
-* **[grass-devel](http://grass.osgeo.org)** - GRASS (Geographic Resources Analysis Support System) development headers. _Version_ 6.4.4-1.ceda.el6, _build date_ Mon Aug 24 16:47:05 2015.
+* **[grass-devel](http://grass.osgeo.org)** - GRASS (Geographic Resources Analysis Support System) development headers. _Version_ 6.4.4-3.ceda.el6, _build date_ Thu Apr  7 23:08:21 2016.
 
-* **[grass-libs](http://grass.osgeo.org)** - GRASS (Geographic Resources Analysis Support System) runtime libraries. _Version_ 6.4.4-1.ceda.el6, _build date_ Mon Aug 24 16:47:05 2015.
+* **[grass-libs](http://grass.osgeo.org)** - GRASS (Geographic Resources Analysis Support System) runtime libraries. _Version_ 6.4.4-3.ceda.el6, _build date_ Thu Apr  7 23:08:21 2016.
 
-* **[grib_api](http://www.ecmwf.int)** - The ECMWF GRIB API is an application program interface accessible from C and FORTRAN programs developed for encoding and decoding WMO FM-92 GRIB edition 1 and edition 2 messages.. _Version_ 1.12.1-1.ceda.el6, _build date_ Wed Jun 25 15:53:40 2014.
+* **[grib_api](http://www.ecmwf.int)** - The ECMWF GRIB API is an application program interface accessible from C and FORTRAN programs developed for encoding and decoding WMO FM-92 GRIB edition 1 and edition 2 messages.. _Version_ 1.12.1-2.ceda.el6, _build date_ Thu Apr  7 23:08:57 2016.
 
-* **[grib_api-devel](http://www.ecmwf.int)** - Development files for grib_api. _Version_ 1.12.1-1.ceda.el6, _build date_ Wed Jun 25 15:53:40 2014.
+* **[grib_api-devel](http://www.ecmwf.int)** - Development files for grib_api. _Version_ 1.12.1-2.ceda.el6, _build date_ Thu Apr  7 23:08:57 2016.
 
-* **[grib_api-fortran](http://www.ecmwf.int)** - Fortran 90 interface for grib_api. _Version_ 1.12.1-1.ceda.el6, _build date_ Wed Jun 25 15:53:40 2014.
+* **[grib_api-fortran](http://www.ecmwf.int)** - Fortran 90 interface for grib_api. _Version_ 1.12.1-2.ceda.el6, _build date_ Thu Apr  7 23:08:57 2016.
 
-* **[grib_api-python27](http://www.ecmwf.int)** - Python interface for grib_api. _Version_ 1.12.1-1.ceda.el6, _build date_ Wed Jun 25 15:53:40 2014.
+* **[grib_api-python27](http://www.ecmwf.int)** - Python interface for grib_api. _Version_ 1.12.1-2.ceda.el6, _build date_ Thu Apr  7 23:08:57 2016.
 
 * **[gsl-devel](http://www.gnu.org/software/gsl/)** - Libraries and the header files for GSL development. _Version_ 1.13-1.el6, _build date_ Thu Nov 19 21:49:35 2009.
 
 * **[gsl-static](http://www.gnu.org/software/gsl/)** - Static libraries of the GSL package. _Version_ 1.13-1.el6, _build date_ Thu Nov 19 21:49:35 2009.
+
+* **[gtk2-devel](http://www.gtk.org)** - Development files for GTK+. _Version_ 2.24.23-6.el6, _build date_ Fri Aug 29 09:30:12 2014.
 
 * **[gv](http://www.gnu.org/software/gv/)** - A X front-end for the Ghostscript PostScript(TM) interpreter. _Version_ 3.7.1-1.el6, _build date_ Fri Dec 10 21:14:35 2010.
 
@@ -111,17 +127,19 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[hdf-devel](http://hdfgroup.org/products/hdf4/index.html)** - HDF development files. _Version_ 4.2.9-1.ceda.el6, _build date_ Fri Apr 26 10:56:58 2013.
 
-* **[hdf5](http://www.hdfgroup.org/HDF5)** - HDF5 is a unique technology suite that makes possible the management of extremely large and complex data collections.. _Version_ 1.8.9-2.ceda.el6, _build date_ Thu Oct 18 11:49:04 2012.
+* **[hdf5](http://www.hdfgroup.org/HDF5)** - HDF5 is a unique technology suite that makes possible the management of extremely large and complex data collections.. _Version_ 1.8.12-2.ceda.el6, _build date_ Mon Dec  7 12:11:16 2015.
 
-* **[hdf5-devel](http://www.hdfgroup.org/HDF5)** - Development libraries for HDF5.. _Version_ 1.8.9-2.ceda.el6, _build date_ Thu Oct 18 11:49:04 2012.
+* **[hdf5-devel](http://www.hdfgroup.org/HDF5)** - Development libraries for HDF5.. _Version_ 1.8.12-2.ceda.el6, _build date_ Mon Dec  7 12:11:16 2015.
 
 * **[hdfeos2](http://hdfeos.org/software)** - HDF-EOS2 libraries. _Version_ 19.1.00-1.ceda.el6, _build date_ Mon Jul 13 09:52:33 2015.
 
+* **[hdfeos5](http://hdfeos.org/software)** - HDF-EOS5 libraries. _Version_ 1.15-1.ceda.el6, _build date_ Thu Apr  7 23:43:47 2016.
+
 * **[ImageMagick](http://www.imagemagick.org/)** - An X application for displaying and manipulating images. _Version_ 6.7.2.7-2.el6, _build date_ Fri Feb 27 08:22:28 2015.
 
-* **jasmin-common-vm** - Adds common configuration for JASMIN science VM and for Lotus VM. _Version_ 1.1-26.ceda, _build date_ Fri Aug 28 16:43:06 2015.
+* **jasmin-common-vm** - Adds common configuration for JASMIN science VM and for Lotus VM. _Version_ 1.1-27.ceda, _build date_ Fri Apr  8 13:44:35 2016.
 
-* **jasmin-sci-vm** - Adds configuration for JASMIN science VM. _Version_ 1.1-26.ceda, _build date_ Fri Aug 28 16:43:06 2015.
+* **jasmin-sci-vm** - Adds configuration for JASMIN science VM. _Version_ 1.1-27.ceda, _build date_ Fri Apr  8 13:44:35 2016.
 
 * **[jasper-devel](http://www.ece.uvic.ca/~mdadams/jasper/)** - Header files, libraries and developer documentation. _Version_ 1.900.1-16.el6_6.3, _build date_ Mon Jan 19 17:08:30 2015.
 
@@ -132,6 +150,10 @@ Do not edit the above line. Also, any manual edits after this comment and before
 * **[lapack-devel](http://www.netlib.org/lapack/)** - LAPACK development libraries. _Version_ 3.2.1-4.el6, _build date_ Wed Feb 17 07:57:52 2010.
 
 * **[leafpad](http://tarot.freeshell.org/leafpad/)** - GTK+ based simple text editor. _Version_ 0.8.18.1-1.el6, _build date_ Fri May 20 23:52:30 2011.
+
+* **[libcdms](http://proj.badc.rl.ac.uk/ndg/wiki/CdatLite)** - libcdms library from CDAT. _Version_ 6.0rc2-6.ceda.el6, _build date_ Thu Apr  7 19:32:01 2016.
+
+* **libdrs** - Data Retrieval and Storage System library. _Version_ 20130102-3.ceda.el6, _build date_ Thu Apr  7 19:42:19 2016.
 
 * **[libRmath](http://www.r-project.org)** - Standalone math library from the R project. _Version_ 2.10.0-2.el6, _build date_ Thu Oct 18 10:45:17 2012.
 
@@ -155,35 +177,41 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[ncBrowse](http://www.epic.noaa.gov/java/ncBrowse/)** - a graphical netCDF file browser. _Version_ 1.6.5-2.ceda.el6, _build date_ Thu Jan 24 16:42:25 2013.
 
-* **[ncl](http://www.ncl.ucar.edu/)** - NCAR Command Language. _Version_ 6.1.2-2.ceda.el6, _build date_ Tue Jan 20 07:04:42 2015.
+* **[nccmp](http://nccmp.sourceforge.net/)** - nccmp compares two NetCDF files bitwise.. _Version_ 1.7.5.1-2.ceda.el6, _build date_ Fri Apr  8 12:10:05 2016.
 
-* **[nco](http://nco.sourceforge.net/)** - The netCDF Operators (NCO) perform a range of operations using netCDF files as input. _Version_ 4.4.2-1.ceda.el6, _build date_ Mon Feb 17 09:48:59 2014.
+* **[ncl](http://www.ncl.ucar.edu/)** - NCAR Command Language. _Version_ 6.3.0-2.ceda.el6, _build date_ Sun Dec  6 15:23:51 2015.
 
-* **[nco-devel](http://nco.sourceforge.net/)** - Development libraries for NCO. _Version_ 4.4.2-1.ceda.el6, _build date_ Mon Feb 17 09:48:59 2014.
+* **[nco](http://nco.sourceforge.net/)** - The netCDF Operators (NCO) perform a range of operations using netCDF files as input. _Version_ 4.5.5-1.ceda.el6, _build date_ Thu Apr  7 17:44:10 2016.
 
-* **[ncview](http://meteora.ucsd.edu/~pierce/ncview_home_page.html)** - a netCDF visual browser. _Version_ 2.1.2-1.ceda.el6, _build date_ Mon Dec 17 10:46:44 2012.
+* **[nco-devel](http://nco.sourceforge.net/)** - Development libraries for NCO. _Version_ 4.5.5-1.ceda.el6, _build date_ Thu Apr  7 17:44:10 2016.
+
+* **[ncview](http://meteora.ucsd.edu/~pierce/ncview_home_page.html)** - a netCDF visual browser. _Version_ 2.1.7-1.ceda.el6, _build date_ Thu Apr  7 20:33:06 2016.
 
 * **[nedit](http://nedit.org)** - A GUI text editor for systems with X. _Version_ 5.5-23.el6, _build date_ Thu Jul  8 10:20:24 2010.
 
-* **[netcdf](http://www.unidata.ucar.edu/software/netcdf/)** - NetCDF is a set of libraries and related data formats for array-oriented scientific data.. _Version_ 4.3.2-1.ceda.el6, _build date_ Thu Sep 11 07:14:49 2014.
+* **[netcdf](http://www.unidata.ucar.edu/software/netcdf/)** - NetCDF is a set of libraries and related data formats for array-oriented scientific data.. _Version_ 4.4.0-1.ceda.el6, _build date_ Thu Apr  7 16:54:35 2016.
 
-* **[netcdf-c++](http://www.unidata.ucar.edu/software/netcdf/)** - C++ bindings for netCDF. _Version_ 4.2-3.ceda.el6, _build date_ Thu Sep 11 07:23:31 2014.
+* **[netcdf-c++](http://www.unidata.ucar.edu/software/netcdf/)** - C++ bindings for netCDF. _Version_ 4.2-4.ceda.el6, _build date_ Fri Apr  8 12:35:27 2016.
 
-* **[netcdf-c++-devel](http://www.unidata.ucar.edu/software/netcdf/)** - C++ development libraries for netCDF.. _Version_ 4.2-3.ceda.el6, _build date_ Thu Sep 11 07:23:31 2014.
+* **[netcdf-c++-devel](http://www.unidata.ucar.edu/software/netcdf/)** - C++ development libraries for netCDF.. _Version_ 4.2-4.ceda.el6, _build date_ Fri Apr  8 12:35:27 2016.
 
-* **[netcdf-devel](http://www.unidata.ucar.edu/software/netcdf/)** - Development libraries for netCDF.. _Version_ 4.3.2-1.ceda.el6, _build date_ Thu Sep 11 07:14:49 2014.
+* **[netcdf-devel](http://www.unidata.ucar.edu/software/netcdf/)** - Development libraries for netCDF.. _Version_ 4.4.0-1.ceda.el6, _build date_ Thu Apr  7 16:54:35 2016.
 
-* **[netcdf-fortran](http://www.unidata.ucar.edu/software/netcdf/)** - Fortran bindings for netCDF. _Version_ 4.2-3.ceda.el6, _build date_ Thu Sep 11 07:21:16 2014.
+* **[netcdf-fortran](http://www.unidata.ucar.edu/software/netcdf/)** - Fortran bindings for netCDF. _Version_ 4.4.3-2.ceda.el6, _build date_ Fri Apr  8 13:41:13 2016.
 
-* **[netcdf-fortran-devel](http://www.unidata.ucar.edu/software/netcdf/)** - Fortran development libraries for netCDF.. _Version_ 4.2-3.ceda.el6, _build date_ Thu Sep 11 07:21:16 2014.
+* **[netcdf-fortran-devel](http://www.unidata.ucar.edu/software/netcdf/)** - Fortran development libraries for netCDF.. _Version_ 4.4.3-2.ceda.el6, _build date_ Fri Apr  8 13:41:13 2016.
 
-* **[octave](http://www.octave.org)** - A high-level language for numerical computations. _Version_ 4.0.0-1.ceda.el6, _build date_ Mon Aug 24 17:06:48 2015.
+* **[octave](http://www.octave.org)** - A high-level language for numerical computations. _Version_ 4.0.0-2.ceda.el6, _build date_ Mon Dec  7 13:32:21 2015.
 
-* **[octave-devel](http://www.octave.org)** - Development headers and files for Octave. _Version_ 4.0.0-1.ceda.el6, _build date_ Mon Aug 24 17:06:48 2015.
+* **[octave-devel](http://www.octave.org)** - Development headers and files for Octave. _Version_ 4.0.0-2.ceda.el6, _build date_ Mon Dec  7 13:32:21 2015.
 
-* **[octave-doc](http://www.octave.org)** - Documentation for Octave. _Version_ 4.0.0-1.ceda.el6, _build date_ Mon Aug 24 17:06:48 2015.
+* **[octave-doc](http://www.octave.org)** - Documentation for Octave. _Version_ 4.0.0-2.ceda.el6, _build date_ Mon Dec  7 13:32:21 2015.
 
-* **[octave-octcdf](http://octave.sourceforge.net/octcdf/)** - A NetCDF interface for octave. _Version_ 1.1.8-1.ceda.el6, _build date_ Fri Aug 28 14:11:03 2015.
+* **[octave-netcdf](http://octave.sourceforge.net/netcdf/)** - A MATLAB compatible NetCDF interface for Octave. _Version_ 1.0.7-2.ceda.el6, _build date_ Thu Apr  7 18:18:35 2016.
+
+* **[octave-octcdf](http://octave.sourceforge.net/octcdf/)** - A NetCDF interface for octave. _Version_ 1.1.8-3.ceda.el6, _build date_ Thu Apr  7 18:19:25 2016.
+
+* **[p7zip](http://p7zip.sourceforge.net/)** - Very high compression ratio file archiver. _Version_ 15.09-9.el6, _build date_ Mon Jan 25 05:36:17 2016.
 
 * **[pdftk](http://www.pdftk.com)** - PDFtk, The PDF Toolkit. _Version_ 2.02-1.el6, _build date_ Mon Jan 20 23:14:31 2014.
 
@@ -205,25 +233,29 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[python27-cartopy](https://github.com/SciTools/cartopy)** - a cartographic python library with matplotlib support. _Version_ 0.11.2-1.ceda.el6, _build date_ Fri Aug 28 14:55:54 2015.
 
-* **[python27-cdat_lite](http://proj.badc.rl.ac.uk/ndg/wiki/CdatLite)** - Core components of the Climate Data Analysis tools.  This software is based on CDAT-6.0.alpha-ge3b1a45 and cdunfpp0.13.. _Version_ 6.0rc2-4.ceda.el6, _build date_ Mon Feb 10 18:11:50 2014.
+* **[python27-cdat_lite](http://proj.badc.rl.ac.uk/ndg/wiki/CdatLite)** - Core components of the Climate Data Analysis tools.  This software is based on CDAT-6.0.alpha-ge3b1a45 and cdunfpp0.13.. _Version_ 6.0rc2-6.ceda.el6, _build date_ Thu Apr  7 19:32:01 2016.
 
-* **[python27-cf](http://cfpython.bitbucket.org/)** - Python interface to the CF data model. _Version_ 1.0.3-1.ceda.el6, _build date_ Mon Aug 24 13:31:53 2015.
+* **[python27-cf](http://cfpython.bitbucket.org/)** - Python interface to the CF data model. _Version_ 1.1.5-1.ceda.el6, _build date_ Thu Apr  7 17:42:49 2016.
 
-* **[python27-cf-checker](https://github.com/cedadev/cf-checker/wiki)** - The NetCDF Climate Forcast Conventions compliance checker. _Version_ 2.0.6-1.ceda.el6, _build date_ Thu Jul 16 12:33:31 2015.
+* **[python27-cf-checker](https://github.com/cedadev/cf-checker/wiki)** - The NetCDF Climate Forcast Conventions compliance checker. _Version_ 2.0.9-1.ceda.el6, _build date_ Thu Apr  7 18:33:21 2016.
 
-* **[python27-cfplot](http://climate.ncas.ac.uk/~andy/cfplot_sphinx/_build/html)** - Climate plots in Python. _Version_ 1.2-1.ceda.el6, _build date_ Thu Feb 20 15:10:21 2014.
+* **[python27-cf_units](https://github.com/SciTools/cf_units)** - Python interface to Unidata/UCAR UDUNITS-2 and netcdftime. _Version_ 1.0.0-1.ceda.el6, _build date_ Thu Apr  7 18:08:38 2016.
 
-* **[python27-cmor](http://www2-pcmdi.llnl.gov/cmor/)** - a library to produce CMOR-compliant netCDF files (for Python 2.7). _Version_ 2.8.2-2.ceda.el6, _build date_ Thu Jan 24 13:27:45 2013.
+* **[python27-cfplot](http://climate.ncas.ac.uk/~andy/cfplot_sphinx/_build/html)** - Climate plots in Python. _Version_ 1.9.10-1.ceda.el6, _build date_ Thu Apr  7 17:44:40 2016.
 
-* **[python27-Cython](http://www.cython.org)** - The Cython compiler for writing C extensions for the Python language.. _Version_ 0.17.3-1.ceda.el6, _build date_ Tue Dec 18 11:59:09 2012.
+* **[python27-cfview](http://climate.ncas.ac.uk/~andy/cfview_sphinx/_build/html/#)** - Graohical User Interface to cf-python and cfplot. _Version_ 0.6.10-1.ceda.el6, _build date_ Mon Nov 30 08:09:12 2015.
+
+* **[python27-cis](http://www.cistools.net/)** - Community Intercomparison Suite. _Version_ 1.3.4-1.ceda.el6, _build date_ Thu Apr  7 20:37:10 2016.
+
+* **[python27-cmor](http://www2-pcmdi.llnl.gov/cmor/)** - a library to produce CMOR-compliant netCDF files (for Python 2.7). _Version_ 2.9.2-3.ceda.el6, _build date_ Thu Apr  7 23:14:08 2016.
+
+* **[python27-Cython](http://www.cython.org)** - The Cython compiler for writing C extensions for the Python language.. _Version_ 0.24-1.ceda.el6, _build date_ Thu Apr  7 21:09:28 2016.
 
 * **[python27-dateutil](https://dateutil.readthedocs.org)** - Extensions to the standard Python datetime module. _Version_ 2.4.2-1.ceda.el6, _build date_ Sun Aug 23 16:45:28 2015.
 
 * **[python27-ipython](http://ipython.org)** - IPython: Productive Interactive Computing. _Version_ 2.0.0-1.ceda, _build date_ Mon Apr 28 11:04:13 2014.
 
-* **[python27-iris](http://scitools.org.uk/iris/)** - A powerful, easy to use, and community-driven Python library for analysing and visualising meteorological and oceanographic data sets. _Version_ 1.8.1-1.ceda.el6, _build date_ Fri Aug 28 15:01:26 2015.
-
-* **[python27-jasmin_cis](http://proj.badc.rl.ac.uk/cedaservices/wiki/JASMIN/CommunityIntercomparisonSuite)** - JASMIN Community Inter-comparison Suite. _Version_ 1.0.0-1.ceda.el6, _build date_ Mon Jul 13 10:11:38 2015.
+* **[python27-iris](http://scitools.org.uk/iris/)** - A powerful, easy to use, and community-driven Python library for analysing and visualising meteorological and oceanographic data sets. _Version_ 1.9.2-1.ceda.el6, _build date_ Thu Apr  7 18:11:05 2016.
 
 * **[python27-jinja2](http://jinja.pocoo.org/)** - A small but fast and easy to use stand-alone template engine written in pure python.. _Version_ 2.7.2-1.ceda.el6, _build date_ Thu Feb 13 15:24:15 2014.
 
@@ -237,13 +269,13 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[python27-mpi4py-mpich](http://mpi4py.googlecode.com/)** - MPI for Python. _Version_ 1.3-1.ceda, _build date_ Sat Nov 22 13:08:26 2014.
 
-* **[python27-nappy](http://proj.badc.rl.ac.uk/cows/wiki/CowsSupport/Nappy)** - NASA Ames Processing in Python. _Version_ 1.1.2-1.ceda.el6, _build date_ Fri Feb 14 23:48:26 2014.
+* **[python27-nappy](http://proj.badc.rl.ac.uk/cows/wiki/CowsSupport/Nappy)** - NASA Ames Processing in Python. _Version_ 1.1.2-2.ceda.el6, _build date_ Thu Apr  7 18:21:13 2016.
 
-* **[python27-netCDF4](http://netcdf4-python.googlecode.com/svn/trunk/docs/netCDF4-module.html)** - Provides an object-oriented python interface to the netCDF version 4 library.. _Version_ 1.0.7-2.ceda.el6, _build date_ Thu Feb  6 10:28:29 2014.
+* **[python27-netCDF4](http://netcdf4-python.googlecode.com/svn/trunk/docs/netCDF4-module.html)** - Provides an object-oriented python interface to the netCDF version 4 library.. _Version_ 1.0.7-4.ceda.el6, _build date_ Thu Apr  7 17:04:32 2016.
 
 * **[python27-nose](http://readthedocs.org/docs/nose/)** - nose extends unittest to make testing easier. _Version_ 1.3.4-1.ceda.el6, _build date_ Thu Sep 11 06:37:53 2014.
 
-* **[python27-numpy](http://numpy.scipy.org)** - NumPy: array processing for numbers, strings, records, and objects.. _Version_ 1.7.0-3.ceda.el6, _build date_ Thu Sep  5 07:36:08 2013.
+* **[python27-numpy](http://numpy.scipy.org)** - NumPy: array processing for numbers, strings, records, and objects.. _Version_ 1.11.0-1.ceda.el6, _build date_ Thu Apr  7 21:12:17 2016.
 
 * **[python27-pandas](http://pandas.pydata.org)** - Powerful data structures for data analysis, time series,and statistics. _Version_ 0.12.0-1.ceda.el6, _build date_ Fri Aug 30 15:04:56 2013.
 
@@ -255,9 +287,13 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[python27-Pydap](http://pydap.org/)** - Pure Python Opendap/DODS client and server.. _Version_ 3.1.RC1-2.ceda.el6, _build date_ Tue Dec 18 12:04:41 2012.
 
+* **[python27-pygeode](http://pygeode.github.io)** - Gridded data manipulator for Python. _Version_ 1.0.4a-1.ceda.el6, _build date_ Sat Nov  7 15:44:28 2015.
+
 * **[python27-Pygments](http://pygments.org/)** - Pygments is a syntax highlighting package written in Python.. _Version_ 1.5-3.ceda.el6, _build date_ Thu Feb  6 12:11:30 2014.
 
 * **[python27-pygobject2](http://www.pygtk.org/)** - Python bindings for GObject. _Version_ 2.20.0-1.ceda.el6, _build date_ Fri Jun 27 14:35:07 2014.
+
+* **[python27-pygrib](https://pypi.python.org/pypi/pygrib)** - Python module for reading/writing GRIB files. _Version_ 2.0.1-1.ceda.el6, _build date_ Thu Apr  7 22:33:45 2016.
 
 * **[python27-pygtk2](http://www.pygtk.org/)** - Python bindings for GTK+. _Version_ 2.16.0-1.ceda.el6, _build date_ Fri Jun 27 16:07:52 2014.
 
@@ -277,7 +313,9 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[python27-rpy2](https://pypi.python.org/pypi/rpy2/)** - Rpy2 is a Python interface to the R language.. _Version_ 2.3.9-1.ceda.el6, _build date_ Fri Feb 21 11:59:19 2014.
 
-* **[python27-scipy](http://www.scipy.org)** - SciPy: Scientific Library for Python. _Version_ 0.13.1-1.ceda.el6, _build date_ Wed Dec  4 14:55:26 2013.
+* **[python27-ScientificPython](http://dirac.cnrs-orleans.fr/ScientificPython/)** - Various Python modules for scientific computing. _Version_ 2.9.4-2.ceda.el6, _build date_ Fri Apr  8 12:25:37 2016.
+
+* **[python27-scipy](http://www.scipy.org)** - SciPy: Scientific Library for Python. _Version_ 0.17.0-1.ceda.el6, _build date_ Fri Apr  8 01:10:02 2016.
 
 * **[python27-setuptools](https://bitbucket.org/pypa/setuptools)** - Easily download, build, install, upgrade, and uninstall Python packages. _Version_ 18.2-1.ceda.el6, _build date_ Sun Aug 23 20:03:15 2015.
 
@@ -301,7 +339,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[R-devel](http://www.r-project.org)** - Files for development of R packages. _Version_ 2.10.0-2.el6, _build date_ Thu Oct 18 10:45:17 2012.
 
-* **[R-ncdf](http://cran.r-project.org/web/packages/ncdf/index.html)** - netCDF access library for R. _Version_ 1.6.8-1.ceda.el6, _build date_ Fri Aug 28 13:23:31 2015.
+* **[R-ncdf](http://cran.r-project.org/web/packages/ncdf/index.html)** - netCDF access library for R. _Version_ 1.6.8-2.ceda.el6, _build date_ Thu Apr  7 18:23:54 2016.
 
 * **[subversion](http://subversion.apache.org/)** - A Modern Concurrent Version Control System. _Version_ 1.6.11-15.el6_7, _build date_ Tue Aug  4 14:23:21 2015.
 
@@ -321,11 +359,13 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[tmux](http://sourceforge.net/projects/tmux)** - A terminal multiplexer. _Version_ 1.6-3.el6, _build date_ Sat Aug 10 06:34:19 2013.
 
-* **[udunits](http://www.unidata.ucar.edu/software/udunits/)** - UDUNITS provides support for units of physical quantities.. _Version_ 2.1.24-2.ceda.el6, _build date_ Thu Oct 18 12:02:23 2012.
+* **[udunits](http://www.unidata.ucar.edu/software/udunits/)** - UDUNITS provides support for units of physical quantities.. _Version_ 2.1.24-3.ceda.el6, _build date_ Thu Apr  7 22:58:07 2016.
 
-* **[udunits-devel](http://www.unidata.ucar.edu/software/udunits/)** - Development libraries for udunits. _Version_ 2.1.24-2.ceda.el6, _build date_ Thu Oct 18 12:02:23 2012.
+* **[udunits-devel](http://www.unidata.ucar.edu/software/udunits/)** - Development libraries for udunits. _Version_ 2.1.24-3.ceda.el6, _build date_ Thu Apr  7 22:58:07 2016.
 
-* **umutil** - Various utilities related to the Unified Model. _Version_ 20130102-1.ceda.el6, _build date_ Tue Jan  8 13:44:59 2013.
+* **umutil** - Various utilities related to the Unified Model. _Version_ 20130102-2.ceda.el6, _build date_ Thu Apr  7 19:44:02 2016.
+
+* **umutil-lib** - Development libraries for compiling UM utilities. _Version_ 20130102-2.ceda.el6, _build date_ Thu Apr  7 19:44:02 2016.
 
 * **[uuid](http://www.ossp.org/pkg/lib/uuid/)** - Universally Unique Identifier library. _Version_ 1.6.1-10.el6, _build date_ Mon Feb  1 16:41:19 2010.
 
@@ -335,9 +375,13 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[vim-enhanced](http://www.vim.org/)** - A version of the VIM editor which includes recent enhancements. _Version_ 7.4.629-5.el6, _build date_ Tue Mar 31 16:14:20 2015.
 
-* **[xconv](http://badc.nerc.ac.uk/help/software/xconv/)** - a tool for viewing and converting climate data in various formats. _Version_ 1.92dev-1.ceda.el6, _build date_ Wed Feb  5 16:51:54 2014.
+* **[wxGTK-devel](http://www.wxwidgets.org/)** - Development files for the wxGTK2 library. _Version_ 2.8.12-1.el6, _build date_ Thu Apr 14 11:05:31 2011.
+
+* **[xconv](http://cms.ncas.ac.uk/documents/xconv/index.html)** - a tool for viewing and converting climate data in various formats. _Version_ 1.93-1.ceda.el6, _build date_ Mon Nov  9 16:11:33 2015.
 
 * **[xemacs](http://www.xemacs.org/)** - Different version of Emacs. _Version_ 21.5.31-5.el6, _build date_ Sat Mar 17 07:45:37 2012.
+
+* **[xorg-x11-util-macros](http://www.x.org)** - X.Org X11 Autotools macros. _Version_ 1.17-2.el6, _build date_ Thu Jul 26 17:59:09 2012.
 
 * **[xpdf](http://www.foolabs.com/xpdf/)** - A PDF file viewer for the X Window System. _Version_ 3.04-6.el6, _build date_ Tue Dec  2 19:16:11 2014.
 
