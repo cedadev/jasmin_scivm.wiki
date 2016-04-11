@@ -5,6 +5,103 @@ __start_of_automated_list__
 Do not edit the above line. Also, any manual edits after this comment and before the "end" comment below will be overwritten.
 -->
 
+## Version 1.1-27 (install date 2016-04-13)
+
+
+
+* SCIENTIFIC SOFTWARE
+
+ * Python packages (for Python 2.7):
+
+   * Add the cf_units package (interface to UDUNITS-2 from
+     the Met Office)
+
+   * Update the Climate Model Output Rewriter (CMOR) to
+     2.9.2
+
+   * Update the Community Intercomparison Suite (CIS,
+     previously called jasmin_cis) to 1.3.4.
+
+   * Update IRIS (data abstraction layer from the Met
+     Office) to 1.9.2
+
+   * Update numpy (base scientific computing package) to
+     1.11.0
+
+   * Update scipy (high level scientific computing tools) to
+     0.17.0
+
+   * Add ScientificPython (library of scientific tools)
+
+   * Add pygeode (Python package for dealing with large
+     gridded datasets)
+
+   * Add pygrib (interface to GRIB files)
+
+
+ * Development libraries:
+
+   * Update the netCDF C library to 4.4.0, and the netCDF
+     Fortran bindings to 4.4.3.
+
+     * NOTE: this has a new library major version number, so
+       users' code dynamically linked to the existing netCDF
+       libraries will have to be recompiled.
+
+   * Update the HDF5 (Hierarchical Data Format 5) libraries
+     to 1.8.12
+
+   * Add the HDF-EOS5 library for NASA Earth Observing
+     System (EOS) data in HDF5 format
+
+   * Add libcdms (the file I/O library from UV-CDAT)
+
+
+ * Other scientific software
+
+   * Update the Climate Data Operators (CDO) to 1.7.1.
+
+   * Add Emacs Speaks Statistics (ESS) - (add-on for emacs
+     editor for interaction with statistical analysis
+     programs including R)
+
+   * Add Earth System Modeling Framework (ESMF) - software
+     infrastructure for building and coupling models -
+     including python bindings
+
+   * Add the nccmp NetCDF Comparison utility.
+
+   * Update the NCAR Command Language (NCL) to 6.3.0.
+
+   * Update ncview (visual browser for netCDF files) to
+     2.1.7
+
+   * Add cfview (visualisation tool for CF data from NCAS)
+
+   * Update xconv (data visualisation and conversion tool
+     from NCAS) to 1.93
+
+   * Upgrade the Climate and Forecast conventions (CF)
+     checker to (2.0.9)
+
+   * Add the netCDF interface to Octave
+
+
+* OTHER
+
+ * Update the Cython (optimising static compiler for python)
+   to 0.24
+
+ * Add p7zip (zip file compression and decompression
+   utility)
+
+ * Add xorg-x11-util-macros for building X Windows packages
+
+ * Add the wxGTK (wxWidgets) development libraries
+
+ * Add GTK2 development libraries.
+
+
 ## Version 1.1-26 (install date 2015-09-10)
 
 
