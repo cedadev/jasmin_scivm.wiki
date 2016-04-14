@@ -19,6 +19,9 @@ Do not edit the above line. Also, any manual edits after this comment and before
    * Update the Climate Model Output Rewriter (CMOR) to
      2.9.2
 
+   * Update the cf-python package from NCAS (for reading,
+     writing and processing CF netCDF data) to 1.1.5.
+
    * Update the Community Intercomparison Suite (CIS,
      previously called jasmin_cis) to 1.3.4.
 
