@@ -135,7 +135,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[hdfeos5](http://hdfeos.org/software)** - HDF-EOS5 libraries. _Version_ 1.15-1.ceda.el6, _build date_ Thu Apr  7 23:43:47 2016.
 
-* **[ImageMagick](http://www.imagemagick.org/)** - An X application for displaying and manipulating images. _Version_ 6.7.2.7-2.el6, _build date_ Fri Feb 27 08:22:28 2015.
+* **[ImageMagick](http://www.imagemagick.org/)** - An X application for displaying and manipulating images. _Version_ 6.7.2.7-4.el6_7, _build date_ Thu May  5 14:35:34 2016.
 
 * **jasmin-common-vm** - Adds common configuration for JASMIN science VM and for Lotus VM. _Version_ 1.1-27.ceda, _build date_ Fri Apr  8 13:44:35 2016.
 
