@@ -59,9 +59,9 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[fftw-devel](http://www.fftw.org/)** - Headers, libraries and docs for the FFTW library. _Version_ 3.2.1-3.1.el6, _build date_ Sat Dec  5 00:34:21 2009.
 
-* **[firefox](http://www.mozilla.org/projects/firefox/)** - Mozilla Firefox Web browser. _Version_ 45.1.0-1.el6_7, _build date_ Thu Apr 21 20:28:49 2016.
+* **[firefox](http://www.mozilla.org/projects/firefox/)** - Mozilla Firefox Web browser. _Version_ 45.1.1-1.el6_8, _build date_ Wed May  4 21:14:39 2016.
 
-* **[gcc-gfortran](http://gcc.gnu.org)** - Fortran support. _Version_ 4.4.7-16.el6, _build date_ Mon Jun  1 13:24:51 2015.
+* **[gcc-gfortran](http://gcc.gnu.org)** - Fortran support. _Version_ 4.4.7-17.el6, _build date_ Wed Dec 16 09:09:32 2015.
 
 * **[gdal](http://www.gdal.org)** - GIS file format library. _Version_ 2.0.0-5.ceda.el6, _build date_ Thu Apr  7 23:34:36 2016.
 
@@ -89,7 +89,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[gitk](http://git-scm.com/)** - Git revision tree visualiser. _Version_ 1.7.1-4.el6_7.1, _build date_ Sat Mar 19 02:35:57 2016.
 
-* **[glibc-static](http://sources.redhat.com/glibc/)** - C library static libraries for -static linking.. _Version_ 2.12-1.166.el6_7.7, _build date_ Fri Jan 29 04:18:07 2016.
+* **[glibc-static](http://sources.redhat.com/glibc/)** - C library static libraries for -static linking.. _Version_ 2.12-1.192.el6, _build date_ Fri Jan 29 04:03:46 2016.
 
 * **[gnuplot](http://www.gnuplot.info/)** - A program for plotting mathematical expressions and data. _Version_ 4.2.6-2.el6, _build date_ Mon Feb 22 11:26:13 2010.
 
@@ -119,7 +119,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[gsl-static](http://www.gnu.org/software/gsl/)** - Static libraries of the GSL package. _Version_ 1.13-1.el6, _build date_ Thu Nov 19 21:49:35 2009.
 
-* **[gtk2-devel](http://www.gtk.org)** - Development files for GTK+. _Version_ 2.24.23-6.el6, _build date_ Fri Aug 29 09:30:12 2014.
+* **[gtk2-devel](http://www.gtk.org)** - Development files for GTK+. _Version_ 2.24.23-8.el6, _build date_ Fri Mar 18 19:29:27 2016.
 
 * **[gv](http://www.gnu.org/software/gv/)** - A X front-end for the Ghostscript PostScript(TM) interpreter. _Version_ 3.7.1-1.el6, _build date_ Fri Dec 10 21:14:35 2010.
 
@@ -143,7 +143,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[jasper-devel](http://www.ece.uvic.ca/~mdadams/jasper/)** - Header files, libraries and developer documentation. _Version_ 1.900.1-16.el6_6.3, _build date_ Mon Jan 19 17:08:30 2015.
 
-* **[ksh](http://www.kornshell.com/)** - The Original ATT Korn Shell. _Version_ 20120801-28.el6_7.3, _build date_ Wed Aug 19 15:20:05 2015.
+* **[ksh](http://www.kornshell.com/)** - The Original ATT Korn Shell. _Version_ 20120801-33.el6, _build date_ Fri Jan  8 18:02:14 2016.
 
 * **[lapack](http://www.netlib.org/lapack/)** - Numerical linear algebra package libraries. _Version_ 3.2.1-4.el6, _build date_ Wed Feb 17 07:57:52 2010.
 
@@ -161,7 +161,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[libRmath-devel](http://www.r-project.org)** - Standalone math library from the R project. _Version_ 2.10.0-2.el6, _build date_ Thu Oct 18 10:45:17 2012.
 
-* **[libuuid](ftp://ftp.kernel.org/pub/linux/utils/util-linux-ng)** - Universally unique ID library. _Version_ 2.17.2-12.18.el6, _build date_ Mon Aug 11 12:03:25 2014.
+* **[libuuid](ftp://ftp.kernel.org/pub/linux/utils/util-linux-ng)** - Universally unique ID library. _Version_ 2.17.2-12.24.el6, _build date_ Tue Mar 15 10:02:45 2016.
 
 * **[llvm-devel](http://llvm.org/)** - Libraries and header files for LLVM. _Version_ 3.4.2-4.el6, _build date_ Sat Jan  3 00:24:57 2015.
 
@@ -169,7 +169,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[mo_unpack](https://puma.nerc.ac.uk/trac/UM_TOOLS/wiki/unpack)** - Met Office PP unpacking library. _Version_ 2.0.1-1.ceda.el6, _build date_ Thu Oct 31 16:39:05 2013.
 
-* **[mpich](http://www.mpich.org)** - A high-performance implementation of MPI. _Version_ 3.1-4.el6, _build date_ Thu Aug 21 12:44:52 2014.
+* **[mpich](http://www.mpich.org)** - A high-performance implementation of MPI. _Version_ 3.1-5.el6, _build date_ Mon Jan 18 14:54:30 2016.
 
 * **[mtk](https://eosweb.larc.nasa.gov/project/misr/tools/misr_toolkit)** - MISR Toolkit. _Version_ 1.4.3-1.ceda.el6, _build date_ Tue Jan 27 06:51:29 2015.
 
@@ -349,7 +349,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[tcl-devel](http://tcl.sourceforge.net/)** - Tcl scripting language development environment. _Version_ 8.5.7-6.el6, _build date_ Wed Jun  9 13:58:01 2010.
 
-* **[tcsh](http://www.tcsh.org/)** - An enhanced version of csh, the C shell. _Version_ 6.17-25.el6_6, _build date_ Tue Jan 27 13:27:52 2015.
+* **[tcsh](http://www.tcsh.org/)** - An enhanced version of csh, the C shell. _Version_ 6.17-35.el6, _build date_ Mon Mar 21 12:02:27 2016.
 
 * **[thea](https://github.com/SciTools/thea)** - A lightweight visulisation GUI for use with Iris and Cartopy. _Version_ 0.1-1.ceda, _build date_ Tue Oct 22 17:21:39 2013.
 
@@ -383,7 +383,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[xemacs](http://www.xemacs.org/)** - Different version of Emacs. _Version_ 21.5.31-5.el6, _build date_ Sat Mar 17 07:45:37 2012.
 
-* **[xorg-x11-util-macros](http://www.x.org)** - X.Org X11 Autotools macros. _Version_ 1.17-2.el6, _build date_ Thu Jul 26 17:59:09 2012.
+* **[xorg-x11-util-macros](http://www.x.org)** - X.Org X11 Autotools macros. _Version_ 1.19.0-3.el6, _build date_ Tue Nov  3 15:19:58 2015.
 
 * **[xpdf](http://www.foolabs.com/xpdf/)** - A PDF file viewer for the X Window System. _Version_ 3.04-6.el6, _build date_ Tue Dec  2 19:16:11 2014.
 
