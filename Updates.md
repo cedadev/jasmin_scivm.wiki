@@ -5,6 +5,15 @@ __start_of_automated_list__
 Do not edit the above line. Also, any manual edits after this comment and before the "end" comment below will be overwritten.
 -->
 
+## Version 1.1-28 (install date 2016-05-26)
+
+The only package updated is python27-biggus, to version 0.13.0.
+
+Biggus version 0.11.0 was not compatible with the current version of Iris
+(1.19.2), and this could lead to incorrect results from some array 
+manipulations in Iris.  Apologies for providing incompatible versions.
+This JAP release fixes that.
+
 ## Version 1.1-27 (install date 2016-04-13)
 
 
