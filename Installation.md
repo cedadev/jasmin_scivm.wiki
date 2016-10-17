@@ -34,13 +34,13 @@ To install the JASMIN Analysis Platform RPMs you will need a 64-bit Red Hat Ente
     $ rpm -Uvh http://dist.ceda.ac.uk/yumrepo/RPMS/ceda-yumrepo-0.1-1.ceda.el6.noarch.rpm
     ```
 
-2. Remove `nose` and `setuptools` as these create a conflict with the 2.7 version
+ 2. Remove `nose` and `setuptools` as these create a conflict with the 2.7 version
     ```
     yum remove python-nose
     yum remove python-setuptools
     ```
 
-3. Perform steps 3 and 4 of the installation for RHEL shown above.
+ 3. Perform steps 3 and 4 of the installation for RHEL shown above.
 
  
 If you don't wish to install all JASMIN Analysis Platform components you install packages manually using yum.  To see what packages are available try:
