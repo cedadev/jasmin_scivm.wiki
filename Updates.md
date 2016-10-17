@@ -5,6 +5,62 @@ __start_of_automated_list__
 Do not edit the above line. Also, any manual edits after this comment and before the "end" comment below will be overwritten.
 -->
 
+## Version 1.1-29 (install date 2016-10-17)
+
+
+* Python library updates:
+
+ * Matplotlib is updated to 1.5.3 (and cycler to 0.10.0)
+  
+ * CF python is updated to 1.3.2
+  
+ * mo_unpack (Met Office packing/unpacking routines for PP files) is
+   updated to 3.1.2 and the Python bindings (mo_pack) is added at version
+   0.2.0
+  
+ * Iris is updated to 1.10.0, and related dependent packages updated
+   (cartopy to 0.14.2, iris_grib to 0.9.0,
+  
+ * virtualenv is updated to 15.0.3
+  
+ * h5py (Python interface to HDF5) is added at version 2.6.0
+  
+
+* Other updates:
+
+ * Climate Data Operators (CDO) are updated to 1.7.2.  (This includes a fix
+   for a user-reported bug affecting GRIB files.)
+  
+ * GDAL is updated to 2.1.1
+  
+ * grib_api (interface to GRIB data files) is updated to 1.17.0 (and the
+   pygrib library rebuilt against this version)
+  
+ * JAGS "a program for analysis of Bayesian hierarchical models" is added
+   (http://mcmc-jags.sourceforge.net/) at version 4.2.0), and the R
+   interface Rjags (version 4.6).
+  
+ * The projections library "proj" is updated to 4.9.0
+  
+ * GNU parallel is added for simple parallelisation. (JASMIN users: this is
+   for light usage only; please use Lotus for any intensive parallel jobs.)
+  
+ * A user-supplied bug-fix for NCL (in shea_util.ncl) has been applied.
+   NOTE REGARDING NCL: we are using a binary release from NCAR, which we
+   have now discovered is compiled against a later version of the HDF5
+   library than what is in the JAP.  This would primarily be an issue when
+   using the static libraries provided with NCL in order to compile other
+   code, rather than with use of the NCL executable itself.  We aim to
+   rectify this by updating HDF5 in the next release and/or building NCL
+   from source.  The current small update does not address this (existing)
+   issue.
+
+ * R is updated to 3.3.1
+
+ * flex-devel (Libraries for flex scanner generator) is added
+
+
+
 ## Version 1.1-28 (install date 2016-05-26)
 
 The only package updated is python27-biggus, to version 0.13.0.
