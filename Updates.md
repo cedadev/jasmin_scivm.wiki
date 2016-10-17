@@ -5,7 +5,7 @@ __start_of_automated_list__
 Do not edit the above line. Also, any manual edits after this comment and before the "end" comment below will be overwritten.
 -->
 
-## Version 1.1-29 (install date 2016-10-17)
+## Version 1.1-29 (install date 2016-10-19)
 
 
 * Python library updates:
