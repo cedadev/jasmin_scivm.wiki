@@ -139,9 +139,9 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[JAGS](http://mcmc-jags.sourceforge.net/)** - Just Another Gibbs Sampler. _Version_ 4.2.0-1.ceda.el6, _build date_ Sun Oct 16 19:43:25 2016.
 
-* **jasmin-common-vm** - Adds common configuration for JASMIN science VM and for Lotus VM. _Version_ 1.1-29.ceda, _build date_ Mon Oct 17 18:49:36 2016.
+* **jasmin-common-vm** - Adds common configuration for JASMIN science VM and for Lotus VM. _Version_ 1.1-30.ceda, _build date_ Thu Oct 20 11:23:36 2016.
 
-* **jasmin-sci-vm** - Adds configuration for JASMIN science VM. _Version_ 1.1-29.ceda, _build date_ Mon Oct 17 18:49:36 2016.
+* **jasmin-sci-vm** - Adds configuration for JASMIN science VM. _Version_ 1.1-30.ceda, _build date_ Thu Oct 20 11:23:36 2016.
 
 * **[jasper-devel](http://www.ece.uvic.ca/~mdadams/jasper/)** - Header files, libraries and developer documentation. _Version_ 1.900.1-16.el6_6.3, _build date_ Mon Jan 19 17:08:30 2015.
 
@@ -247,7 +247,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[python27-biggus](https://github.com/SciTools/biggus)** - Virtual large arrays and lazy evaluation. _Version_ 0.13.0-1.ceda.el6, _build date_ Tue May 24 14:00:53 2016.
 
-* **[python27-cartopy](https://github.com/SciTools/cartopy)** - a cartographic python library with matplotlib support. _Version_ 0.14.2-1.ceda.el6, _build date_ Sun Sep 18 21:21:36 2016.
+* **[python27-cartopy](https://github.com/SciTools/cartopy)** - a cartographic python library with matplotlib support. _Version_ 0.14.2-2.ceda.el6, _build date_ Thu Oct 20 10:53:31 2016.
 
 * **[python27-cdat_lite](http://proj.badc.rl.ac.uk/ndg/wiki/CdatLite)** - Core components of the Climate Data Analysis tools.  This software is based on CDAT-6.0.alpha-ge3b1a45 and cdunfpp0.13.. _Version_ 6.0rc2-6.ceda.el6, _build date_ Thu Apr  7 19:32:01 2016.
 
@@ -261,7 +261,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[python27-cfview](http://climate.ncas.ac.uk/~andy/cfview_sphinx/_build/html/#)** - Graohical User Interface to cf-python and cfplot. _Version_ 0.6.10-1.ceda.el6, _build date_ Mon Nov 30 08:09:12 2015.
 
-* **[python27-cis](http://www.cistools.net/)** - Community Intercomparison Suite. _Version_ 1.3.4-1.ceda.el6, _build date_ Thu Apr  7 20:37:10 2016.
+* **[python27-cis](http://www.cistools.net/)** - Community Intercomparison Suite. _Version_ 1.4.0-1.ceda.el6, _build date_ Thu Oct 20 11:09:18 2016.
 
 * **[python27-cmor](http://www2-pcmdi.llnl.gov/cmor/)** - a library to produce CMOR-compliant netCDF files (for Python 2.7). _Version_ 2.9.2-3.ceda.el6, _build date_ Thu Apr  7 23:14:08 2016.
 
@@ -275,7 +275,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[python27-ipython](http://ipython.org)** - IPython: Productive Interactive Computing. _Version_ 2.0.0-1.ceda, _build date_ Mon Apr 28 11:04:13 2014.
 
-* **[python27-iris](http://scitools.org.uk/iris/)** - A powerful, easy to use, and community-driven Python library for analysing and visualising meteorological and oceanographic data sets. _Version_ 1.10.0-1.ceda.el6, _build date_ Sun Sep 18 15:12:44 2016.
+* **[python27-iris](http://scitools.org.uk/iris/)** - A powerful, easy to use, and community-driven Python library for analysing and visualising meteorological and oceanographic data sets. _Version_ 1.10.0-2.ceda.el6, _build date_ Thu Oct 20 11:00:32 2016.
 
 * **[python27-iris-grib](https://github.com/SciTools/iris-grib)** - GRIB loading for Iris. _Version_ 0.9.0-1.ceda.el6, _build date_ Sun Sep 18 15:11:20 2016.
 
@@ -329,6 +329,8 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[python27-pyparsing](http://pyparsing.wikispaces.com/)** - Python parsing module. _Version_ 2.0.3-1.ceda.el6, _build date_ Sun Aug 23 16:49:13 2015.
 
+* **[python27-pyshp](https://github.com/GeospatialPython/pyshp)** - Pure Python read/write support for ESRI Shapefile format. _Version_ 1.2.10-1.ceda.el6, _build date_ Thu Oct 20 10:33:36 2016.
+
 * **[python27-pyside](http://www.pyside.org)** - Python bindings for 0MQ.. _Version_ 1.2.1-1.ceda.el6, _build date_ Tue Oct 22 13:44:26 2013.
 
 * **[python27-pyspharm](http://code.google.com/p/pyspharm)** - Python Spherical Harmonic Transform Module. _Version_ 1.0.8-1.ceda.el6, _build date_ Tue Sep  9 13:14:27 2014.
@@ -343,9 +345,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[python27-setuptools](https://bitbucket.org/pypa/setuptools)** - Easily download, build, install, upgrade, and uninstall Python packages. _Version_ 18.2-1.ceda.el6, _build date_ Sun Aug 23 20:03:15 2015.
 
-* **[python27-shapefile](http://code.google.com/p/pyshp/)** - reads and writes ESRI Shapefiles in pure Python. _Version_ 1.1.4-1.ceda.el6, _build date_ Wed Dec 19 16:01:11 2012.
-
-* **[python27-Shapely](https://github.com/Toblerity/Shapely)** - Geometric objects, predicates, and operations. _Version_ 1.2.16-2.ceda.el6, _build date_ Wed Jan 23 12:17:39 2013.
+* **[python27-Shapely](https://github.com/Toblerity/Shapely)** - Geometric objects, predicates, and operations. _Version_ 1.5.17-1.ceda.el6, _build date_ Thu Oct 20 10:31:30 2016.
 
 * **[python27-six](http://pypi.python.org/pypi/six/)** - Python 2 and 3 compatibility utilities. _Version_ 1.5.2-1.ceda.el6, _build date_ Wed Feb  5 16:43:02 2014.
 
