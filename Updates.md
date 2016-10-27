@@ -5,6 +5,11 @@ __start_of_automated_list__
 Do not edit the above line. Also, any manual edits after this comment and before the "end" comment below will be overwritten.
 -->
 
+## Version 1.1-30 (install date 2016-10-27)
+
+* Updated the Shapely library to 1.5.17 to fix an incompatibility with cartopy / Iris
+* Updated CIS (Community Intercomarison Suite) to 1.4.0
+
 ## Version 1.1-29 (install date 2016-10-19)
 
 
