@@ -9,7 +9,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 Python packages:
 
-- psycopg2 library. The postgresql client is also installed to support it, but can also be used separately (psql command).
+- psycopg2 library added (version 2.6.2). The postgresql client is also installed to support it, but can also be used separately (psql command).
 - pandas (data structures) library updated to 0.19.1
 - nc-time-axis (netcdftime support for matplotlib axis) added (version 1.0.0)
 - EOF analysis package (https://ajdawson.github.com/eofs) added (version 1.2.0)
