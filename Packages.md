@@ -139,9 +139,9 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[JAGS](http://mcmc-jags.sourceforge.net/)** - Just Another Gibbs Sampler. _Version_ 4.2.0-1.ceda.el6, _build date_ Sun Oct 16 19:43:25 2016.
 
-* **jasmin-common-vm** - Adds common configuration for JASMIN science VM and for Lotus VM. _Version_ 1.1-30.ceda, _build date_ Thu Oct 20 11:23:36 2016.
+* **jasmin-common-vm** - Adds common configuration for JASMIN science VM and for Lotus VM. _Version_ 1.1-31.ceda, _build date_ Mon Dec 12 15:49:40 2016.
 
-* **jasmin-sci-vm** - Adds configuration for JASMIN science VM. _Version_ 1.1-30.ceda, _build date_ Thu Oct 20 11:23:36 2016.
+* **jasmin-sci-vm** - Adds configuration for JASMIN science VM. _Version_ 1.1-31.ceda, _build date_ Mon Dec 12 15:49:40 2016.
 
 * **[jasper-devel](http://www.ece.uvic.ca/~mdadams/jasper/)** - Header files, libraries and developer documentation. _Version_ 1.900.1-16.el6_6.3, _build date_ Mon Jan 19 17:08:30 2015.
 
@@ -215,7 +215,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[octave-octcdf](http://octave.sourceforge.net/octcdf/)** - A NetCDF interface for octave. _Version_ 1.1.8-3.ceda.el6, _build date_ Thu Apr  7 18:19:25 2016.
 
-* **[p7zip](http://p7zip.sourceforge.net/)** - Very high compression ratio file archiver. _Version_ 16.02-1.el6, _build date_ Mon Jul 18 17:48:55 2016.
+* **[p7zip](http://p7zip.sourceforge.net/)** - Very high compression ratio file archiver. _Version_ 16.02-2.el6, _build date_ Mon Nov 21 02:19:45 2016.
 
 * **[parallel](http://www.gnu.org/software/parallel)** - A shell tool for executing jobs in parallel using one or more computers. _Version_ 20160822-1.ceda.el6, _build date_ Sun Sep 18 13:40:04 2016.
 
@@ -255,7 +255,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[python27-cf-checker](https://github.com/cedadev/cf-checker/wiki)** - The NetCDF Climate Forcast Conventions compliance checker. _Version_ 2.0.9-1.ceda.el6, _build date_ Thu Apr  7 18:33:21 2016.
 
-* **[python27-cf_units](https://github.com/SciTools/cf_units)** - Python interface to Unidata/UCAR UDUNITS-2 and netcdftime. _Version_ 1.0.0-1.ceda.el6, _build date_ Thu Apr  7 18:08:38 2016.
+* **[python27-cf_units](https://github.com/SciTools/cf_units)** - Python interface to Unidata/UCAR UDUNITS-2 and netcdftime. _Version_ 1.1.3-1.ceda.el6, _build date_ Sun Dec 11 18:15:57 2016.
 
 * **[python27-cfplot](http://climate.ncas.ac.uk/~andy/cfplot_sphinx/_build/html)** - Climate plots in Python. _Version_ 1.9.10-1.ceda.el6, _build date_ Thu Apr  7 17:44:40 2016.
 
@@ -271,6 +271,8 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[python27-dateutil](https://dateutil.readthedocs.org)** - Extensions to the standard Python datetime module. _Version_ 2.4.2-1.ceda.el6, _build date_ Sun Aug 23 16:45:28 2015.
 
+* **[python27-eofs](https://ajdawson.github.com/eofs)** - EOF analysis in Python. _Version_ 1.2.0-1.ceda.el6, _build date_ Sun Dec 11 18:25:04 2016.
+
 * **[python27-h5py](http://www.h5py.org)** - Read and write HDF5 files from Python. _Version_ 2.6.0-1.ceda.el6, _build date_ Sun Sep 18 19:37:09 2016.
 
 * **[python27-ipython](http://ipython.org)** - IPython: Productive Interactive Computing. _Version_ 2.0.0-1.ceda, _build date_ Mon Apr 28 11:04:13 2014.
@@ -278,6 +280,8 @@ Do not edit the above line. Also, any manual edits after this comment and before
 * **[python27-iris](http://scitools.org.uk/iris/)** - A powerful, easy to use, and community-driven Python library for analysing and visualising meteorological and oceanographic data sets. _Version_ 1.10.0-2.ceda.el6, _build date_ Thu Oct 20 11:00:32 2016.
 
 * **[python27-iris-grib](https://github.com/SciTools/iris-grib)** - GRIB loading for Iris. _Version_ 0.9.0-1.ceda.el6, _build date_ Sun Sep 18 15:11:20 2016.
+
+* **[python27-iris_sample_data](https://github.com/SciTools/iris-sample-data)** - Iris sample data. _Version_ 2.0.0-1.ceda.el6, _build date_ Sun Dec 11 18:09:35 2016.
 
 * **[python27-jinja2](http://jinja.pocoo.org/)** - A small but fast and easy to use stand-alone template engine written in pure python.. _Version_ 2.7.2-1.ceda.el6, _build date_ Thu Feb 13 15:24:15 2014.
 
@@ -295,17 +299,21 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[python27-nappy](http://proj.badc.rl.ac.uk/cows/wiki/CowsSupport/Nappy)** - NASA Ames Processing in Python. _Version_ 1.1.2-2.ceda.el6, _build date_ Thu Apr  7 18:21:13 2016.
 
+* **[python27-nc-time-axis](https://github.com/scitools/nc-time-axis)** - netcdftime support for matplotlib axis. _Version_ 1.0.0-1.ceda.el6, _build date_ Sun Dec 11 17:58:12 2016.
+
 * **[python27-netCDF4](http://netcdf4-python.googlecode.com/svn/trunk/docs/netCDF4-module.html)** - Provides an object-oriented python interface to the netCDF version 4 library.. _Version_ 1.0.7-4.ceda.el6, _build date_ Thu Apr  7 17:04:32 2016.
 
 * **[python27-nose](http://readthedocs.org/docs/nose/)** - nose extends unittest to make testing easier. _Version_ 1.3.4-1.ceda.el6, _build date_ Thu Sep 11 06:37:53 2014.
 
 * **[python27-numpy](http://numpy.scipy.org)** - NumPy: array processing for numbers, strings, records, and objects.. _Version_ 1.11.0-1.ceda.el6, _build date_ Thu Apr  7 21:12:17 2016.
 
-* **[python27-pandas](http://pandas.pydata.org)** - Powerful data structures for data analysis, time series,and statistics. _Version_ 0.12.0-1.ceda.el6, _build date_ Fri Aug 30 15:04:56 2013.
+* **[python27-pandas](http://pandas.pydata.org)** - Powerful data structures for data analysis, time series,and statistics. _Version_ 0.19.1-1.ceda.el6, _build date_ Sun Dec 11 16:04:10 2016.
 
 * **[python27-PIL](http://www.pythonware.com/products/pil)** - Python Imaging Library. _Version_ 1.1.7-2.ceda.el6, _build date_ Mon Apr 28 11:37:08 2014.
 
 * **[python27-psutil](https://github.com/giampaolo/psutil)** - psutil is a cross-platform library for retrieving information onrunning processes and system utilization (CPU, memory, disks, network)in Python.. _Version_ 3.1.1-1.ceda.el6, _build date_ Mon Aug 24 13:30:23 2015.
+
+* **[python27-psycopg2](http://initd.org/psycopg/)** - psycopg2 - Python-PostgreSQL Database Adapter. _Version_ 2.6.2-1.ceda.el6, _build date_ Tue Nov  1 16:20:39 2016.
 
 * **[python27-pycairo](http://cairographics.org/pycairo)** - Python bindings for the cairo library. _Version_ 1.8.6-1.ceda.el6, _build date_ Fri Jun 27 10:27:56 2014.
 
@@ -335,11 +343,17 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[python27-pyspharm](http://code.google.com/p/pyspharm)** - Python Spherical Harmonic Transform Module. _Version_ 1.0.8-1.ceda.el6, _build date_ Tue Sep  9 13:14:27 2014.
 
+* **[python27-pytz](http://pythonhosted.org/pytz)** - World timezone definitions, modern and historical. _Version_ 2016.10-1.ceda.el6, _build date_ Sun Dec 11 15:56:03 2016.
+
+* **[python27-PyYAML](http://pyyaml.org/wiki/PyYAML)** - YAML parser and emitter for Python. _Version_ 3.12-1.ceda.el6, _build date_ Mon Dec 12 15:46:09 2016.
+
 * **[python27-pyzmq](http://github.com/zeromq/pyzmq)** - Python bindings for 0MQ.. _Version_ 2.2.0.1-3.ceda.el6, _build date_ Mon Jan 21 11:00:42 2013.
 
 * **[python27-rpy2](https://pypi.python.org/pypi/rpy2/)** - Rpy2 is a Python interface to the R language.. _Version_ 2.3.9-1.ceda.el6, _build date_ Fri Feb 21 11:59:19 2014.
 
 * **[python27-ScientificPython](http://dirac.cnrs-orleans.fr/ScientificPython/)** - Various Python modules for scientific computing. _Version_ 2.9.4-2.ceda.el6, _build date_ Fri Apr  8 12:25:37 2016.
+
+* **[python27-scikit-learn](http://scikit-learn.org/)** - A set of python modules for machine learning and data mining. _Version_ 0.17b1-1.ceda.el6, _build date_ Sun Dec 11 16:10:09 2016.
 
 * **[python27-scipy](http://www.scipy.org)** - SciPy: Scientific Library for Python. _Version_ 0.17.0-1.ceda.el6, _build date_ Fri Apr  8 01:10:02 2016.
 
@@ -367,7 +381,11 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[rjags](http://cran.r-project.org/web/packages/ncdf/index.html)** - R interface to the JAGS library. _Version_ 4.6-1.ceda.el6, _build date_ Mon Oct 17 14:05:53 2016.
 
-* **[subversion](http://subversion.apache.org/)** - A Modern Concurrent Version Control System. _Version_ 1.6.11-15.el6_7, _build date_ Tue Aug  4 14:23:21 2015.
+* **[subversion](http://www.wandisco.com)** - A Modern Concurrent Versioning system.. _Version_ 1.8.17-1, _build date_ Thu Dec  1 13:52:23 2016.
+
+* **[subversion-devel](http://www.wandisco.com)** - Development package for Subversion developers.. _Version_ 1.8.17-1, _build date_ Thu Dec  1 13:52:23 2016.
+
+* **[subversion-tools](http://www.wandisco.com)** - Tools for Subversion. _Version_ 1.8.17-1, _build date_ Thu Dec  1 13:52:23 2016.
 
 * **[tcl](http://tcl.sourceforge.net/)** - Tool Command Language, pronounced tickle. _Version_ 8.5.7-6.el6, _build date_ Wed Jun  9 13:58:01 2010.
 
