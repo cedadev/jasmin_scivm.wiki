@@ -417,7 +417,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[valgrind](http://www.valgrind.org/)** - Tool for finding memory management bugs in programs. _Version_ 3.8.1-8.el6, _build date_ Thu Feb 26 09:13:31 2015.
 
-* **[vim-enhanced](http://www.vim.org/)** - A version of the VIM editor which includes recent enhancements. _Version_ 7.4.629-5.el6, _build date_ Tue Mar 31 16:14:20 2015.
+* **[vim-enhanced](http://www.vim.org/)** - A version of the VIM editor which includes recent enhancements. _Version_ 7.4.629-5.el6_8.1, _build date_ Mon Dec 12 14:49:18 2016.
 
 * **[wxGTK-devel](http://www.wxwidgets.org/)** - Development files for the wxGTK2 library. _Version_ 2.8.12-1.el6, _build date_ Thu Apr 14 11:05:31 2011.
 
