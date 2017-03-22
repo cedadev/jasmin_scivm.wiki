@@ -23,7 +23,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **bbcp-config** - configures bbcp to use IPv4 by default. _Version_ 1-1.ceda, _build date_ Wed Sep 10 17:18:07 2014.
 
-* **[blas](http://www.netlib.org/lapack/)** - The Basic Linear Algebra Subprograms library. _Version_ 3.2.1-4.el6, _build date_ Wed Feb 17 07:57:52 2010.
+* **[blas](http://www.netlib.org/lapack/)** - The Basic Linear Algebra Subprograms library. _Version_ 3.2.1-5.el6, _build date_ Wed Oct  5 02:29:18 2016.
 
 * **[cdo](https://code.zmaw.de/projects/cdo/wiki)** - Climate Data Operators is a set of operators for working on climate and NWP model data.. _Version_ 1.7.2-1.ceda.el6, _build date_ Sun Sep 18 19:44:44 2016.
 
@@ -65,7 +65,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[flex-devel](http://flex.sourceforge.net/)** - Libraries for flex scanner generator. _Version_ 2.5.35-9.el6, _build date_ Tue Feb 25 16:58:49 2014.
 
-* **[gcc-gfortran](http://gcc.gnu.org)** - Fortran support. _Version_ 4.4.7-17.el6, _build date_ Wed Dec 16 09:09:32 2015.
+* **[gcc-gfortran](http://gcc.gnu.org)** - Fortran support. _Version_ 4.4.7-18.el6, _build date_ Tue Oct 18 21:12:25 2016.
 
 * **[gdal](http://www.gdal.org)** - GIS file format library. _Version_ 2.1.1-1.ceda.el6, _build date_ Mon Sep 19 16:13:17 2016.
 
@@ -85,11 +85,11 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[geos-devel](http://trac.osgeo.org/geos/)** - Development libraries for GEOS. _Version_ 3.5.0-2.ceda.el6, _build date_ Thu Apr  7 23:02:47 2016.
 
-* **[git](http://git-scm.com/)** - Fast Version Control System. _Version_ 1.7.1-4.el6_7.1, _build date_ Sat Mar 19 02:35:04 2016.
+* **[git](http://git-scm.com/)** - Fast Version Control System. _Version_ 1.7.1-8.el6, _build date_ Thu Dec  8 11:32:27 2016.
 
-* **[gitk](http://git-scm.com/)** - Git revision tree visualiser. _Version_ 1.7.1-4.el6_7.1, _build date_ Sat Mar 19 02:35:57 2016.
+* **[gitk](http://git-scm.com/)** - Git revision tree visualiser. _Version_ 1.7.1-8.el6, _build date_ Thu Dec  8 11:34:06 2016.
 
-* **[glibc-static](http://sources.redhat.com/glibc/)** - C library static libraries for -static linking.. _Version_ 2.12-1.192.el6, _build date_ Fri Jan 29 04:03:46 2016.
+* **[glibc-static](http://sources.redhat.com/glibc/)** - C library static libraries for -static linking.. _Version_ 2.12-1.209.el6, _build date_ Thu Jan 26 14:57:53 2017.
 
 * **[gnuplot](http://www.gnuplot.info/)** - A program for plotting mathematical expressions and data. _Version_ 4.2.6-2.el6, _build date_ Mon Feb 22 11:26:13 2010.
 
@@ -119,7 +119,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[gsl-static](http://www.gnu.org/software/gsl/)** - Static libraries of the GSL package. _Version_ 1.13-1.el6, _build date_ Thu Nov 19 21:49:35 2009.
 
-* **[gtk2-devel](http://www.gtk.org)** - Development files for GTK+. _Version_ 2.24.23-8.el6, _build date_ Fri Mar 18 19:29:27 2016.
+* **[gtk2-devel](http://www.gtk.org)** - Development files for GTK+. _Version_ 2.24.23-9.el6, _build date_ Mon Oct 10 15:51:59 2016.
 
 * **[gv](http://www.gnu.org/software/gv/)** - A X front-end for the Ghostscript PostScript(TM) interpreter. _Version_ 3.7.1-1.el6, _build date_ Fri Dec 10 21:14:35 2010.
 
@@ -135,7 +135,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[hdfeos5](http://hdfeos.org/software)** - HDF-EOS5 libraries. _Version_ 1.15-1.ceda.el6, _build date_ Thu Apr  7 23:43:47 2016.
 
-* **[ImageMagick](http://www.imagemagick.org/)** - An X application for displaying and manipulating images. _Version_ 6.7.2.7-5.el6_8, _build date_ Fri Jun  3 16:22:53 2016.
+* **[ImageMagick](http://www.imagemagick.org/)** - An X application for displaying and manipulating images. _Version_ 6.7.2.7-6.el6, _build date_ Thu Jan 12 10:07:49 2017.
 
 * **[JAGS](http://mcmc-jags.sourceforge.net/)** - Just Another Gibbs Sampler. _Version_ 4.2.0-1.ceda.el6, _build date_ Sun Oct 16 19:43:25 2016.
 
@@ -147,9 +147,9 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[ksh](http://www.kornshell.com/)** - The Original ATT Korn Shell. _Version_ 20120801-33.el6, _build date_ Fri Jan  8 18:02:14 2016.
 
-* **[lapack](http://www.netlib.org/lapack/)** - Numerical linear algebra package libraries. _Version_ 3.2.1-4.el6, _build date_ Wed Feb 17 07:57:52 2010.
+* **[lapack](http://www.netlib.org/lapack/)** - Numerical linear algebra package libraries. _Version_ 3.2.1-5.el6, _build date_ Wed Oct  5 02:29:18 2016.
 
-* **[lapack-devel](http://www.netlib.org/lapack/)** - LAPACK development libraries. _Version_ 3.2.1-4.el6, _build date_ Wed Feb 17 07:57:52 2010.
+* **[lapack-devel](http://www.netlib.org/lapack/)** - LAPACK development libraries. _Version_ 3.2.1-5.el6, _build date_ Wed Oct  5 02:29:18 2016.
 
 * **[leafpad](http://tarot.freeshell.org/leafpad/)** - GTK+ based simple text editor. _Version_ 0.8.18.1-1.el6, _build date_ Fri May 20 23:52:30 2011.
 
@@ -163,7 +163,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[libRmath-devel](http://www.r-project.org)** - Standalone math library from the R project. _Version_ 2.10.0-2.el6, _build date_ Thu Oct 18 10:45:17 2012.
 
-* **[libuuid](ftp://ftp.kernel.org/pub/linux/utils/util-linux-ng)** - Universally unique ID library. _Version_ 2.17.2-12.24.el6_8.3, _build date_ Thu Jan 19 15:04:51 2017.
+* **[libuuid](ftp://ftp.kernel.org/pub/linux/utils/util-linux-ng)** - Universally unique ID library. _Version_ 2.17.2-12.28.el6, _build date_ Tue Jan  3 10:34:26 2017.
 
 * **[llvm-devel](http://llvm.org/)** - Libraries and header files for LLVM. _Version_ 3.4.2-4.el6, _build date_ Sat Jan  3 00:24:57 2015.
 
@@ -221,9 +221,9 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[pdftk](http://www.pdftk.com)** - PDFtk, The PDF Toolkit. _Version_ 2.02-1.el6, _build date_ Mon Jan 20 23:14:31 2014.
 
-* **[perl-core](http://www.perl.org/)** - Base perl metapackage. _Version_ 5.10.1-141.el6_7.1, _build date_ Thu Oct  1 14:11:00 2015.
+* **[perl-core](http://www.perl.org/)** - Base perl metapackage. _Version_ 5.10.1-144.el6, _build date_ Thu Nov  3 15:39:50 2016.
 
-* **[perl-devel](http://www.perl.org/)** - Header files for use in perl development. _Version_ 5.10.1-141.el6_7.1, _build date_ Thu Oct  1 14:11:00 2015.
+* **[perl-devel](http://www.perl.org/)** - Header files for use in perl development. _Version_ 5.10.1-144.el6, _build date_ Thu Nov  3 15:39:50 2016.
 
 * **[perl-Image-ExifTool](http://www.cpan.org)** - Image-ExifTool - Read and write meta information. _Version_ 9.98-1.ceda.el6, _build date_ Mon Jul 13 13:04:01 2015.
 
@@ -391,7 +391,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[tcl-devel](http://tcl.sourceforge.net/)** - Tcl scripting language development environment. _Version_ 8.5.7-6.el6, _build date_ Wed Jun  9 13:58:01 2010.
 
-* **[tcsh](http://www.tcsh.org/)** - An enhanced version of csh, the C shell. _Version_ 6.17-35.el6_8.1, _build date_ Tue Jul 19 15:08:58 2016.
+* **[tcsh](http://www.tcsh.org/)** - An enhanced version of csh, the C shell. _Version_ 6.17-38.el6, _build date_ Thu Nov 24 17:03:50 2016.
 
 * **[thea](https://github.com/SciTools/thea)** - A lightweight visulisation GUI for use with Iris and Cartopy. _Version_ 0.1-1.ceda, _build date_ Tue Oct 22 17:21:39 2013.
 
@@ -415,7 +415,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[uuid-devel](http://www.ossp.org/pkg/lib/uuid/)** - Development support for Universally Unique Identifier library. _Version_ 1.6.1-10.el6, _build date_ Mon Feb  1 16:41:19 2010.
 
-* **[valgrind](http://www.valgrind.org/)** - Tool for finding memory management bugs in programs. _Version_ 3.8.1-8.el6, _build date_ Thu Feb 26 09:13:31 2015.
+* **[valgrind](http://www.valgrind.org/)** - Tool for finding memory management bugs in programs. _Version_ 3.8.1-9.el6, _build date_ Thu Sep 15 17:22:06 2016.
 
 * **[vim-enhanced](http://www.vim.org/)** - A version of the VIM editor which includes recent enhancements. _Version_ 7.4.629-5.el6_8.1, _build date_ Mon Dec 12 14:49:18 2016.
 
