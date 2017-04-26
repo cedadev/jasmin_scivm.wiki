@@ -61,7 +61,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[fftw-devel](http://www.fftw.org/)** - Headers, libraries and docs for the FFTW library. _Version_ 3.2.1-3.1.el6, _build date_ Sat Dec  5 00:34:21 2009.
 
-* **[firefox](http://www.mozilla.org/projects/firefox/)** - Mozilla Firefox Web browser. _Version_ 45.8.0-2.el6_8, _build date_ Mon Mar  6 10:03:04 2017.
+* **[firefox](http://www.mozilla.org/projects/firefox/)** - Mozilla Firefox Web browser. _Version_ 52.1.0-2.el6_9, _build date_ Wed Apr 19 13:49:13 2017.
 
 * **[flex-devel](http://flex.sourceforge.net/)** - Libraries for flex scanner generator. _Version_ 2.5.35-9.el6, _build date_ Tue Feb 25 16:58:49 2014.
 
@@ -89,7 +89,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[gitk](http://git-scm.com/)** - Git revision tree visualiser. _Version_ 1.7.1-8.el6, _build date_ Thu Dec  8 11:34:06 2016.
 
-* **[glibc-static](http://sources.redhat.com/glibc/)** - C library static libraries for -static linking.. _Version_ 2.12-1.209.el6, _build date_ Thu Jan 26 14:57:53 2017.
+* **[glibc-static](http://sources.redhat.com/glibc/)** - C library static libraries for -static linking.. _Version_ 2.12-1.209.el6_9.1, _build date_ Thu Mar 30 18:28:38 2017.
 
 * **[gnuplot](http://www.gnuplot.info/)** - A program for plotting mathematical expressions and data. _Version_ 4.2.6-2.el6, _build date_ Mon Feb 22 11:26:13 2010.
 
@@ -191,7 +191,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[ncview](http://meteora.ucsd.edu/~pierce/ncview_home_page.html)** - a netCDF visual browser. _Version_ 2.1.7-1.ceda.el6, _build date_ Thu Apr  7 20:33:06 2016.
 
-* **[nedit](http://nedit.org)** - A GUI text editor for systems with X. _Version_ 5.5-23.el6, _build date_ Thu Jul  8 10:20:24 2010.
+* **[nedit](http://nedit.org)** - A GUI text editor for systems with X. _Version_ 5.7-1.el6, _build date_ Tue Mar 14 13:09:44 2017.
 
 * **[netcdf](http://www.unidata.ucar.edu/software/netcdf/)** - NetCDF is a set of libraries and related data formats for array-oriented scientific data.. _Version_ 4.4.0-1.ceda.el6, _build date_ Thu Apr  7 16:54:35 2016.
 
