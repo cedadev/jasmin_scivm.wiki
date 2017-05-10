@@ -143,7 +143,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **jasmin-sci-vm** - Adds configuration for JASMIN science VM. _Version_ 1.1-31.ceda, _build date_ 2016-12-12.
 
-* **[jasper-devel](http://www.ece.uvic.ca/~mdadams/jasper/)** - Header files, libraries and developer documentation. _Version_ 1.900.1-16.el6_6.3, _build date_ 2015-01-19.
+* **[jasper-devel](http://www.ece.uvic.ca/~mdadams/jasper/)** - Header files, libraries and developer documentation. _Version_ 1.900.1-21.el6_9, _build date_ 2017-04-25.
 
 * **[ksh](http://www.kornshell.com/)** - The Original ATT Korn Shell. _Version_ 20120801-33.el6, _build date_ 2016-01-08.
 
