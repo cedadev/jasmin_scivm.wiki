@@ -145,7 +145,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[jasper-devel](http://www.ece.uvic.ca/~mdadams/jasper/)** - Header files, libraries and developer documentation. _Version_ 1.900.1-21.el6_9, _build date_ 2017-04-25.
 
-* **[ksh](http://www.kornshell.com/)** - The Original ATT Korn Shell. _Version_ 20120801-33.el6, _build date_ 2016-01-08.
+* **[ksh](http://www.kornshell.com/)** - The Original ATT Korn Shell. _Version_ 20120801-34.el6_9, _build date_ 2017-05-18.
 
 * **[lapack](http://www.netlib.org/lapack/)** - Numerical linear algebra package libraries. _Version_ 3.2.1-5.el6, _build date_ 2016-10-05.
 
