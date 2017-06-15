@@ -61,7 +61,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[fftw-devel](http://www.fftw.org/)** - Headers, libraries and docs for the FFTW library. _Version_ 3.2.1-3.1.el6, _build date_ 2009-12-05.
 
-* **[firefox](http://www.mozilla.org/projects/firefox/)** - Mozilla Firefox Web browser. _Version_ 52.1.0-2.el6_9, _build date_ 2017-04-19.
+* **[firefox](http://www.mozilla.org/projects/firefox/)** - Mozilla Firefox Web browser. _Version_ 52.2.0-1.el6_9, _build date_ 2017-06-08.
 
 * **[flex-devel](http://flex.sourceforge.net/)** - Libraries for flex scanner generator. _Version_ 2.5.35-9.el6, _build date_ 2014-02-25.
 
