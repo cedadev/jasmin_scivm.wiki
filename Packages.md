@@ -269,7 +269,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[python27-certifi](http://certifi.io/)** - Python package for providing Mozilla's CA Bundle.. _Version_ 2017.4.17-1.ceda.el6, _build date_ 2017-07-04.
 
-* **[python27-cf](http://cfpython.bitbucket.org/)** - Python interface to the CF data model. _Version_ 1.5.4.post3-1.ceda.el6, _build date_ 2017-07-07.
+* **[python27-cf](http://cfpython.bitbucket.org/)** - Python interface to the CF data model. _Version_ 1.5.4.post4-1.ceda.el6, _build date_ 2017-07-07.
 
 * **[python27-cf-checker](https://github.com/cedadev/cf-checker/wiki)** - The NetCDF Climate Forcast Conventions compliance checker. _Version_ 3.0.5-1.ceda.el6, _build date_ 2017-07-05.
 
