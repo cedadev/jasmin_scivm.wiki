@@ -12,7 +12,7 @@
 * Version 1.1-29: install date 2016-10-19
 
 ## Versions 1.1-28 and earlier
-**Installation dates and release notes are listed below**
+**For these versions, installation dates and release notes are listed below**
 
 ### Version 1.1-28 (install date 2016-05-26)
 
