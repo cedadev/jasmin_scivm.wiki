@@ -37,6 +37,14 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[dvipng](http://savannah.nongnu.org/projects/dvipng/)** - Converts DVI files to PNG/GIF format. _Version_ 1.11-3.2.el6, _build date_ 2010-04-27.
 
+* **[eccodes](https://software.ecmwf.int/wiki/display/ECC/ecCodes+Home)** - API and tools for encoding/decoding WMO GRIB, BUFR and GTS. _Version_ 2.4.0-1.ceda.el6, _build date_ 2017-07-07.
+
+* **[eccodes-devel](https://software.ecmwf.int/wiki/display/ECC/ecCodes+Home)** - Development package for eccodes. _Version_ 2.4.0-1.ceda.el6, _build date_ 2017-07-07.
+
+* **[eccodes-fortran](https://software.ecmwf.int/wiki/display/ECC/ecCodes+Home)** - Fortran bindings for eccodes. _Version_ 2.4.0-1.ceda.el6, _build date_ 2017-07-07.
+
+* **[eccodes-python27](https://software.ecmwf.int/wiki/display/ECC/ecCodes+Home)** - python27 bindings for eccodes. _Version_ 2.4.0-1.ceda.el6, _build date_ 2017-07-07.
+
 * **[emacs](http://www.gnu.org/software/emacs/)** - GNU Emacs text editor. _Version_ 23.1-28.el6, _build date_ 2014-11-27.
 
 * **[emacs-common-ess](http://ESS.R-project.org/)** - Emacs Speaks Statistics add-on package for Emacs. _Version_ 15.03.1-1.ceda.el6, _build date_ 2016-03-06.
@@ -107,13 +115,13 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[grass-libs](http://grass.osgeo.org)** - GRASS (Geographic Resources Analysis Support System) runtime libraries. _Version_ 6.4.4-3.ceda.el6, _build date_ 2016-04-07.
 
-* **[grib_api](http://www.ecmwf.int)** - The ECMWF GRIB API is an application program interface accessible from C and FORTRAN programs developed for encoding and decoding WMO FM-92 GRIB edition 1 and edition 2 messages.. _Version_ 1.17.0-1.ceda.el6, _build date_ 2016-09-18.
+* **[grib_api](http://www.ecmwf.int)** - The ECMWF GRIB API is an application program interface accessible from C and FORTRAN programs developed for encoding and decoding WMO FM-92 GRIB edition 1 and edition 2 messages.. _Version_ 1.23.0-1.ceda.el6, _build date_ 2017-07-04.
 
-* **[grib_api-devel](http://www.ecmwf.int)** - Development files for grib_api. _Version_ 1.17.0-1.ceda.el6, _build date_ 2016-09-18.
+* **[grib_api-devel](http://www.ecmwf.int)** - Development files for grib_api. _Version_ 1.23.0-1.ceda.el6, _build date_ 2017-07-04.
 
-* **[grib_api-fortran](http://www.ecmwf.int)** - Fortran 90 interface for grib_api. _Version_ 1.17.0-1.ceda.el6, _build date_ 2016-09-18.
+* **[grib_api-fortran](http://www.ecmwf.int)** - Fortran 90 interface for grib_api. _Version_ 1.23.0-1.ceda.el6, _build date_ 2017-07-04.
 
-* **[grib_api-python27](http://www.ecmwf.int)** - Python interface for grib_api. _Version_ 1.17.0-1.ceda.el6, _build date_ 2016-09-18.
+* **[grib_api-python27](http://www.ecmwf.int)** - Python interface for grib_api. _Version_ 1.23.0-1.ceda.el6, _build date_ 2017-07-04.
 
 * **[gsl-devel](http://www.gnu.org/software/gsl/)** - Libraries and the header files for GSL development. _Version_ 1.13-1.el6, _build date_ 2009-11-19.
 
@@ -139,9 +147,9 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[JAGS](http://mcmc-jags.sourceforge.net/)** - Just Another Gibbs Sampler. _Version_ 4.2.0-1.ceda.el6, _build date_ 2016-10-16.
 
-* **jasmin-common-vm** - Adds common configuration for JASMIN science VM and for Lotus VM. _Version_ 1.1-31.ceda, _build date_ 2016-12-12.
+* **jasmin-common-vm** - Adds common configuration for JASMIN science VM and for Lotus VM. _Version_ 1.1-32.ceda, _build date_ 2017-07-07.
 
-* **jasmin-sci-vm** - Adds configuration for JASMIN science VM. _Version_ 1.1-31.ceda, _build date_ 2016-12-12.
+* **jasmin-sci-vm** - Adds configuration for JASMIN science VM. _Version_ 1.1-32.ceda, _build date_ 2017-07-07.
 
 * **[jasper-devel](http://www.ece.uvic.ca/~mdadams/jasper/)** - Header files, libraries and developer documentation. _Version_ 1.900.1-21.el6_9, _build date_ 2017-04-25.
 
@@ -183,7 +191,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[nccmp](http://nccmp.sourceforge.net/)** - nccmp compares two NetCDF files bitwise.. _Version_ 1.7.5.1-2.ceda.el6, _build date_ 2016-04-08.
 
-* **[ncl](http://www.ncl.ucar.edu/)** - NCAR Command Language. _Version_ 6.3.0-3.ceda.el6, _build date_ 2016-09-18.
+* **[ncl](http://www.ncl.ucar.edu/)** - NCAR Command Language. _Version_ 6.4.0-1.ceda.el6, _build date_ 2017-07-07.
 
 * **[nco](http://nco.sourceforge.net/)** - The netCDF Operators (NCO) perform a range of operations using netCDF files as input. _Version_ 4.5.5-1.ceda.el6, _build date_ 2016-04-07.
 
@@ -195,9 +203,9 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[netcdf](http://www.unidata.ucar.edu/software/netcdf/)** - NetCDF is a set of libraries and related data formats for array-oriented scientific data.. _Version_ 4.4.0-1.ceda.el6, _build date_ 2016-04-07.
 
-* **[netcdf-c++](http://www.unidata.ucar.edu/software/netcdf/)** - C++ bindings for netCDF. _Version_ 4.2-4.ceda.el6, _build date_ 2016-04-08.
+* **[netcdf-c++](http://www.unidata.ucar.edu/software/netcdf/)** - C++ bindings for netCDF. _Version_ 4.2-5.ceda.el6, _build date_ 2017-07-06.
 
-* **[netcdf-c++-devel](http://www.unidata.ucar.edu/software/netcdf/)** - C++ development libraries for netCDF.. _Version_ 4.2-4.ceda.el6, _build date_ 2016-04-08.
+* **[netcdf-c++-devel](http://www.unidata.ucar.edu/software/netcdf/)** - C++ development libraries for netCDF.. _Version_ 4.2-5.ceda.el6, _build date_ 2017-07-06.
 
 * **[netcdf-devel](http://www.unidata.ucar.edu/software/netcdf/)** - Development libraries for netCDF.. _Version_ 4.4.0-1.ceda.el6, _build date_ 2016-04-07.
 
@@ -229,6 +237,8 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[perl-XML-Parser](http://search.cpan.org/dist/XML-Parser/)** - Perl module for parsing XML files. _Version_ 2.36-7.el6, _build date_ 2010-04-19.
 
+* **[postgresql-devel](http://www.postgresql.org/)** - PostgreSQL development header files and libraries. _Version_ 8.4.20-7.el6, _build date_ 2016-09-13.
+
 * **[proj](http://proj.osgeo.org)** - Cartographic projection software (PROJ.4). _Version_ 4.9.0-1.ceda.el6, _build date_ 2016-09-18.
 
 * **[proj-devel](http://proj.osgeo.org)** - Development files for PROJ.4. _Version_ 4.9.0-1.ceda.el6, _build date_ 2016-09-18.
@@ -241,27 +251,37 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[python27](http://www.python.org/)** - An interpreted, interactive, object-oriented programming language. _Version_ 2.7.3-3.ceda.el6, _build date_ 2014-02-21.
 
+* **[python27-alabaster](https://alabaster.readthedocs.io)** - A configurable sidebar-enabled Sphinx theme. _Version_ 0.7.10-1.ceda.el6, _build date_ 2017-07-04.
+
+* **[python27-astral](https://github.com/sffjunkie/astral)** - Calculations for the position of the sun and moon.. _Version_ 1.4-1.ceda.el6, _build date_ 2017-07-04.
+
+* **[python27-Babel](http://babel.pocoo.org/)** - Internationalization utilities. _Version_ 2.4.0-1.ceda.el6, _build date_ 2017-07-04.
+
 * **[python27-backports-ssl_match_hostname](http://bitbucket.org/brandon/backports.ssl_match_hostname)** - The ssl.match_hostname() function from Python 3.4. _Version_ 3.4.0.2-1.ceda.el6, _build date_ 2014-04-28.
 
 * **[python27-basemap](http://matplotlib.sourceforge.net/toolkits.html)** - Plot data on map projections with matplotlib. _Version_ 1.0.7-1.ceda.el6, _build date_ 2015-08-28.
 
-* **[python27-biggus](https://github.com/SciTools/biggus)** - Virtual large arrays and lazy evaluation. _Version_ 0.13.0-1.ceda.el6, _build date_ 2016-05-24.
+* **[python27-biggus](https://github.com/SciTools/biggus)** - Virtual large arrays and lazy evaluation. _Version_ 0.15.0-1.ceda.el6, _build date_ 2017-07-05.
 
-* **[python27-cartopy](https://github.com/SciTools/cartopy)** - a cartographic python library with matplotlib support. _Version_ 0.14.2-2.ceda.el6, _build date_ 2016-10-20.
+* **[python27-cartopy](https://github.com/SciTools/cartopy)** - a cartographic python library with matplotlib support. _Version_ 0.15.1-1.ceda.el6, _build date_ 2017-07-05.
 
 * **[python27-cdat_lite](http://proj.badc.rl.ac.uk/ndg/wiki/CdatLite)** - Core components of the Climate Data Analysis tools.  This software is based on CDAT-6.0.alpha-ge3b1a45 and cdunfpp0.13.. _Version_ 6.0rc2-6.ceda.el6, _build date_ 2016-04-07.
 
-* **[python27-cf](http://cfpython.bitbucket.org/)** - Python interface to the CF data model. _Version_ 1.3.2-1.ceda.el6, _build date_ 2016-10-16.
+* **[python27-certifi](http://certifi.io/)** - Python package for providing Mozilla's CA Bundle.. _Version_ 2017.4.17-1.ceda.el6, _build date_ 2017-07-04.
 
-* **[python27-cf-checker](https://github.com/cedadev/cf-checker/wiki)** - The NetCDF Climate Forcast Conventions compliance checker. _Version_ 2.0.9-1.ceda.el6, _build date_ 2016-04-07.
+* **[python27-cf](http://cfpython.bitbucket.org/)** - Python interface to the CF data model. _Version_ 1.5.4.post3-1.ceda.el6, _build date_ 2017-07-07.
 
-* **[python27-cf_units](https://github.com/SciTools/cf_units)** - Python interface to Unidata/UCAR UDUNITS-2 and netcdftime. _Version_ 1.1.3-1.ceda.el6, _build date_ 2016-12-11.
+* **[python27-cf-checker](https://github.com/cedadev/cf-checker/wiki)** - The NetCDF Climate Forcast Conventions compliance checker. _Version_ 3.0.5-1.ceda.el6, _build date_ 2017-07-05.
 
-* **[python27-cfplot](http://climate.ncas.ac.uk/~andy/cfplot_sphinx/_build/html)** - Climate plots in Python. _Version_ 1.9.10-1.ceda.el6, _build date_ 2016-04-07.
+* **[python27-cf-plot](http://ajheaps.github.io/cf-plot/)** - Climate plots in Python. _Version_ 2.1.35-1.ceda.el6, _build date_ 2017-07-05.
 
-* **[python27-cfview](http://climate.ncas.ac.uk/~andy/cfview_sphinx/_build/html/#)** - Graohical User Interface to cf-python and cfplot. _Version_ 0.6.10-1.ceda.el6, _build date_ 2015-11-30.
+* **[python27-cf-view](http://ajheaps.github.io/cf-view/)** - Graohical User Interface to cf-python and cf-plot. _Version_ 1.0.4-1.ceda.el6, _build date_ 2017-07-05.
 
-* **[python27-cis](http://www.cistools.net/)** - Community Intercomparison Suite. _Version_ 1.4.0-1.ceda.el6, _build date_ 2016-10-20.
+* **[python27-cf_units](https://github.com/SciTools/cf_units)** - Python interface to Unidata/UCAR UDUNITS-2 and netcdftime. _Version_ 1.1.3-2.ceda.el6, _build date_ 2017-07-06.
+
+* **[python27-chardet](https://github.com/chardet/chardet)** - Universal encoding detector for Python 2 and 3. _Version_ 3.0.4-1.ceda.el6, _build date_ 2017-07-04.
+
+* **[python27-cis](http://www.cistools.net/)** - Community Intercomparison Suite. _Version_ 1.5.4-1.ceda.el6, _build date_ 2017-07-04.
 
 * **[python27-cmor](http://www2-pcmdi.llnl.gov/cmor/)** - a library to produce CMOR-compliant netCDF files (for Python 2.7). _Version_ 2.9.2-3.ceda.el6, _build date_ 2016-04-07.
 
@@ -271,13 +291,25 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[python27-dateutil](https://dateutil.readthedocs.org)** - Extensions to the standard Python datetime module. _Version_ 2.4.2-1.ceda.el6, _build date_ 2015-08-23.
 
+* **[python27-docutils](http://docutils.sourceforge.net/)** - Docutils -- Python Documentation Utilities. _Version_ 0.13.1-1.ceda.el6, _build date_ 2017-07-04.
+
+* **[python27-ecmwf-api-client](https://software.ecmwf.int/stash/projects/PRDEL/repos/ecmwf-api-client/browse)** - Python client for ECMWF web services API.. _Version_ 1.4.2-1.ceda.el6, _build date_ 2017-07-05.
+
 * **[python27-eofs](https://ajdawson.github.com/eofs)** - EOF analysis in Python. _Version_ 1.2.0-1.ceda.el6, _build date_ 2016-12-11.
+
+* **[python27-esgf-pyclient](http://esgf-pyclient.readthedocs.org)** - A library interacting with ESGF services within Python. _Version_ 0.1.8-1.ceda.el6, _build date_ 2017-07-04.
 
 * **[python27-h5py](http://www.h5py.org)** - Read and write HDF5 files from Python. _Version_ 2.6.0-1.ceda.el6, _build date_ 2016-09-18.
 
+* **[python27-httplib2](https://github.com/httplib2/httplib2)** - A comprehensive HTTP client library.. _Version_ 0.10.3-1.ceda.el6, _build date_ 2017-07-06.
+
+* **[python27-idna](https://github.com/kjd/idna)** - Internationalized Domain Names in Applications (IDNA). _Version_ 2.5-1.ceda.el6, _build date_ 2017-07-04.
+
+* **[python27-imagesize](https://github.com/shibukawa/imagesize_py)** - Getting image size from png/jpeg/jpeg2000/gif file. _Version_ 0.7.1-1.ceda.el6, _build date_ 2017-07-04.
+
 * **[python27-ipython](http://ipython.org)** - IPython: Productive Interactive Computing. _Version_ 2.0.0-1.ceda, _build date_ 2014-04-28.
 
-* **[python27-iris](http://scitools.org.uk/iris/)** - A powerful, easy to use, and community-driven Python library for analysing and visualising meteorological and oceanographic data sets. _Version_ 1.10.0-2.ceda.el6, _build date_ 2016-10-20.
+* **[python27-iris](http://scitools.org.uk/iris/)** - A powerful, easy to use, and community-driven Python library for analysing and visualising meteorological and oceanographic data sets. _Version_ 1.13.0-1.ceda.el6, _build date_ 2017-07-06.
 
 * **[python27-iris-grib](https://github.com/SciTools/iris-grib)** - GRIB loading for Iris. _Version_ 0.9.0-1.ceda.el6, _build date_ 2016-09-18.
 
@@ -301,11 +333,11 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[python27-nc-time-axis](https://github.com/scitools/nc-time-axis)** - netcdftime support for matplotlib axis. _Version_ 1.0.0-1.ceda.el6, _build date_ 2016-12-11.
 
-* **[python27-netCDF4](http://netcdf4-python.googlecode.com/svn/trunk/docs/netCDF4-module.html)** - Provides an object-oriented python interface to the netCDF version 4 library.. _Version_ 1.0.7-4.ceda.el6, _build date_ 2016-04-07.
+* **[python27-netCDF4](http://netcdf4-python.googlecode.com/svn/trunk/docs/netCDF4-module.html)** - Provides an object-oriented python interface to the netCDF version 4 library.. _Version_ 1.2.9-1.ceda.el6, _build date_ 2017-07-04.
 
-* **[python27-nose](http://readthedocs.org/docs/nose/)** - nose extends unittest to make testing easier. _Version_ 1.3.4-1.ceda.el6, _build date_ 2014-09-11.
+* **[python27-nose](http://readthedocs.org/docs/nose/)** - nose extends unittest to make testing easier. _Version_ 1.3.7-1.ceda.el6, _build date_ 2017-07-05.
 
-* **[python27-numpy](http://numpy.scipy.org)** - NumPy: array processing for numbers, strings, records, and objects.. _Version_ 1.11.0-1.ceda.el6, _build date_ 2016-04-07.
+* **[python27-numpy](http://numpy.scipy.org)** - NumPy: array processing for numbers, strings, records, and objects.. _Version_ 1.13.0-1.ceda.el6, _build date_ 2017-07-06.
 
 * **[python27-pandas](http://pandas.pydata.org)** - Powerful data structures for data analysis, time series,and statistics. _Version_ 0.19.1-1.ceda.el6, _build date_ 2016-12-11.
 
@@ -317,11 +349,11 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[python27-pycairo](http://cairographics.org/pycairo)** - Python bindings for the cairo library. _Version_ 1.8.6-1.ceda.el6, _build date_ 2014-06-27.
 
-* **[python27-Pydap](http://pydap.org/)** - Pure Python Opendap/DODS client and server.. _Version_ 3.1.RC1-2.ceda.el6, _build date_ 2012-12-18.
+* **[python27-Pydap](http://pydap.org/)** - Pure Python Opendap/DODS client and server.. _Version_ 3.2.2-1.ceda.el6, _build date_ 2017-07-06.
 
 * **[python27-pygeode](http://pygeode.github.io)** - Gridded data manipulator for Python. _Version_ 1.0.4a-1.ceda.el6, _build date_ 2015-11-07.
 
-* **[python27-Pygments](http://pygments.org/)** - Pygments is a syntax highlighting package written in Python.. _Version_ 1.5-3.ceda.el6, _build date_ 2014-02-06.
+* **[python27-Pygments](http://pygments.org/)** - Pygments is a syntax highlighting package written in Python.. _Version_ 2.2.0-1.ceda.el6, _build date_ 2017-07-04.
 
 * **[python27-pygobject2](http://www.pygtk.org/)** - Python bindings for GObject. _Version_ 2.20.0-1.ceda.el6, _build date_ 2014-06-27.
 
@@ -337,6 +369,8 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[python27-pyparsing](http://pyparsing.wikispaces.com/)** - Python parsing module. _Version_ 2.0.3-1.ceda.el6, _build date_ 2015-08-23.
 
+* **[python27-pyproj](https://github.com/jswhit/pyproj)** - Python interface to PROJ.4 library. _Version_ 1.9.5.1-1.ceda.el6, _build date_ 2017-07-05.
+
 * **[python27-pyshp](https://github.com/GeospatialPython/pyshp)** - Pure Python read/write support for ESRI Shapefile format. _Version_ 1.2.10-1.ceda.el6, _build date_ 2016-10-20.
 
 * **[python27-pyside](http://www.pyside.org)** - Python bindings for 0MQ.. _Version_ 1.2.1-1.ceda.el6, _build date_ 2013-10-22.
@@ -349,23 +383,43 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[python27-pyzmq](http://github.com/zeromq/pyzmq)** - Python bindings for 0MQ.. _Version_ 2.2.0.1-3.ceda.el6, _build date_ 2013-01-21.
 
+* **[python27-requests](http://python-requests.org/)** - Python HTTP for Humans.. _Version_ 2.18.1-1.ceda.el6, _build date_ 2017-07-04.
+
 * **[python27-rpy2](https://pypi.python.org/pypi/rpy2/)** - Rpy2 is a Python interface to the R language.. _Version_ 2.3.9-1.ceda.el6, _build date_ 2014-02-21.
 
 * **[python27-ScientificPython](http://dirac.cnrs-orleans.fr/ScientificPython/)** - Various Python modules for scientific computing. _Version_ 2.9.4-2.ceda.el6, _build date_ 2016-04-08.
 
+* **[python27-scikit-image](http://scikit-image.org)** - Image processing routines for SciPy. _Version_ 0.13.0-1.ceda.el6, _build date_ 2017-07-04.
+
 * **[python27-scikit-learn](http://scikit-learn.org/)** - A set of python modules for machine learning and data mining. _Version_ 0.17b1-1.ceda.el6, _build date_ 2016-12-11.
 
-* **[python27-scipy](http://www.scipy.org)** - SciPy: Scientific Library for Python. _Version_ 0.17.0-1.ceda.el6, _build date_ 2016-04-08.
+* **[python27-scipy](http://www.scipy.org)** - SciPy: Scientific Library for Python. _Version_ 0.19.1-1.ceda.el6, _build date_ 2017-07-05.
+
+* **[python27-seaborn](http://stanford.edu/~mwaskom/software/seaborn/)** - Seaborn: statistical data visualization. _Version_ 0.7.1-1.ceda.el6, _build date_ 2017-07-05.
 
 * **[python27-setuptools](https://bitbucket.org/pypa/setuptools)** - Easily download, build, install, upgrade, and uninstall Python packages. _Version_ 18.2-1.ceda.el6, _build date_ 2015-08-23.
 
 * **[python27-Shapely](https://github.com/Toblerity/Shapely)** - Geometric objects, predicates, and operations. _Version_ 1.5.17-1.ceda.el6, _build date_ 2016-10-20.
 
+* **[python27-singledispatch](http://docs.python.org/3/library/functools.html#functools.singledispatch)** - This library brings functools.singledispatch from Python 3.4 to Python 2.6-3.3.. _Version_ 3.4.0.3-1.ceda.el6, _build date_ 2017-07-06.
+
 * **[python27-six](http://pypi.python.org/pypi/six/)** - Python 2 and 3 compatibility utilities. _Version_ 1.5.2-1.ceda.el6, _build date_ 2014-02-05.
+
+* **[python27-snowballstemmer](https://github.com/shibukawa/snowball_py)** - This package provides 16 stemmer algorithms (15 + Poerter English stemmer) generated from Snowball algorithms.. _Version_ 1.2.1-1.ceda.el6, _build date_ 2017-07-04.
+
+* **[python27-Sphinx](http://sphinx-doc.org/)** - Python documentation generator. _Version_ 1.6.3-1.ceda.el6, _build date_ 2017-07-07.
+
+* **[python27-sphinxcontrib-websupport](http://sphinx-doc.org/)** - Sphinx API for Web Apps. _Version_ 1.0.1-1.ceda.el6, _build date_ 2017-07-04.
 
 * **[python27-tornado](http://www.tornadoweb.org/)** - Tornado is an open source version of the scalable, non-blocking web server and and tools that power FriendFeed. _Version_ 3.2-1.ceda.el6, _build date_ 2014-04-28.
 
+* **[python27-typing](https://docs.python.org/3/library/typing.html)** - Type Hints for Python. _Version_ 3.6.1-1.ceda.el6, _build date_ 2017-07-04.
+
+* **[python27-urllib3](https://urllib3.readthedocs.io/)** - HTTP library with thread-safe connection pooling, file post, and more.. _Version_ 1.21.1-1.ceda.el6, _build date_ 2017-07-04.
+
 * **[python27-virtualenv](http://www.virtualenv.org)** - Virtual Python Environment builder. _Version_ 15.0.3-3.ceda.el6, _build date_ 2016-09-18.
+
+* **[python27-WebOb](http://webob.org/)** - WSGI request and response object. _Version_ 1.7.3-1.ceda.el6, _build date_ 2017-07-06.
 
 * **[python27-windspharm](http://ajdawson.github.com/windspharm/)** - vector wind analysis in spherical coordinates. _Version_ 1.3.1-1.ceda.el6, _build date_ 2014-09-09.
 
@@ -379,7 +433,11 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[R-ncdf](http://cran.r-project.org/web/packages/ncdf/index.html)** - netCDF access library for R. _Version_ 1.6.8-2.ceda.el6, _build date_ 2016-04-07.
 
+* **[redhat-lsb](http://www.linuxfoundation.org/collaborate/workgroups/lsb)** - LSB base libraries support for Red Hat Enterprise Linux. _Version_ 4.0-7.el6, _build date_ 2012-12-05.
+
 * **[rjags](http://cran.r-project.org/web/packages/ncdf/index.html)** - R interface to the JAGS library. _Version_ 4.6-1.ceda.el6, _build date_ 2016-10-17.
+
+* **[sqlite-devel](http://www.sqlite.org/)** - Development tools for the sqlite3 embeddable SQL database engine. _Version_ 3.6.20-1.el6_7.2, _build date_ 2015-07-29.
 
 * **[subversion](http://www.wandisco.com)** - A Modern Concurrent Versioning system.. _Version_ 1.8.17-1, _build date_ 2016-12-01.
 
