@@ -1,89 +1,20 @@
-# Release notes for versions of the JAP software stack with installation dates on JASMIN hosts
+# Versions of the JAP software stack
 
-<!--
-__start_of_automated_list__
-Do not edit the above line. Also, any manual edits after this comment and before the "end" comment below will be overwritten.
--->
+**Here is a list of versions, with installation dates on JASMIN systems.**
 
-## Version 1.1-31 (install date 2016-12-15)
+## Versions 1.1-29 and later
 
-Python packages:
+**For these versions, only the installation date is listed on this page. Release notes are [here](https://github.com/cedadev/jasmin_scivm/releases).**
 
-- psycopg2 library added (version 2.6.2). The postgresql client is also installed to support it, but can also be used separately (psql command).
-- pandas (data structures) library updated to 0.19.1
-- nc-time-axis (netcdftime support for matplotlib axis) added (version 1.0.0)
-- EOF analysis package (https://ajdawson.github.com/eofs) added (version 1.2.0)
-- PyYAML YAML parser added, (version 3.12)
-- cf_units updated to 1.1.3 (and a dependency issue affecting standalone installation is fixed)
-- IRIS sample data is added.  Example usage: `import iris; print iris.sample_data_path('GloSea4', 'ensemble_010.pp')`
-- pytz (time zones) library added (vesion 2016.10)
+* Version 1.1-32: install date 2017-07-17
+* Version 1.1-31: install date 2016-12-15
+* Version 1.1-30: install date 2016-10-27
+* Version 1.1-29: install date 2016-10-19
 
-Other:
+## Versions 1.1-28 and earlier
+**Installation dates and release notes are listed below**
 
-- subversion is updated to 1.8.17 (including development libraries).
-
-## Version 1.1-30 (install date 2016-10-27)
-
-* Updated the Shapely library to 1.5.17 to fix an incompatibility with cartopy / Iris
-* Updated CIS (Community Intercomarison Suite) to 1.4.0
-
-## Version 1.1-29 (install date 2016-10-19)
-
-
-* Python library updates:
-
- * Matplotlib is updated to 1.5.3 (and cycler to 0.10.0)
-  
- * CF python is updated to 1.3.2
-  
- * mo_unpack (Met Office packing/unpacking routines for PP files) is
-   updated to 3.1.2 and the Python bindings (mo_pack) is added at version
-   0.2.0
-  
- * Iris is updated to 1.10.0, and related dependent packages updated
-   (cartopy to 0.14.2, iris_grib to 0.9.0,
-  
- * virtualenv is updated to 15.0.3
-  
- * h5py (Python interface to HDF5) is added at version 2.6.0
-  
-
-* Other updates:
-
- * Climate Data Operators (CDO) are updated to 1.7.2.  (This includes a fix
-   for a user-reported bug affecting GRIB files.)
-  
- * GDAL is updated to 2.1.1
-  
- * grib_api (interface to GRIB data files) is updated to 1.17.0 (and the
-   pygrib library rebuilt against this version)
-  
- * JAGS "a program for analysis of Bayesian hierarchical models" is added
-   (http://mcmc-jags.sourceforge.net/) at version 4.2.0), and the R
-   interface Rjags (version 4.6).
-  
- * The projections library "proj" is updated to 4.9.0
-  
- * GNU parallel is added for simple parallelisation. (JASMIN users: this is
-   for light usage only; please use Lotus for any intensive parallel jobs.)
-  
- * A user-supplied bug-fix for NCL (in shea_util.ncl) has been applied.
-   NOTE REGARDING NCL: we are using a binary release from NCAR, which we
-   have now discovered is compiled against a later version of the HDF5
-   library than what is in the JAP.  This would primarily be an issue when
-   using the static libraries provided with NCL in order to compile other
-   code, rather than with use of the NCL executable itself.  We aim to
-   rectify this by updating HDF5 in the next release and/or building NCL
-   from source.  The current small update does not address this (existing)
-   issue.
-
- * R is updated to 3.3.1
-
- * flex-devel (Libraries for flex scanner generator) is added
-
-
-
-## Version 1.1-28 (install date 2016-05-26)
+### Version 1.1-28 (install date 2016-05-26)
 
 The only package updated is python27-biggus, to version 0.13.0.
 
@@ -92,7 +23,7 @@ Biggus version 0.11.0 was not compatible with the current version of Iris
 manipulations in Iris.  Apologies for providing incompatible versions.
 This JAP release fixes that.
 
-## Version 1.1-27 (install date 2016-04-13)
+### Version 1.1-27 (install date 2016-04-13)
 
 
 
@@ -192,7 +123,7 @@ This JAP release fixes that.
  * Add GTK2 development libraries.
 
 
-## Version 1.1-26 (install date 2015-09-10)
+### Version 1.1-26 (install date 2015-09-10)
 
 
 Python libraries (all with Python 2.7):
@@ -268,7 +199,7 @@ Note to installers on external machines (not relevant to users on JASMIN):
 and should be removed
 
 
-## Version 1.1-25 (install date 2015-02-04)
+### Version 1.1-25 (install date 2015-02-04)
 
 Release notes for JAP 1.1-25.
 As previously, all python packages are for use with python 2.7.
@@ -294,7 +225,7 @@ dvipng is added, to support plotting with matplotlib.
 glibc-static is added, allowing linking of static executables.
 
 
-## Version 1.1-24 (install date 2015-02-04)
+### Version 1.1-24 (install date 2015-02-04)
 
 Release notes for JAP 1.1-24. As previously, all python packages are
 for use with python 2.7.
@@ -315,7 +246,7 @@ for example "mpirun -np 2 python2.7 ./test.py". See programs in the tutorial:
 http://mpi4py.scipy.org/docs/usrman/tutorial.html
 
 
-## Version 1.1-23 (install date 2014-09-23)
+### Version 1.1-23 (install date 2014-09-23)
 
 Release notes for JAP 1.1-23.  As previously, all python packages are
 for use with python 2.7.
@@ -345,7 +276,7 @@ link to these libraries.
 The 'nose' package for performing unit tests in python 2.7 is upgraded
 to version 1.3.4.
 
-## Version 1.1-22 (install date 2014-07-11)
+### Version 1.1-22 (install date 2014-07-11)
 
 
 Release notes for JAP 1.1-22.  (These include changes introduced in 1.1-21,
@@ -373,8 +304,3 @@ The grib-api libraries are upgraded to 1.12.1.
 
 The gsl-devel and gsl-static packages have been added, to allow compiling code
 with the GSL package.
-
-<!--
-__end_of_automated_list__
-Do not edit the above line. Also, any manual edits before this comment and after the "start" comment above will be overwritten.
--->
