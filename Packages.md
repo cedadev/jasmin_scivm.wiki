@@ -93,9 +93,9 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[geos-devel](http://trac.osgeo.org/geos/)** - Development libraries for GEOS. _Version_ 3.5.0-2.ceda.el6, _build date_ 2016-04-07.
 
-* **[git](http://git-scm.com/)** - Fast Version Control System. _Version_ 1.7.1-8.el6, _build date_ 2016-12-08.
+* **[git](http://git-scm.com/)** - Fast Version Control System. _Version_ 1.7.1-9.el6_9, _build date_ 2017-08-11.
 
-* **[gitk](http://git-scm.com/)** - Git revision tree visualiser. _Version_ 1.7.1-8.el6, _build date_ 2016-12-08.
+* **[gitk](http://git-scm.com/)** - Git revision tree visualiser. _Version_ 1.7.1-9.el6_9, _build date_ 2017-08-11.
 
 * **[glibc-static](http://sources.redhat.com/glibc/)** - C library static libraries for -static linking.. _Version_ 2.12-1.209.el6_9.2, _build date_ 2017-05-26.
 
