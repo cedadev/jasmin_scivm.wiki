@@ -25,7 +25,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[blas](http://www.netlib.org/lapack/)** - The Basic Linear Algebra Subprograms library. _Version_ 3.2.1-5.el6, _build date_ 2016-10-05.
 
-* **[cdo](https://code.zmaw.de/projects/cdo/wiki)** - Climate Data Operators is a set of operators for working on climate and NWP model data.. _Version_ 1.7.2-1.ceda.el6, _build date_ 2016-09-18.
+* **[cdo](https://code.zmaw.de/projects/cdo/wiki)** - Climate Data Operators is a set of operators for working on climate and NWP model data.. _Version_ 1.7.2-2.ceda.el6, _build date_ 2017-09-29.
 
 * **[cmor-libs](http://www2-pcmdi.llnl.gov/cmor/)** - Development libraries for CMOR. _Version_ 2.9.2-3.ceda.el6, _build date_ 2016-04-07.
 
@@ -37,13 +37,13 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[dvipng](http://savannah.nongnu.org/projects/dvipng/)** - Converts DVI files to PNG/GIF format. _Version_ 1.11-3.2.el6, _build date_ 2010-04-27.
 
-* **[eccodes](https://software.ecmwf.int/wiki/display/ECC/ecCodes+Home)** - API and tools for encoding/decoding WMO GRIB, BUFR and GTS. _Version_ 2.4.0-1.ceda.el6, _build date_ 2017-07-07.
+* **[eccodes](https://software.ecmwf.int/wiki/display/ECC/ecCodes+Home)** - API and tools for encoding/decoding WMO GRIB, BUFR and GTS. _Version_ 2.4.1-1.ceda.el6, _build date_ 2017-09-25.
 
-* **[eccodes-devel](https://software.ecmwf.int/wiki/display/ECC/ecCodes+Home)** - Development package for eccodes. _Version_ 2.4.0-1.ceda.el6, _build date_ 2017-07-07.
+* **[eccodes-devel](https://software.ecmwf.int/wiki/display/ECC/ecCodes+Home)** - Development package for eccodes. _Version_ 2.4.1-1.ceda.el6, _build date_ 2017-09-25.
 
-* **[eccodes-fortran](https://software.ecmwf.int/wiki/display/ECC/ecCodes+Home)** - Fortran bindings for eccodes. _Version_ 2.4.0-1.ceda.el6, _build date_ 2017-07-07.
+* **[eccodes-fortran](https://software.ecmwf.int/wiki/display/ECC/ecCodes+Home)** - Fortran bindings for eccodes. _Version_ 2.4.1-1.ceda.el6, _build date_ 2017-09-25.
 
-* **[eccodes-python27](https://software.ecmwf.int/wiki/display/ECC/ecCodes+Home)** - python27 bindings for eccodes. _Version_ 2.4.0-1.ceda.el6, _build date_ 2017-07-07.
+* **[eccodes-python27](https://software.ecmwf.int/wiki/display/ECC/ecCodes+Home)** - python27 bindings for eccodes. _Version_ 2.4.1-1.ceda.el6, _build date_ 2017-09-25.
 
 * **[emacs](http://www.gnu.org/software/emacs/)** - GNU Emacs text editor. _Version_ 23.1-28.el6, _build date_ 2014-11-27.
 
@@ -75,17 +75,21 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[gcc-gfortran](http://gcc.gnu.org)** - Fortran support. _Version_ 4.4.7-18.el6, _build date_ 2016-10-18.
 
-* **[gdal](http://www.gdal.org)** - GIS file format library. _Version_ 2.1.1-1.ceda.el6, _build date_ 2016-09-19.
+* **[gdal](http://www.gdal.org)** - GIS file format library. _Version_ 2.1.1-2.ceda.el6, _build date_ 2017-09-25.
 
-* **[gdal-devel](http://www.gdal.org)** - Development files for the GDAL file format library. _Version_ 2.1.1-1.ceda.el6, _build date_ 2016-09-19.
+* **[gdal-devel](http://www.gdal.org)** - Development files for the GDAL file format library. _Version_ 2.1.1-2.ceda.el6, _build date_ 2017-09-25.
 
-* **[gdal-java](http://www.gdal.org)** - Java modules for the GDAL file format library. _Version_ 2.1.1-1.ceda.el6, _build date_ 2016-09-19.
+* **[gdal-doc](http://www.gdal.org)** - Documentation for GDAL. _Version_ 2.1.1-2.ceda.el6, _build date_ 2017-09-25.
 
-* **[gdal-libs](http://www.gdal.org)** - GDAL file format library. _Version_ 2.1.1-1.ceda.el6, _build date_ 2016-09-19.
+* **[gdal-java](http://www.gdal.org)** - Java modules for the GDAL file format library. _Version_ 2.1.1-2.ceda.el6, _build date_ 2017-09-25.
 
-* **[gdal-perl](http://www.gdal.org)** - Perl modules for the GDAL file format library. _Version_ 2.1.1-1.ceda.el6, _build date_ 2016-09-19.
+* **[gdal-javadoc](http://www.gdal.org)** - Javadocs for gdal. _Version_ 2.1.1-2.ceda.el6, _build date_ 2017-09-25.
 
-* **[gdal-python27](http://www.gdal.org)** - Python 2.7 modules for the GDAL file format library. _Version_ 2.1.1-1.ceda.el6, _build date_ 2016-09-19.
+* **[gdal-libs](http://www.gdal.org)** - GDAL file format library. _Version_ 2.1.1-2.ceda.el6, _build date_ 2017-09-25.
+
+* **[gdal-perl](http://www.gdal.org)** - Perl modules for the GDAL file format library. _Version_ 2.1.1-2.ceda.el6, _build date_ 2017-09-25.
+
+* **[gdal-python27](http://www.gdal.org)** - Python 2.7 modules for the GDAL file format library. _Version_ 2.1.1-2.ceda.el6, _build date_ 2017-09-25.
 
 * **[geany](http://www.geany.org/)** - A fast and lightweight IDE using GTK2. _Version_ 1.24.1-1.el6, _build date_ 2014-04-28.
 
@@ -135,9 +139,9 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[hdf-devel](http://hdfgroup.org/products/hdf4/index.html)** - HDF development files. _Version_ 4.2.9-1.ceda.el6, _build date_ 2013-04-26.
 
-* **[hdf5](http://www.hdfgroup.org/HDF5)** - HDF5 is a unique technology suite that makes possible the management of extremely large and complex data collections.. _Version_ 1.8.12-2.ceda.el6, _build date_ 2015-12-07.
+* **[hdf5](http://www.hdfgroup.org/HDF5)** - HDF5 is a unique technology suite that makes possible the management of extremely large and complex data collections.. _Version_ 1.10.1-1.ceda.el6, _build date_ 2017-09-25.
 
-* **[hdf5-devel](http://www.hdfgroup.org/HDF5)** - Development libraries for HDF5.. _Version_ 1.8.12-2.ceda.el6, _build date_ 2015-12-07.
+* **[hdf5-devel](http://www.hdfgroup.org/HDF5)** - Development libraries for HDF5.. _Version_ 1.10.1-1.ceda.el6, _build date_ 2017-09-25.
 
 * **[hdfeos2](http://hdfeos.org/software)** - HDF-EOS2 libraries. _Version_ 19.1.00-1.ceda.el6, _build date_ 2015-07-13.
 
@@ -147,9 +151,9 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[JAGS](http://mcmc-jags.sourceforge.net/)** - Just Another Gibbs Sampler. _Version_ 4.2.0-1.ceda.el6, _build date_ 2016-10-16.
 
-* **jasmin-common-vm** - Adds common configuration for JASMIN science VM and for Lotus VM. _Version_ 1.1-32.ceda, _build date_ 2017-07-07.
+* **jasmin-common-vm** - Adds common configuration for JASMIN science VM and for Lotus VM. _Version_ 1.1-33.ceda, _build date_ 2017-10-06.
 
-* **jasmin-sci-vm** - Adds configuration for JASMIN science VM. _Version_ 1.1-32.ceda, _build date_ 2017-07-07.
+* **jasmin-sci-vm** - Adds configuration for JASMIN science VM. _Version_ 1.1-33.ceda, _build date_ 2017-10-06.
 
 * **[jasper-devel](http://www.ece.uvic.ca/~mdadams/jasper/)** - Header files, libraries and developer documentation. _Version_ 1.900.1-21.el6_9, _build date_ 2017-04-25.
 
@@ -161,7 +165,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[leafpad](http://tarot.freeshell.org/leafpad/)** - GTK+ based simple text editor. _Version_ 0.8.18.1-1.el6, _build date_ 2011-05-20.
 
-* **[libcdms](http://proj.badc.rl.ac.uk/ndg/wiki/CdatLite)** - libcdms library from CDAT. _Version_ 6.0rc2-6.ceda.el6, _build date_ 2016-04-07.
+* **[libcdms](http://proj.badc.rl.ac.uk/ndg/wiki/CdatLite)** - libcdms library from CDAT. _Version_ 6.0rc2-7.ceda.el6, _build date_ 2017-09-25.
 
 * **libcrayutil** - a Cray-compatibility utility library for building UM-related utilities. _Version_ 20121128-2.ceda.el6, _build date_ 2013-01-02.
 
@@ -189,7 +193,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[ncBrowse](http://www.epic.noaa.gov/java/ncBrowse/)** - a graphical netCDF file browser. _Version_ 1.6.5-2.ceda.el6, _build date_ 2013-01-24.
 
-* **[nccmp](http://nccmp.sourceforge.net/)** - nccmp compares two NetCDF files bitwise.. _Version_ 1.7.5.1-2.ceda.el6, _build date_ 2016-04-08.
+* **[nccmp](http://nccmp.sourceforge.net/)** - nccmp compares two NetCDF files bitwise.. _Version_ 1.8.2.1-1.ceda.el6, _build date_ 2017-09-29.
 
 * **[ncl](http://www.ncl.ucar.edu/)** - NCAR Command Language. _Version_ 6.4.0-1.ceda.el6, _build date_ 2017-07-07.
 
@@ -201,23 +205,23 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[nedit](http://nedit.org)** - A GUI text editor for systems with X. _Version_ 5.7-1.el6, _build date_ 2017-03-14.
 
-* **[netcdf](http://www.unidata.ucar.edu/software/netcdf/)** - NetCDF is a set of libraries and related data formats for array-oriented scientific data.. _Version_ 4.4.0-1.ceda.el6, _build date_ 2016-04-07.
+* **[netcdf](http://www.unidata.ucar.edu/software/netcdf/)** - NetCDF is a set of libraries and related data formats for array-oriented scientific data.. _Version_ 4.4.1-1.ceda.el6, _build date_ 2017-09-25.
 
-* **[netcdf-c++](http://www.unidata.ucar.edu/software/netcdf/)** - C++ bindings for netCDF. _Version_ 4.2-5.ceda.el6, _build date_ 2017-07-06.
+* **[netcdf-c++](http://www.unidata.ucar.edu/software/netcdf/)** - C++ bindings for netCDF. _Version_ 4.2-6.ceda.el6, _build date_ 2017-10-05.
 
-* **[netcdf-c++-devel](http://www.unidata.ucar.edu/software/netcdf/)** - C++ development libraries for netCDF.. _Version_ 4.2-5.ceda.el6, _build date_ 2017-07-06.
+* **[netcdf-c++-devel](http://www.unidata.ucar.edu/software/netcdf/)** - C++ development libraries for netCDF.. _Version_ 4.2-6.ceda.el6, _build date_ 2017-10-05.
 
-* **[netcdf-devel](http://www.unidata.ucar.edu/software/netcdf/)** - Development libraries for netCDF.. _Version_ 4.4.0-1.ceda.el6, _build date_ 2016-04-07.
+* **[netcdf-devel](http://www.unidata.ucar.edu/software/netcdf/)** - Development libraries for netCDF.. _Version_ 4.4.1-1.ceda.el6, _build date_ 2017-09-25.
 
-* **[netcdf-fortran](http://www.unidata.ucar.edu/software/netcdf/)** - Fortran bindings for netCDF. _Version_ 4.4.3-2.ceda.el6, _build date_ 2016-04-08.
+* **[netcdf-fortran](http://www.unidata.ucar.edu/software/netcdf/)** - Fortran bindings for netCDF. _Version_ 4.4.3-3.ceda.el6, _build date_ 2017-10-05.
 
-* **[netcdf-fortran-devel](http://www.unidata.ucar.edu/software/netcdf/)** - Fortran development libraries for netCDF.. _Version_ 4.4.3-2.ceda.el6, _build date_ 2016-04-08.
+* **[netcdf-fortran-devel](http://www.unidata.ucar.edu/software/netcdf/)** - Fortran development libraries for netCDF.. _Version_ 4.4.3-3.ceda.el6, _build date_ 2017-10-05.
 
-* **[octave](http://www.octave.org)** - A high-level language for numerical computations. _Version_ 4.0.0-2.ceda.el6, _build date_ 2015-12-07.
+* **[octave](http://www.octave.org)** - A high-level language for numerical computations. _Version_ 4.0.0-3.ceda.el6, _build date_ 2017-09-26.
 
-* **[octave-devel](http://www.octave.org)** - Development headers and files for Octave. _Version_ 4.0.0-2.ceda.el6, _build date_ 2015-12-07.
+* **[octave-devel](http://www.octave.org)** - Development headers and files for Octave. _Version_ 4.0.0-3.ceda.el6, _build date_ 2017-09-26.
 
-* **[octave-doc](http://www.octave.org)** - Documentation for Octave. _Version_ 4.0.0-2.ceda.el6, _build date_ 2015-12-07.
+* **[octave-doc](http://www.octave.org)** - Documentation for Octave. _Version_ 4.0.0-3.ceda.el6, _build date_ 2017-09-26.
 
 * **[octave-netcdf](http://octave.sourceforge.net/netcdf/)** - A MATLAB compatible NetCDF interface for Octave. _Version_ 1.0.7-2.ceda.el6, _build date_ 2016-04-07.
 
@@ -237,7 +241,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[perl-XML-Parser](http://search.cpan.org/dist/XML-Parser/)** - Perl module for parsing XML files. _Version_ 2.36-7.el6, _build date_ 2010-04-19.
 
-* **[postgresql-devel](http://www.postgresql.org/)** - PostgreSQL development header files and libraries. _Version_ 8.4.20-7.el6, _build date_ 2016-09-13.
+* **[postgresql-devel](http://www.postgresql.org/)** - PostgreSQL development header files and libraries. _Version_ 8.4.20-8.el6_9, _build date_ 2017-09-01.
 
 * **[proj](http://proj.osgeo.org)** - Cartographic projection software (PROJ.4). _Version_ 4.9.0-1.ceda.el6, _build date_ 2016-09-18.
 
@@ -265,15 +269,15 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[python27-cartopy](https://github.com/SciTools/cartopy)** - a cartographic python library with matplotlib support. _Version_ 0.15.1-1.ceda.el6, _build date_ 2017-07-05.
 
-* **[python27-cdat_lite](http://proj.badc.rl.ac.uk/ndg/wiki/CdatLite)** - Core components of the Climate Data Analysis tools.  This software is based on CDAT-6.0.alpha-ge3b1a45 and cdunfpp0.13.. _Version_ 6.0rc2-6.ceda.el6, _build date_ 2016-04-07.
+* **[python27-cdat_lite](http://proj.badc.rl.ac.uk/ndg/wiki/CdatLite)** - Core components of the Climate Data Analysis tools.  This software is based on CDAT-6.0.alpha-ge3b1a45 and cdunfpp0.13.. _Version_ 6.0rc2-7.ceda.el6, _build date_ 2017-09-25.
 
 * **[python27-certifi](http://certifi.io/)** - Python package for providing Mozilla's CA Bundle.. _Version_ 2017.4.17-1.ceda.el6, _build date_ 2017-07-04.
 
-* **[python27-cf](http://cfpython.bitbucket.org/)** - Python interface to the CF data model. _Version_ 1.5.4.post4-1.ceda.el6, _build date_ 2017-07-07.
+* **[python27-cf](http://cfpython.bitbucket.org/)** - Python interface to the CF data model. _Version_ 2.0.6-1.ceda.el6, _build date_ 2017-10-05.
 
 * **[python27-cf-checker](https://github.com/cedadev/cf-checker/wiki)** - The NetCDF Climate Forcast Conventions compliance checker. _Version_ 3.0.5-1.ceda.el6, _build date_ 2017-07-05.
 
-* **[python27-cf-plot](http://ajheaps.github.io/cf-plot/)** - Climate plots in Python. _Version_ 2.1.35-1.ceda.el6, _build date_ 2017-07-05.
+* **[python27-cf-plot](http://ajheaps.github.io/cf-plot/)** - Climate plots in Python. _Version_ 2.1.51-1.ceda.el6, _build date_ 2017-10-05.
 
 * **[python27-cf-view](http://ajheaps.github.io/cf-view/)** - Graohical User Interface to cf-python and cf-plot. _Version_ 1.0.4-1.ceda.el6, _build date_ 2017-07-05.
 
@@ -299,7 +303,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[python27-esgf-pyclient](http://esgf-pyclient.readthedocs.org)** - A library interacting with ESGF services within Python. _Version_ 0.1.8-1.ceda.el6, _build date_ 2017-07-04.
 
-* **[python27-h5py](http://www.h5py.org)** - Read and write HDF5 files from Python. _Version_ 2.6.0-1.ceda.el6, _build date_ 2016-09-18.
+* **[python27-h5py](http://www.h5py.org)** - Read and write HDF5 files from Python. _Version_ 2.7.1-1.ceda.el6, _build date_ 2017-09-25.
 
 * **[python27-httplib2](https://github.com/httplib2/httplib2)** - A comprehensive HTTP client library.. _Version_ 0.10.3-1.ceda.el6, _build date_ 2017-07-06.
 
@@ -465,9 +469,9 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[udunits-devel](http://www.unidata.ucar.edu/software/udunits/)** - Development libraries for udunits. _Version_ 2.1.24-3.ceda.el6, _build date_ 2016-04-07.
 
-* **umutil** - Various utilities related to the Unified Model. _Version_ 20130102-2.ceda.el6, _build date_ 2016-04-07.
+* **umutil** - Various utilities related to the Unified Model. _Version_ 20130102-3.ceda.el6, _build date_ 2017-10-05.
 
-* **umutil-lib** - Development libraries for compiling UM utilities. _Version_ 20130102-2.ceda.el6, _build date_ 2016-04-07.
+* **umutil-lib** - Development libraries for compiling UM utilities. _Version_ 20130102-3.ceda.el6, _build date_ 2017-10-05.
 
 * **[uuid](http://www.ossp.org/pkg/lib/uuid/)** - Universally Unique Identifier library. _Version_ 1.6.1-10.el6, _build date_ 2010-02-01.
 
