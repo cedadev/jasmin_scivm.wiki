@@ -157,7 +157,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[jasper-devel](http://www.ece.uvic.ca/~mdadams/jasper/)** - Header files, libraries and developer documentation. _Version_ 1.900.1-21.el6_9, _build date_ 2017-04-25.
 
-* **[ksh](http://www.kornshell.com/)** - The Original ATT Korn Shell. _Version_ 20120801-35.el6_9, _build date_ 2017-06-27.
+* **[ksh](http://www.kornshell.com/)** - The Original ATT Korn Shell. _Version_ 20120801-36.el6_9, _build date_ 2017-10-30.
 
 * **[lapack](http://www.netlib.org/lapack/)** - Numerical linear algebra package libraries. _Version_ 3.2.1-5.el6, _build date_ 2016-10-05.
 
@@ -175,7 +175,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[libRmath-devel](http://www.r-project.org)** - Standalone math library from the R project. _Version_ 2.10.0-2.el6, _build date_ 2012-10-18.
 
-* **[libuuid](ftp://ftp.kernel.org/pub/linux/utils/util-linux-ng)** - Universally unique ID library. _Version_ 2.17.2-12.28.el6, _build date_ 2017-01-03.
+* **[libuuid](ftp://ftp.kernel.org/pub/linux/utils/util-linux-ng)** - Universally unique ID library. _Version_ 2.17.2-12.28.el6_9.1, _build date_ 2017-10-31.
 
 * **[llvm-devel](http://llvm.org/)** - Libraries and header files for LLVM. _Version_ 3.4.2-4.el6, _build date_ 2015-01-03.
 
