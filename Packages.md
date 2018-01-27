@@ -175,7 +175,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[libRmath-devel](http://www.r-project.org)** - Standalone math library from the R project. _Version_ 2.10.0-2.el6, _build date_ 2012-10-18.
 
-* **[libuuid](ftp://ftp.kernel.org/pub/linux/utils/util-linux-ng)** - Universally unique ID library. _Version_ 2.17.2-12.28.el6_9.1, _build date_ 2017-10-31.
+* **[libuuid](ftp://ftp.kernel.org/pub/linux/utils/util-linux-ng)** - Universally unique ID library. _Version_ 2.17.2-12.28.el6_9.2, _build date_ 2017-12-05.
 
 * **[llvm-devel](http://llvm.org/)** - Libraries and header files for LLVM. _Version_ 3.4.2-4.el6, _build date_ 2015-01-03.
 
