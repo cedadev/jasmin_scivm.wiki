@@ -227,7 +227,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[octave-octcdf](http://octave.sourceforge.net/octcdf/)** - A NetCDF interface for octave. _Version_ 1.1.8-3.ceda.el6, _build date_ 2016-04-07.
 
-* **[p7zip](http://p7zip.sourceforge.net/)** - Very high compression ratio file archiver. _Version_ 16.02-2.el6, _build date_ 2016-11-21.
+* **[p7zip](http://p7zip.sourceforge.net/)** - Very high compression ratio file archiver. _Version_ 16.02-10.el6, _build date_ 2018-02-06.
 
 * **[parallel](http://www.gnu.org/software/parallel)** - A shell tool for executing jobs in parallel using one or more computers. _Version_ 20160822-1.ceda.el6, _build date_ 2016-09-18.
 
