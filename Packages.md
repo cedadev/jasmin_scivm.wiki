@@ -73,7 +73,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[flex-devel](http://flex.sourceforge.net/)** - Libraries for flex scanner generator. _Version_ 2.5.35-9.el6, _build date_ 2014-02-25.
 
-* **[gcc-gfortran](http://gcc.gnu.org)** - Fortran support. _Version_ 4.4.7-18.el6, _build date_ 2016-10-18.
+* **[gcc-gfortran](http://gcc.gnu.org)** - Fortran support. _Version_ 4.4.7-18.el6_9.2, _build date_ 2018-02-01.
 
 * **[gdal](http://www.gdal.org)** - GIS file format library. _Version_ 2.1.1-2.ceda.el6, _build date_ 2017-09-25.
 
@@ -157,7 +157,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[jasper-devel](http://www.ece.uvic.ca/~mdadams/jasper/)** - Header files, libraries and developer documentation. _Version_ 1.900.1-21.el6_9, _build date_ 2017-04-25.
 
-* **[ksh](http://www.kornshell.com/)** - The Original ATT Korn Shell. _Version_ 20120801-36.el6_9, _build date_ 2017-10-30.
+* **[ksh](http://www.kornshell.com/)** - The Original ATT Korn Shell. _Version_ 20120801-37.el6_9, _build date_ 2018-01-22.
 
 * **[lapack](http://www.netlib.org/lapack/)** - Numerical linear algebra package libraries. _Version_ 3.2.1-5.el6, _build date_ 2016-10-05.
 
