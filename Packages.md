@@ -357,7 +357,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[python27-pygeode](http://pygeode.github.io)** - Gridded data manipulator for Python. _Version_ 1.0.4a-1.ceda.el6, _build date_ 2015-11-07.
 
-* **[python27-Pygments](http://pygments.org/)** - Pygments is a syntax highlighting package written in Python.. _Version_ 2.2.0-1.ceda.el6, _build date_ 2017-07-04.
+* **[python27-Pygments](http://pygments.org/)** - Pygments is a syntax highlighting package written in Python.. _Version_ 2.2.0-2.ceda.el6, _build date_ 2018-03-07.
 
 * **[python27-pygobject2](http://www.pygtk.org/)** - Python bindings for GObject. _Version_ 2.20.0-1.ceda.el6, _build date_ 2014-06-27.
 
