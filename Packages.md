@@ -73,7 +73,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[flex-devel](http://flex.sourceforge.net/)** - Libraries for flex scanner generator. _Version_ 2.5.35-9.el6, _build date_ 2014-02-25.
 
-* **[gcc-gfortran](http://gcc.gnu.org)** - Fortran support. _Version_ 4.4.7-18.el6_9.2, _build date_ 2018-02-01.
+* **[gcc-gfortran](http://gcc.gnu.org)** - Fortran support. _Version_ 4.4.7-23.el6, _build date_ 2018-04-12.
 
 * **[gdal](http://www.gdal.org)** - GIS file format library. _Version_ 2.1.1-2.ceda.el6, _build date_ 2017-09-25.
 
@@ -101,7 +101,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[gitk](http://git-scm.com/)** - Git revision tree visualiser. _Version_ 1.7.1-9.el6_9, _build date_ 2017-08-11.
 
-* **[glibc-static](http://sources.redhat.com/glibc/)** - C library static libraries for -static linking.. _Version_ 2.12-1.209.el6_9.2, _build date_ 2017-05-26.
+* **[glibc-static](http://sources.redhat.com/glibc/)** - C library static libraries for -static linking.. _Version_ 2.12-1.212.el6, _build date_ 2017-12-15.
 
 * **[gnuplot](http://www.gnuplot.info/)** - A program for plotting mathematical expressions and data. _Version_ 4.2.6-2.el6, _build date_ 2010-02-22.
 
@@ -155,7 +155,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **jasmin-sci-vm** - Adds configuration for JASMIN science VM. _Version_ 1.1-33.ceda, _build date_ 2017-10-06.
 
-* **[jasper-devel](http://www.ece.uvic.ca/~mdadams/jasper/)** - Header files, libraries and developer documentation. _Version_ 1.900.1-21.el6_9, _build date_ 2017-04-25.
+* **[jasper-devel](http://www.ece.uvic.ca/~mdadams/jasper/)** - Header files, libraries and developer documentation. _Version_ 1.900.1-22.el6, _build date_ 2017-12-07.
 
 * **[ksh](http://www.kornshell.com/)** - The Original ATT Korn Shell. _Version_ 20120801-37.el6_9, _build date_ 2018-01-22.
 
