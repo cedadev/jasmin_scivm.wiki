@@ -25,7 +25,9 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[blas](http://www.netlib.org/lapack/)** - The Basic Linear Algebra Subprograms library. _Version_ 3.2.1-5.el6, _build date_ 2016-10-05.
 
-* **[cdo](https://code.zmaw.de/projects/cdo/wiki)** - Climate Data Operators is a set of operators for working on climate and NWP model data.. _Version_ 1.9.3-1.ceda.el6, _build date_ 2018-03-31.
+* **[boost-devel](http://sodium.resophonic.com/boost-cmake/1.41.0.cmake0/)** - The Boost C++ headers and shared development libraries. _Version_ 1.41.0-28.el6, _build date_ 2015-12-23.
+
+* **[cdo](https://code.zmaw.de/projects/cdo/wiki)** - Climate Data Operators is a set of operators for working on climate and NWP model data.. _Version_ 1.9.4-1.ceda.el6, _build date_ 2018-07-19.
 
 * **cmip6-cmor-tables** - CMIP6 tables for CMOR. _Version_ 6.1.23-1.ceda.el6, _build date_ 2018-03-31.
 
@@ -71,7 +73,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[fftw-devel](http://www.fftw.org/)** - Headers, libraries and docs for the FFTW library. _Version_ 3.2.1-3.1.el6, _build date_ 2009-12-05.
 
-* **[firefox](https://www.mozilla.org/firefox/)** - Mozilla Firefox Web browser. _Version_ 60.1.0-5.el6, _build date_ 2018-06-25.
+* **[firefox](https://www.mozilla.org/firefox/)** - Mozilla Firefox Web browser. _Version_ 60.1.0-6.el6, _build date_ 2018-07-10.
 
 * **[flex-devel](http://flex.sourceforge.net/)** - Libraries for flex scanner generator. _Version_ 2.5.35-9.el6, _build date_ 2014-02-25.
 
@@ -155,9 +157,9 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[JAGS](http://mcmc-jags.sourceforge.net/)** - Just Another Gibbs Sampler. _Version_ 4.2.0-1.ceda.el6, _build date_ 2016-10-16.
 
-* **jasmin-common-vm** - Adds common configuration for JASMIN science VM and for Lotus VM. _Version_ 1.1-34.ceda, _build date_ 2018-07-18.
+* **jasmin-common-vm** - Adds common configuration for JASMIN science VM and for Lotus VM. _Version_ 1.1-34.ceda, _build date_ 2018-07-19.
 
-* **jasmin-sci-vm** - Adds configuration for JASMIN science VM. _Version_ 1.1-34.ceda, _build date_ 2018-07-18.
+* **jasmin-sci-vm** - Adds configuration for JASMIN science VM. _Version_ 1.1-34.ceda, _build date_ 2018-07-19.
 
 * **[jasper-devel](http://www.ece.uvic.ca/~mdadams/jasper/)** - Header files, libraries and developer documentation. _Version_ 1.900.1-22.el6, _build date_ 2017-12-07.
 
@@ -173,6 +175,8 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **libcrayutil** - a Cray-compatibility utility library for building UM-related utilities. _Version_ 20121128-2.ceda.el6, _build date_ 2013-01-02.
 
+* **[libcurl-devel](http://curl.haxx.se/)** - Files needed for building applications with libcurl. _Version_ 7.19.7-53.el6_9, _build date_ 2017-03-07.
+
 * **libdrs** - Data Retrieval and Storage System library. _Version_ 20130102-3.ceda.el6, _build date_ 2016-04-07.
 
 * **[libRmath](http://www.r-project.org)** - Standalone math library from the R project. _Version_ 2.10.0-2.el6, _build date_ 2012-10-18.
@@ -181,9 +185,13 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[libuuid](ftp://ftp.kernel.org/pub/linux/utils/util-linux-ng)** - Universally unique ID library. _Version_ 2.17.2-12.28.el6_9.2, _build date_ 2017-12-05.
 
+* **[libuuid-devel](ftp://ftp.kernel.org/pub/linux/utils/util-linux-ng)** - Universally unique ID library. _Version_ 2.17.2-12.28.el6_9.2, _build date_ 2017-12-05.
+
 * **[llvm-devel](http://llvm.org/)** - Libraries and header files for LLVM. _Version_ 3.4.2-4.el6, _build date_ 2015-01-03.
 
 * **[lxterminal](http://lxde.sourceforge.net/)** - Desktop-independent VTE-based terminal emulator. _Version_ 0.1.9-1.ceda.el6, _build date_ 2014-11-22.
+
+* **[mercurial](http://www.selenic.com/mercurial/)** - A fast, lightweight distributed source control management system. _Version_ 1.4-5.el6_9, _build date_ 2017-06-16.
 
 * **[mo_unpack](https://github.com/SciTools/libmo_unpack)** - A library for handling the WGDOS and RLE compression schemes used in UM files.. _Version_ 3.1.2-1.ceda.el6, _build date_ 2016-09-18.
 
@@ -499,13 +507,13 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[python27-xarray](https://github.com/pydata/xarray)** - N-D labeled arrays and datasets in Python. _Version_ 0.10.2-1.ceda.el6, _build date_ 2018-03-31.
 
+* **[qt-devel](http://www.qtsoftware.com/)** - Development files for the Qt toolkit. _Version_ 4.6.2-28.el6_5, _build date_ 2014-02-12.
+
 * **[R](http://www.r-project.org)** - A language for data analysis and graphics. _Version_ 2.10.0-2.el6, _build date_ 2012-10-18.
 
 * **[R-core](http://www.r-project.org)** - The minimal R components necessary for a functional runtime. _Version_ 2.10.0-2.el6, _build date_ 2012-10-18.
 
 * **[R-devel](http://www.r-project.org)** - Files for development of R packages. _Version_ 2.10.0-2.el6, _build date_ 2012-10-18.
-
-* **[R-ncdf](http://cran.r-project.org/web/packages/ncdf/index.html)** - netCDF access library for R. _Version_ 1.6.8-2.ceda.el6, _build date_ 2016-04-07.
 
 * **[R-ncdf4](http://cran.r-project.org/web/packages/ncdf/index.html)** - netCDF access library for R. _Version_ 1.16-1.ceda.el6, _build date_ 2018-07-16.
 
@@ -536,6 +544,8 @@ Do not edit the above line. Also, any manual edits after this comment and before
 * **[tkdiff](http://tkdiff.sourceforge.net)** - a Tcl/Tk front-end to diff. _Version_ 4.2-1.ceda.el6, _build date_ 2012-11-14.
 
 * **[tmux](http://sourceforge.net/projects/tmux)** - A terminal multiplexer. _Version_ 1.6-3.el6, _build date_ 2013-08-10.
+
+* **[tree](http://mama.indstate.edu/users/ice/tree/)** - File system tree viewer. _Version_ 1.5.3-3.el6, _build date_ 2015-01-06.
 
 * **[udunits](http://www.unidata.ucar.edu/software/udunits/)** - UDUNITS provides support for units of physical quantities.. _Version_ 2.1.24-3.ceda.el6, _build date_ 2016-04-07.
 
