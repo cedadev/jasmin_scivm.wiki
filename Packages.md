@@ -27,7 +27,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[boost-devel](http://sodium.resophonic.com/boost-cmake/1.41.0.cmake0/)** - The Boost C++ headers and shared development libraries. _Version_ 1.41.0-28.el6, _build date_ 2015-12-23.
 
-* **[cdo](https://code.zmaw.de/projects/cdo/wiki)** - Climate Data Operators is a set of operators for working on climate and NWP model data.. _Version_ 1.9.4-1.ceda.el6, _build date_ 2018-07-19.
+* **[cdo](https://code.zmaw.de/projects/cdo/wiki)** - Climate Data Operators is a set of operators for working on climate and NWP model data.. _Version_ 1.9.5-1.ceda.el6, _build date_ 2018-08-16.
 
 * **cmip6-cmor-tables** - CMIP6 tables for CMOR. _Version_ 6.1.23-1.ceda.el6, _build date_ 2018-03-31.
 
