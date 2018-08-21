@@ -6,6 +6,9 @@
 
 ***For these versions, only the installation date is listed on this page. Release notes are [here](https://github.com/cedadev/jasmin_scivm/releases)** - or see relevant link below for each individual release.*
 
+* **[Version 1.35](https://github.com/cedadev/jasmin_scivm/releases/tag/1.35)**: install date **2018-09-TBA**
+* **[Version 1.1-34](https://github.com/cedadev/jasmin_scivm/releases/tag/1.1-34)**: install date **2018-08-02**
+* **[Version 1.1-33](https://github.com/cedadev/jasmin_scivm/releases/tag/1.1-33)**: install date **2017-10-16**
 * **[Version 1.1-32](https://github.com/cedadev/jasmin_scivm/releases/tag/1.1-32)**: install date **2017-07-17**
 * **[Version 1.1-31](https://github.com/cedadev/jasmin_scivm/releases/tag/1.1-31)**: install date **2016-12-15**
 * **[Version 1.1-30](https://github.com/cedadev/jasmin_scivm/releases/tag/1.1-30)**: install date **2016-10-27**
