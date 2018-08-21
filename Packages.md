@@ -157,9 +157,9 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[JAGS](http://mcmc-jags.sourceforge.net/)** - Just Another Gibbs Sampler. _Version_ 4.2.0-1.ceda.el6, _build date_ 2016-10-16.
 
-* **jasmin-common-vm** - Adds common configuration for JASMIN science VM and for Lotus VM. _Version_ 1.1-34.ceda, _build date_ 2018-07-19.
+* **jasmin-common-vm** - Adds common configuration for JASMIN science VM and for Lotus VM. _Version_ 1.35-1.ceda, _build date_ 2018-08-21.
 
-* **jasmin-sci-vm** - Adds configuration for JASMIN science VM. _Version_ 1.1-34.ceda, _build date_ 2018-07-19.
+* **jasmin-sci-vm** - Adds configuration for JASMIN science VM. _Version_ 1.35-1.ceda, _build date_ 2018-08-21.
 
 * **[jasper-devel](http://www.ece.uvic.ca/~mdadams/jasper/)** - Header files, libraries and developer documentation. _Version_ 1.900.1-22.el6, _build date_ 2017-12-07.
 
@@ -375,7 +375,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[python27-MarkupSafe](http://github.com/mitsuhiko/markupsafe)** - Implements a XML/HTML/XHTML Markup safe string for Python. _Version_ 0.18-1.ceda.el6, _build date_ 2014-02-13.
 
-* **[python27-matplotlib](http://matplotlib.sourceforge.net)** - Python plotting package. _Version_ 2.2.2-2.ceda.el6, _build date_ 2018-07-18.
+* **[python27-matplotlib](http://matplotlib.sourceforge.net)** - Python plotting package. _Version_ 2.2.2-3.ceda.el6, _build date_ 2018-08-16.
 
 * **[python27-mo_pack](https://github.com/SciTools/mo_pack)** - Python wrapper to libmo_unpack. _Version_ 0.2.0-1.ceda.el6, _build date_ 2016-09-18.
 
@@ -406,6 +406,8 @@ Do not edit the above line. Also, any manual edits after this comment and before
 * **[python27-pep8](http://pep8.readthedocs.org/)** - Python style guide checker. _Version_ 1.7.1-1.ceda.el6, _build date_ 2018-04-02.
 
 * **[python27-PIL](http://www.pythonware.com/products/pil)** - Python Imaging Library. _Version_ 1.1.7-2.ceda.el6, _build date_ 2014-04-28.
+
+* **[python27-Pillow](http://python-pillow.org)** - Python Imaging Library (Fork). _Version_ 5.2.0-1.ceda.el6, _build date_ 2018-08-16.
 
 * **[python27-psutil](https://github.com/giampaolo/psutil)** - psutil is a cross-platform library for retrieving information onrunning processes and system utilization (CPU, memory, disks, network)in Python.. _Version_ 3.1.1-1.ceda.el6, _build date_ 2015-08-24.
 
