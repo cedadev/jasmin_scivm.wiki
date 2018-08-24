@@ -27,7 +27,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[boost-devel](http://sodium.resophonic.com/boost-cmake/1.41.0.cmake0/)** - The Boost C++ headers and shared development libraries. _Version_ 1.41.0-28.el6, _build date_ 2015-12-23.
 
-* **[cdo](https://code.zmaw.de/projects/cdo/wiki)** - Climate Data Operators is a set of operators for working on climate and NWP model data.. _Version_ 1.9.5-1.ceda.el6, _build date_ 2018-08-16.
+* **[cdo](https://code.zmaw.de/projects/cdo/wiki)** - Climate Data Operators is a set of operators for working on climate and NWP model data.. _Version_ 1.9.5-2.ceda.el6, _build date_ 2018-08-23.
 
 * **cmip6-cmor-tables** - CMIP6 tables for CMOR. _Version_ 6.1.23-1.ceda.el6, _build date_ 2018-03-31.
 
@@ -157,9 +157,9 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[JAGS](http://mcmc-jags.sourceforge.net/)** - Just Another Gibbs Sampler. _Version_ 4.2.0-1.ceda.el6, _build date_ 2016-10-16.
 
-* **jasmin-common-vm** - Adds common configuration for JASMIN science VM and for Lotus VM. _Version_ 1.35-1.ceda, _build date_ 2018-08-21.
+* **jasmin-common-vm** - Adds common configuration for JASMIN science VM and for Lotus VM. _Version_ 1.35-2.ceda, _build date_ 2018-08-24.
 
-* **jasmin-sci-vm** - Adds configuration for JASMIN science VM. _Version_ 1.35-1.ceda, _build date_ 2018-08-21.
+* **jasmin-sci-vm** - Adds configuration for JASMIN science VM. _Version_ 1.35-2.ceda, _build date_ 2018-08-24.
 
 * **[jasper-devel](http://www.ece.uvic.ca/~mdadams/jasper/)** - Header files, libraries and developer documentation. _Version_ 1.900.1-22.el6, _build date_ 2017-12-07.
 
@@ -275,7 +275,7 @@ Do not edit the above line. Also, any manual edits after this comment and before
 
 * **[python27-backports-ssl_match_hostname](http://bitbucket.org/brandon/backports.ssl_match_hostname)** - The ssl.match_hostname() function from Python 3.4. _Version_ 3.4.0.2-3.ceda.el6, _build date_ 2018-07-18.
 
-* **[python27-basemap](http://matplotlib.sourceforge.net/toolkits.html)** - Plot data on map projections with matplotlib. _Version_ 1.0.7-1.ceda.el6, _build date_ 2015-08-28.
+* **[python27-basemap](http://matplotlib.sourceforge.net/toolkits.html)** - Plot data on map projections with matplotlib. _Version_ 1.1.0-1.ceda.el6, _build date_ 2018-08-23.
 
 * **[python27-biggus](https://github.com/SciTools/biggus)** - Virtual large arrays and lazy evaluation. _Version_ 0.15.0-1.ceda.el6, _build date_ 2017-07-05.
 
