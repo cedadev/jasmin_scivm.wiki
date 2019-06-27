@@ -28,7 +28,8 @@ You can install the RPMs onto an existing system.  RPMs are available for Red ha
 </tr>
 </table>
 
-## Requesting VM Features
+## Requesting new packages
 
-Please submit bug reports and feature requests as [Github Issues](https://github.com/cedadev/jasmin_scivm/issues).
+*Please note that we are moving to a new system for updating packages. The new system is documented here:*
 
+https://help.jasmin.ac.uk/article/4729-jaspy-envs
