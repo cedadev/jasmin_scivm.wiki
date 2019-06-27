@@ -5,9 +5,6 @@ standard compilers (gcc, g++, gfortran) and version control systems
 general and science tools which we support in terms of managing
 upgrades and bug fixes.
 
-If a tool is not in this list you can request their inclusion by
-submitting a feature request on the [**issues page**](https://github.com/cedadev/jasmin_scivm/issues).
-
 <!--
 __start_of_automated_list__
 Do not edit the above line. Also, any manual edits after this comment and before the "end" comment below will be overwritten.
